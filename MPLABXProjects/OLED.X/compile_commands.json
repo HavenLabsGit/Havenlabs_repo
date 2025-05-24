@@ -1,0 +1,45 @@
+[
+    {
+        "arguments": [
+            "/opt/microchip/xc8/v2.40/bin/xc8-cc",
+            "-I/opt/microchip/xc8/v2.40/pic/include/proc/",
+            "build/default/production/main.p1",
+            "main.c"
+        ],
+        "directory": "/home/rcjk/Nextcloud/Programming/OLED.X",
+        "file": "/home/rcjk/Nextcloud/Programming/OLED.X/main.c",
+        "output": "/home/rcjk/Nextcloud/Programming/OLED.X/build/default/production/main.p1"
+    },
+    {
+        "arguments": [
+            "/opt/microchip/xc8/v2.40/bin/xc8-cc",
+            "build/default/production/_ext/173055726/i2c_drivers.p1",
+            "../PIC16F18877/libs/i2c_drivers.c"
+        ],
+        "directory": "/home/rcjk/Nextcloud/Programming/OLED.X",
+        "file": "/home/rcjk/Nextcloud/Programming/OLED.X/../PIC16F18877/libs/i2c_drivers.c",
+        "output": "/home/rcjk/Nextcloud/Programming/OLED.X/build/default/production/_ext/173055726/i2c_drivers.p1"
+    },
+    {
+        "arguments": [
+            "/opt/microchip/xc8/v2.40/bin/xc8-cc",
+            "build/default/production/_ext/459804931/SSD1306_drivers.p1",
+            "../PIC16F18877/in_progress/SSD1306_drivers.c",
+            "-I/opt/microchip/xc8/v2.40/pic/include/"
+        ],
+        "directory": "/home/rcjk/Nextcloud/Programming/OLED.X",
+        "file": "/home/rcjk/Nextcloud/Programming/OLED.X/../PIC16F18877/in_progress/SSD1306_drivers.c",
+        "output": "/home/rcjk/Nextcloud/Programming/OLED.X/build/default/production/_ext/459804931/SSD1306_drivers.p1"
+    },
+    {
+        "arguments": [
+            "/opt/microchip/xc8/v2.40/bin/xc8-cc",
+            "-I/opt/microchip/xc8/v2.40/pic/include/",
+            "build/default/production/_ext/459804931/pin_manager.p1",
+            "../PIC16F18877/in_progress/pin_manager.c"
+        ],
+        "directory": "/home/rcjk/Nextcloud/Programming/OLED.X",
+        "file": "/home/rcjk/Nextcloud/Programming/OLED.X/../PIC16F18877/in_progress/pin_manager.c",
+        "output": "/home/rcjk/Nextcloud/Programming/OLED.X/build/default/production/_ext/459804931/pin_manager.p1"
+    }
+]
