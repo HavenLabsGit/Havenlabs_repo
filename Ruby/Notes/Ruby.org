@@ -1,0 +1,177 @@
+#+title: Ruby
+* Language Literacy
+** Variables
+*** Local Variables
++ Start with a lower case letter, underscore, and consist of underscores, and/or digits.
+  NOTE: Ruby uses underscores rather than camel case, first_name instead of firstName
+*** Instance Variables
++ Store information within the object
++ Always start with a single @ sign, @First_name
++ May start with capital after @ sign
+*** Class Variables
++ Store information per class hierarchy
++ Start with two @ signs, @@running_total
+*** Global Variables
++ Recognized by leading $ sign
++ Usually all caps, no rules like local variables
+** Constants
++ Begin with an uppercase letter
++ Uses either camel case or underscore
+** Methods
++ Names of methods follow same rules and conventions as local variables except the can end in ?, !, or =
+* Method calls, messages, and Ruby objects
++ Method :: a named, executable routine whose execution the object has the ability to trigger
+*Objects* are represented by either by literal constructors, like quotation marks, or variables they are bound to. Message sending is achieved by special dot operator:
+    message right of dot is sent to the object left of dot
+    x  = "100".to_i
+    to_i is being sent to the string "100", "100" is called the receiver of the message.
+*class* defines an object functionality and every object is an instance of a class.
+* Example programs
+#+begin_src ruby :tangle example.rb
+celsius = 100
+farhrenheit = (celsius * 9 / 5) + 32
+puts "The result is "
+puts farhrenheit
+puts "."
+#+end_src
+* Objects
+** Creating Objects
+In ruby, every object has potential to "learn" behavior's (methods) that its class did not teach it.
+
+#+begin_src ruby
+#Create new object
+obj = Object.new
+#+end_src
+If you want to do something, you need to define a *keyword* using *def*
+
+#+begin_src ruby :tangle Example_programs/object1.rb
+#Create new object
+obj = Object.new
+# Define method
+def obj.talk
+  puts "I am an object"
+  puts "(Do you object?)"
+end
+
+obj.talk
+#+end_src
+
++ def :: Start method definition
++ obj :: Object to which method belongs
++ talk :: Method name
++ end :: End method definition
++ The dot (.) ::  message-sending operator. Message on the right is sent to the object (or receiver) on the left.
+In practice, the message being sent is almost always the name of the method.
+** Methods that take arguments
+#+begin_src ruby :tangle Example_programs/object2.rb
+obj = Object.new
+
+def obj.c2f(c)
+  c * 9.0 / 5 + 32
+end
+puts obj.c2f(100)
+#+end_src
+Every method call is an *expression*. The method will evaluate something, the result is called /return value/
+
+#+begin_src ruby :tangle Example_programs/arguments.rb
+obj = Object.new
+def obj.one_arg(*x)
+  puts "I can take one or more arguments!"
+end
+
+obj.one_arg(1,2,3,4)
+#+end_src
+Require arguments, any number of arguments
+#+begin_src ruby :tangle Example_programs/arguments2.rb
+obj = Object.new
+def obj.arg(a,b,*c)
+  puts "I can take one or more arguments!"
+  p a, b, c
+end
+
+obj.arg(1,2,3,4, 5)
+#+end_src
+** Ticket Object
+#+begin_src ruby :tangle Example_programs/ticket.rb
+# define object
+ticket = Object.new
+
+# create properties for new ticket
+def ticket.date
+  "1903-01-02"
+end
+def ticket.venue
+  "Town Hall"
+end
+def ticket.event
+  "Author's reading"
+end
+def ticket.performer
+  "Mark Twain"
+end
+def ticket.seat
+  "Second Balcony, row J, seat 12"
+end
+def ticket.price
+  5.50
+end
+# query the object
+# String interpolation
+puts "This ticket is for: #{ticket.event} at #{ticket.venue} on #{ticket.date}. The performer is #{ticket.performer}. The seat is #{ticket.seat}, and the cost is $#{"%.2f." % ticket.price}"
+#+end_src
+** Behaviors of Objects
+*** Object IDs
+#+begin_src ruby :tangle Example_programs/behavior.rb
+obj = Object.new
+puts "The id of obj is #{obj.object_id}."
+str = "String are objects too, and this is a string!"
+puts "The id of the string object str is #{str.object_id}."
+puts "And the id of the integer 100 is #{100.object_id}."
+
+a = Object.new
+b = a
+puts "The id of a is #{a.object_id}, and the id of b is #{b.object_id}."
+#+end_src
+*** Querying Objects
+#+begin_src  ruby :tangle Example_programs/behavior2.rb
+obj = Object.new
+if obj.respond_to?("talk")
+  obj.talk
+else
+  puts "Sorry, the object doesn't understand the 'talk' message."
+end
+
+#+end_src
+
+#+begin_src ruby :tangle Example_programs/ticket2.rb
+# define object
+ticket = Object.new
+
+# create properties for new ticket
+def ticket.date
+  "1903-01-02"
+end
+def ticket.venue
+  "Town Hall"
+end
+def ticket.event
+  "Author's reading"
+end
+def ticket.performer
+  "Mark Twain"
+end
+def ticket.seat
+  "Second Balcony, row J, seat 12"
+end
+def ticket.price
+  5.50
+end
+print "Information desired: "
+request = gets.chomp
+# query the object
+if ticket.respond_to?(request)
+  puts ticket.send(request)
+else
+  puts "No such information available"
+end
+#+end_src

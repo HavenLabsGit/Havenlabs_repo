@@ -1,0 +1,160 @@
+Collection of queries
+
+===================================================================================
+******************************* 1 day rain total max ******************************
+===================================================================================
+
+oneday = from(bucket: "name")
+  |> range(start: v.timeRangeStart, stop: v.timeRangeStop)
+  |> filter(fn: (r) => r["_measurement"] == "weather")
+  |> filter(fn: (r) => r["_field"] == "precipTotal")
+  |> filter(fn: (r) => r._value > 0)
+  |> drop(columns: ["_measurement", "host", "url"])
+  |> map(fn: (r) => ({ r with oneday: r._value }))
+  |> timeShift(duration: -10h)
+  |> aggregateWindow(every: 1d, fn: max, createEmpty: false)
+  |> yield(name: "max")
+
+// For comparing
+mins = from(bucket: "name")
+  |> range(start: v.timeRangeStart, stop: v.timeRangeStop)
+  |> filter(fn: (r) => r["_measurement"] == "weather")
+  |> filter(fn: (r) => r["_field"] == "precipTotal")
+  |> drop(columns: ["_measurement", "host", "url"])  
+  |> aggregateWindow(every: 15m, fn: max, createEmpty: false)
+  |> yield(name: "max_small")
+
+===================================================================================
+*********************************** Wind Rose *************************************
+********************************** Wind Average ***********************************
+===================================================================================
+
+spring_2021 = from(bucket: "STATION")
+  |> range(start: 2021-03-01T17:25:16.000Z, stop: 2021-05-31T16:25:16.000Z)
+  |> filter(fn: (r) => r["_measurement"] == "weather")
+  |> filter(fn: (r) => r["_field"] == "winddirAvg" or r["_field"] == "windgustHigh")
+  |> keep(columns: ["_time", "_field", "_value"])
+  |> aggregateWindow(every: 1h, fn: mean, createEmpty: false)
+  |> pivot(rowKey: ["_time"], columnKey: ["_field"], valueColumn: "_value")
+  |> drop(columns: ["_start", "_stop"])
+  |> rename(columns: {"winddirAvg": "direction", "windgustHigh": "speed"})
+  |> yield(name: "spring_2021")
+
+spring_2022 = from(bucket: "STATION")
+  |> range(start: 2022-03-01T17:25:16.000Z, stop: 2022-05-31T16:25:16.000Z)
+  |> filter(fn: (r) => r["_measurement"] == "weather")
+  |> filter(fn: (r) => r["_field"] == "winddirAvg" or r["_field"] == "windgustHigh")
+  |> keep(columns: ["_time", "_field", "_value"])
+  |> aggregateWindow(every: 1h, fn: mean, createEmpty: false)
+  |> pivot(rowKey: ["_time"], columnKey: ["_field"], valueColumn: "_value")
+  |> drop(columns: ["_start", "_stop"])
+  |> rename(columns: {"winddirAvg": "direction", "windgustHigh": "speed"})
+  |> yield(name: "spring_2022")
+
+join(tables: {key1: spring_2021, key2: spring_2022}, on: [ "_time","direction", "speed"])
+
+===================================================================================
+*********************************** Wind Rose *************************************
+*********************************** Wind Gust *************************************
+===================================================================================
+
+winter_2020 = from(bucket: "STATION")
+  |> range(start: 2020-12-01T09:36:45.000Z, stop: 2021-02-28T17:36:45.000Z)
+  |> filter(fn: (r) => r["_measurement"] == "weather")
+  |> filter(fn: (r) => r["_field"] == "winddirAvg" or r["_field"] == "windgustHigh")
+  |> keep(columns: ["_time", "_field", "_value"])
+  |> aggregateWindow(every: 1h, fn: mean, createEmpty: false)
+  |> pivot(rowKey: ["_time"], columnKey: ["_field"], valueColumn: "_value")
+  |> drop(columns: ["_start", "_stop"])
+  |> rename(columns: {"winddirAvg": "direction", "windgustHigh": "speed"})
+  |> filter(fn: (r) => r["speed"] > 10)
+  |> yield(name: "winter_2020")
+
+winter_2021 = from(bucket: "STATION")
+  |> range(start: 2021-12-01T17:36:45.000Z, stop: 2022-02-28T17:36:45.000Z)
+  |> filter(fn: (r) => r["_measurement"] == "weather")
+  |> filter(fn: (r) => r["_field"] == "winddirAvg" or r["_field"] == "windgustHigh")
+  |> keep(columns: ["_time", "_field", "_value"])
+  |> aggregateWindow(every: 1h, fn: mean, createEmpty: false)
+  |> pivot(rowKey: ["_time"], columnKey: ["_field"], valueColumn: "_value")
+  |> drop(columns: ["_start", "_stop"])
+  |> rename(columns: {"winddirAvg": "direction", "windgustHigh": "speed"})
+  |> filter(fn: (r) => r["speed"] > 10)
+  |> yield(name: "winter_2021")
+
+join(tables: {key1: winter_2020, key2: winter_2021}, on: [ "_time","direction", "speed"])
+
+===================================================================================
+************************************ UV High **************************************
+===================================================================================
+
+from(bucket: "STATION")
+  |> range(start: v.timeRangeStart, stop: v.timeRangeStop)
+  |> filter(fn: (r) => r["_measurement"] == "weather")
+  |> filter(fn: (r) => r["_field"] == "uvHigh")
+  |> drop(columns: ["_measurement", "_start", "_stop", "host", "url"])
+  |> aggregateWindow(every: v.windowPeriod, fn: mean, createEmpty: false)
+  |> yield(name: "mean")
+
+===================================================================================
+**************************** Dew Point/Humidity/Heat ******************************
+===================================================================================
+
+dewpt = from(bucket: "STATION")
+  |> range(start: v.timeRangeStart, stop: v.timeRangeStop)
+  |> filter(fn: (r) => r["_measurement"] == "weather")
+  |> filter(fn: (r) => r["_field"] == "dewptAvg" or r["_field"] == "humidityAvg")
+  |> drop(columns: ["_measurement", "_start", "_stop", "host", "url"])
+  |> aggregateWindow(every: 3h, fn: mean, createEmpty: false)
+
+ heat = from(bucket: "STATION")
+  |> range(start: v.timeRangeStart, stop: v.timeRangeStop)
+  |> filter(fn: (r) => r["_measurement"] == "weather")
+  |> filter(fn: (r) => r["_field"] == "dewptAvg" or r["_field"] == "heatindexAvg")
+  |> drop(columns: ["_measurement", "_start", "_stop", "host", "url"])
+  |> aggregateWindow(every: 3h, fn: mean, createEmpty: false)
+
+humidity = from(bucket: "STATION")
+  |> range(start: v.timeRangeStart, stop: v.timeRangeStop)
+  |> filter(fn: (r) => r["_measurement"] == "weather")
+  |> filter(fn: (r) => r["_field"] == "dewptAvg" or r["_field"] == "humidityAvg")
+  |> drop(columns: ["_measurement", "_start", "_stop", "host", "url"])
+  |> aggregateWindow(every: 3h, fn: mean, createEmpty: false)
+
+union(tables: [dewpt, humidity, heat])
+  |> pivot(rowKey:["_time"], columnKey: ["_field"], valueColumn: "_value")
+
+===================================================================================
+*************************** High/Low/Swing Temperature ****************************
+===================================================================================
+
+  highdata = from(bucket: "STATION")
+  |> range(start: v.timeRangeStart, stop: v.timeRangeStop)
+  |> filter(fn: (r) => r["_measurement"] == "weather")
+  |> filter(fn: (r) => r["_field"] == "tempHigh")
+  |> aggregateWindow(every: 24h, fn: max, createEmpty: false)
+
+lowdata = from(bucket: "STATION")
+  |> range(start: v.timeRangeStart, stop: v.timeRangeStop)
+  |> filter(fn: (r) => r["_measurement"] == "weather")
+  |> filter(fn: (r) => r["_field"] == "tempLow")
+  |> aggregateWindow(every: 24h, fn: min, createEmpty: false)
+
+union(tables: [highdata, lowdata])
+  |> pivot(rowKey:["_time"], columnKey: ["_field"], valueColumn: "_value")
+  |> map(fn: (r) => ({ r with difference: r.tempHigh - r.tempLow}))
+  |> drop(columns: ["_measurement", "_start", "_stop", "host", "url"])
+
+===================================================================================
+****************************** Average Temperature ********************************
+===================================================================================
+
+from(bucket: "STATION")
+  |> range(start: v.timeRangeStart, stop: v.timeRangeStop)
+  |> filter(fn: (r) => r["_measurement"] == "weather")
+  |> filter(fn: (r) => r["_field"] == "tempAvg")
+  |> drop(columns: ["_measurement", "_start", "_stop", "host", "url"])
+  |> aggregateWindow(every: v.windowPeriod, fn: mean, createEmpty: false)
+  |> yield(name: "mean")
+
+join(tables: {key1: spring_2021, key2: spring_2022}, on: [ "_time","direction", "speed"])

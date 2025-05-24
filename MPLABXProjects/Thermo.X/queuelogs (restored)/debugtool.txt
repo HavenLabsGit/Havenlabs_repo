@@ -1,0 +1,1000 @@
+7904 1736368715977 XXXX 1736368715977, Thread 7904: XXXX 1736368715977, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368716076 XXXX 1736368716076, Thread 7904: XXXX 1736368716076, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368716077 XXXX 1736368716077, Thread 7904: XXXX 1736368716077, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368716176 XXXX 1736368716176, Thread 7904: XXXX 1736368716176, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368716177 XXXX 1736368716177, Thread 7904: XXXX 1736368716177, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368716276 XXXX 1736368716276, Thread 7904: XXXX 1736368716276, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368716277 XXXX 1736368716277, Thread 7904: XXXX 1736368716277, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368716376 XXXX 1736368716376, Thread 7904: XXXX 1736368716376, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368716377 XXXX 1736368716377, Thread 7904: XXXX 1736368716377, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368716476 XXXX 1736368716476, Thread 7904: XXXX 1736368716476, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368716477 XXXX 1736368716477, Thread 7904: XXXX 1736368716477, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368716576 XXXX 1736368716576, Thread 7904: XXXX 1736368716576, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368716577 XXXX 1736368716577, Thread 7904: XXXX 1736368716577, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368716676 XXXX 1736368716676, Thread 7904: XXXX 1736368716676, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368716677 XXXX 1736368716677, Thread 7904: XXXX 1736368716677, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368716776 XXXX 1736368716776, Thread 7904: XXXX 1736368716776, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368716777 XXXX 1736368716777, Thread 7904: XXXX 1736368716777, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368716876 XXXX 1736368716876, Thread 7904: XXXX 1736368716876, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368716877 XXXX 1736368716877, Thread 7904: XXXX 1736368716877, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368716976 XXXX 1736368716976, Thread 7904: XXXX 1736368716976, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368716977 XXXX 1736368716977, Thread 7904: XXXX 1736368716977, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368717076 XXXX 1736368717076, Thread 7904: XXXX 1736368717076, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368717077 XXXX 1736368717077, Thread 7904: XXXX 1736368717077, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368717176 XXXX 1736368717176, Thread 7904: XXXX 1736368717176, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368717177 XXXX 1736368717177, Thread 7904: XXXX 1736368717177, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368717276 XXXX 1736368717276, Thread 7904: XXXX 1736368717276, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368717277 XXXX 1736368717277, Thread 7904: XXXX 1736368717277, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368717376 XXXX 1736368717376, Thread 7904: XXXX 1736368717376, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368717377 XXXX 1736368717377, Thread 7904: XXXX 1736368717377, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368717476 XXXX 1736368717476, Thread 7904: XXXX 1736368717476, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368717477 XXXX 1736368717477, Thread 7904: XXXX 1736368717477, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368717576 XXXX 1736368717576, Thread 7904: XXXX 1736368717576, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368717577 XXXX 1736368717577, Thread 7904: XXXX 1736368717577, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368717676 XXXX 1736368717676, Thread 7904: XXXX 1736368717676, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368717677 XXXX 1736368717677, Thread 7904: XXXX 1736368717677, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368717776 XXXX 1736368717776, Thread 7904: XXXX 1736368717776, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368717777 XXXX 1736368717777, Thread 7904: XXXX 1736368717777, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368717876 XXXX 1736368717876, Thread 7904: XXXX 1736368717876, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368717877 XXXX 1736368717877, Thread 7904: XXXX 1736368717877, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368717976 XXXX 1736368717976, Thread 7904: XXXX 1736368717976, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368717977 XXXX 1736368717977, Thread 7904: XXXX 1736368717977, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368718076 XXXX 1736368718076, Thread 7904: XXXX 1736368718076, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368718077 XXXX 1736368718077, Thread 7904: XXXX 1736368718077, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368718176 XXXX 1736368718176, Thread 7904: XXXX 1736368718176, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368718177 XXXX 1736368718177, Thread 7904: XXXX 1736368718177, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368718276 XXXX 1736368718276, Thread 7904: XXXX 1736368718276, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368718277 XXXX 1736368718277, Thread 7904: XXXX 1736368718277, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368718376 XXXX 1736368718376, Thread 7904: XXXX 1736368718376, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368718377 XXXX 1736368718377, Thread 7904: XXXX 1736368718377, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368718476 XXXX 1736368718476, Thread 7904: XXXX 1736368718476, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368718477 XXXX 1736368718477, Thread 7904: XXXX 1736368718477, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368718576 XXXX 1736368718576, Thread 7904: XXXX 1736368718576, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368718577 XXXX 1736368718577, Thread 7904: XXXX 1736368718577, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368718676 XXXX 1736368718676, Thread 7904: XXXX 1736368718676, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368718677 XXXX 1736368718677, Thread 7904: XXXX 1736368718677, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368718776 XXXX 1736368718776, Thread 7904: XXXX 1736368718776, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368718777 XXXX 1736368718777, Thread 7904: XXXX 1736368718777, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368718876 XXXX 1736368718876, Thread 7904: XXXX 1736368718876, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368718877 XXXX 1736368718877, Thread 7904: XXXX 1736368718877, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368718976 XXXX 1736368718976, Thread 7904: XXXX 1736368718976, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368718977 XXXX 1736368718977, Thread 7904: XXXX 1736368718977, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368719076 XXXX 1736368719076, Thread 7904: XXXX 1736368719076, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368719077 XXXX 1736368719077, Thread 7904: XXXX 1736368719077, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368719176 XXXX 1736368719176, Thread 7904: XXXX 1736368719176, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368719177 XXXX 1736368719177, Thread 7904: XXXX 1736368719177, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368719276 XXXX 1736368719276, Thread 7904: XXXX 1736368719276, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368719277 XXXX 1736368719277, Thread 7904: XXXX 1736368719277, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368719376 XXXX 1736368719376, Thread 7904: XXXX 1736368719376, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368719377 XXXX 1736368719377, Thread 7904: XXXX 1736368719377, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368719476 XXXX 1736368719476, Thread 7904: XXXX 1736368719476, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368719477 XXXX 1736368719477, Thread 7904: XXXX 1736368719477, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368719576 XXXX 1736368719576, Thread 7904: XXXX 1736368719576, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368719577 XXXX 1736368719577, Thread 7904: XXXX 1736368719577, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368719676 XXXX 1736368719676, Thread 7904: XXXX 1736368719676, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368719677 XXXX 1736368719677, Thread 7904: XXXX 1736368719677, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368719776 XXXX 1736368719776, Thread 7904: XXXX 1736368719776, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368719777 XXXX 1736368719777, Thread 7904: XXXX 1736368719777, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368719876 XXXX 1736368719876, Thread 7904: XXXX 1736368719876, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368719877 XXXX 1736368719877, Thread 7904: XXXX 1736368719877, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368719976 XXXX 1736368719976, Thread 7904: XXXX 1736368719976, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368719977 XXXX 1736368719977, Thread 7904: XXXX 1736368719977, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368720077 XXXX 1736368720077, Thread 7904: XXXX 1736368720077, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368720077 XXXX 1736368720077, Thread 7904: XXXX 1736368720077, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368720177 XXXX 1736368720177, Thread 7904: XXXX 1736368720177, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368720178 XXXX 1736368720178, Thread 7904: XXXX 1736368720178, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368720277 XXXX 1736368720277, Thread 7904: XXXX 1736368720277, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368720278 XXXX 1736368720278, Thread 7904: XXXX 1736368720278, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368720377 XXXX 1736368720377, Thread 7904: XXXX 1736368720377, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368720378 XXXX 1736368720378, Thread 7904: XXXX 1736368720378, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368720477 XXXX 1736368720477, Thread 7904: XXXX 1736368720477, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368720478 XXXX 1736368720478, Thread 7904: XXXX 1736368720478, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368720577 XXXX 1736368720577, Thread 7904: XXXX 1736368720577, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368720578 XXXX 1736368720578, Thread 7904: XXXX 1736368720578, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368720677 XXXX 1736368720677, Thread 7904: XXXX 1736368720677, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368720678 XXXX 1736368720678, Thread 7904: XXXX 1736368720678, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368720777 XXXX 1736368720777, Thread 7904: XXXX 1736368720777, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368720778 XXXX 1736368720778, Thread 7904: XXXX 1736368720778, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368720877 XXXX 1736368720877, Thread 7904: XXXX 1736368720877, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368720878 XXXX 1736368720878, Thread 7904: XXXX 1736368720878, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368720977 XXXX 1736368720977, Thread 7904: XXXX 1736368720977, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368720978 XXXX 1736368720978, Thread 7904: XXXX 1736368720978, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368721077 XXXX 1736368721077, Thread 7904: XXXX 1736368721077, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368721078 XXXX 1736368721078, Thread 7904: XXXX 1736368721078, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368721177 XXXX 1736368721177, Thread 7904: XXXX 1736368721177, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368721178 XXXX 1736368721178, Thread 7904: XXXX 1736368721178, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368721277 XXXX 1736368721277, Thread 7904: XXXX 1736368721277, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368721278 XXXX 1736368721278, Thread 7904: XXXX 1736368721278, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368721377 XXXX 1736368721377, Thread 7904: XXXX 1736368721377, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368721378 XXXX 1736368721378, Thread 7904: XXXX 1736368721378, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368721478 XXXX 1736368721478, Thread 7904: XXXX 1736368721478, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368721478 XXXX 1736368721478, Thread 7904: XXXX 1736368721478, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368721577 XXXX 1736368721577, Thread 7904: XXXX 1736368721577, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368721578 XXXX 1736368721578, Thread 7904: XXXX 1736368721578, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368721677 XXXX 1736368721677, Thread 7904: XXXX 1736368721677, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368721678 XXXX 1736368721678, Thread 7904: XXXX 1736368721678, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368721777 XXXX 1736368721777, Thread 7904: XXXX 1736368721777, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368721778 XXXX 1736368721778, Thread 7904: XXXX 1736368721778, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368721877 XXXX 1736368721877, Thread 7904: XXXX 1736368721877, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368721878 XXXX 1736368721878, Thread 7904: XXXX 1736368721878, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368721977 XXXX 1736368721977, Thread 7904: XXXX 1736368721977, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368721978 XXXX 1736368721978, Thread 7904: XXXX 1736368721978, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368722077 XXXX 1736368722077, Thread 7904: XXXX 1736368722077, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368722078 XXXX 1736368722078, Thread 7904: XXXX 1736368722078, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368722177 XXXX 1736368722177, Thread 7904: XXXX 1736368722177, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368722178 XXXX 1736368722178, Thread 7904: XXXX 1736368722178, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368722277 XXXX 1736368722277, Thread 7904: XXXX 1736368722277, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368722278 XXXX 1736368722278, Thread 7904: XXXX 1736368722278, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368722378 XXXX 1736368722378, Thread 7904: XXXX 1736368722378, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368722378 XXXX 1736368722378, Thread 7904: XXXX 1736368722378, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368722477 XXXX 1736368722477, Thread 7904: XXXX 1736368722477, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368722478 XXXX 1736368722478, Thread 7904: XXXX 1736368722478, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368722578 XXXX 1736368722578, Thread 7904: XXXX 1736368722578, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368722578 XXXX 1736368722578, Thread 7904: XXXX 1736368722578, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368722678 XXXX 1736368722678, Thread 7904: XXXX 1736368722678, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368722679 XXXX 1736368722679, Thread 7904: XXXX 1736368722679, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368722778 XXXX 1736368722778, Thread 7904: XXXX 1736368722778, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368722779 XXXX 1736368722779, Thread 7904: XXXX 1736368722779, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368722878 XXXX 1736368722878, Thread 7904: XXXX 1736368722878, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368722879 XXXX 1736368722879, Thread 7904: XXXX 1736368722879, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368722979 XXXX 1736368722979, Thread 7904: XXXX 1736368722979, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368722979 XXXX 1736368722979, Thread 7904: XXXX 1736368722979, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368723080 XXXX 1736368723080, Thread 7904: XXXX 1736368723080, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368723080 XXXX 1736368723080, Thread 7904: XXXX 1736368723080, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368723180 XXXX 1736368723180, Thread 7904: XXXX 1736368723180, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368723180 XXXX 1736368723180, Thread 7904: XXXX 1736368723180, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368723280 XXXX 1736368723280, Thread 7904: XXXX 1736368723280, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368723280 XXXX 1736368723280, Thread 7904: XXXX 1736368723280, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368723380 XXXX 1736368723380, Thread 7904: XXXX 1736368723380, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368723380 XXXX 1736368723380, Thread 7904: XXXX 1736368723380, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368723480 XXXX 1736368723480, Thread 7904: XXXX 1736368723480, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368723480 XXXX 1736368723480, Thread 7904: XXXX 1736368723480, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368723580 XXXX 1736368723580, Thread 7904: XXXX 1736368723580, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368723580 XXXX 1736368723580, Thread 7904: XXXX 1736368723580, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368723681 XXXX 1736368723681, Thread 7904: XXXX 1736368723681, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368723681 XXXX 1736368723681, Thread 7904: XXXX 1736368723681, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368723781 XXXX 1736368723781, Thread 7904: XXXX 1736368723781, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368723781 XXXX 1736368723781, Thread 7904: XXXX 1736368723781, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368723882 XXXX 1736368723882, Thread 7904: XXXX 1736368723882, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368723882 XXXX 1736368723882, Thread 7904: XXXX 1736368723882, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368723983 XXXX 1736368723983, Thread 7904: XXXX 1736368723983, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368723983 XXXX 1736368723983, Thread 7904: XXXX 1736368723983, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368724083 XXXX 1736368724083, Thread 7904: XXXX 1736368724083, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368724083 XXXX 1736368724083, Thread 7904: XXXX 1736368724083, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368724182 XXXX 1736368724182, Thread 7904: XXXX 1736368724182, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368724183 XXXX 1736368724183, Thread 7904: XXXX 1736368724183, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368724283 XXXX 1736368724283, Thread 7904: XXXX 1736368724282, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368724283 XXXX 1736368724283, Thread 7904: XXXX 1736368724283, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368724382 XXXX 1736368724382, Thread 7904: XXXX 1736368724382, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368724383 XXXX 1736368724383, Thread 7904: XXXX 1736368724383, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368724483 XXXX 1736368724483, Thread 7904: XXXX 1736368724483, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368724483 XXXX 1736368724483, Thread 7904: XXXX 1736368724483, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368724583 XXXX 1736368724583, Thread 7904: XXXX 1736368724583, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368724583 XXXX 1736368724583, Thread 7904: XXXX 1736368724583, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368724683 XXXX 1736368724683, Thread 7904: XXXX 1736368724683, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368724683 XXXX 1736368724683, Thread 7904: XXXX 1736368724683, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368724783 XXXX 1736368724783, Thread 7904: XXXX 1736368724783, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368724783 XXXX 1736368724783, Thread 7904: XXXX 1736368724783, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368724882 XXXX 1736368724882, Thread 7904: XXXX 1736368724882, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368724883 XXXX 1736368724883, Thread 7904: XXXX 1736368724883, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368724983 XXXX 1736368724983, Thread 7904: XXXX 1736368724983, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368724983 XXXX 1736368724983, Thread 7904: XXXX 1736368724983, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368725083 XXXX 1736368725083, Thread 7904: XXXX 1736368725083, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368725083 XXXX 1736368725083, Thread 7904: XXXX 1736368725083, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368725184 XXXX 1736368725183, Thread 7904: XXXX 1736368725183, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368725184 XXXX 1736368725184, Thread 7904: XXXX 1736368725184, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368725283 XXXX 1736368725283, Thread 7904: XXXX 1736368725283, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368725284 XXXX 1736368725284, Thread 7904: XXXX 1736368725284, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368725384 XXXX 1736368725384, Thread 7904: XXXX 1736368725384, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368725384 XXXX 1736368725384, Thread 7904: XXXX 1736368725384, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368725485 XXXX 1736368725485, Thread 7904: XXXX 1736368725485, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368725485 XXXX 1736368725485, Thread 7904: XXXX 1736368725485, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368725584 XXXX 1736368725584, Thread 7904: XXXX 1736368725584, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368725585 XXXX 1736368725585, Thread 7904: XXXX 1736368725585, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368725685 XXXX 1736368725685, Thread 7904: XXXX 1736368725685, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368725685 XXXX 1736368725685, Thread 7904: XXXX 1736368725685, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368725785 XXXX 1736368725785, Thread 7904: XXXX 1736368725785, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368725785 XXXX 1736368725785, Thread 7904: XXXX 1736368725785, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368725885 XXXX 1736368725884, Thread 7904: XXXX 1736368725884, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368725885 XXXX 1736368725885, Thread 7904: XXXX 1736368725885, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368725985 XXXX 1736368725985, Thread 7904: XXXX 1736368725985, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368725985 XXXX 1736368725985, Thread 7904: XXXX 1736368725985, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368726085 XXXX 1736368726085, Thread 7904: XXXX 1736368726085, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368726085 XXXX 1736368726085, Thread 7904: XXXX 1736368726085, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368726184 XXXX 1736368726184, Thread 7904: XXXX 1736368726184, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368726185 XXXX 1736368726185, Thread 7904: XXXX 1736368726185, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368726285 XXXX 1736368726285, Thread 7904: XXXX 1736368726285, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368726285 XXXX 1736368726285, Thread 7904: XXXX 1736368726285, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368726386 XXXX 1736368726386, Thread 7904: XXXX 1736368726386, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368726386 XXXX 1736368726386, Thread 7904: XXXX 1736368726386, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368726487 XXXX 1736368726487, Thread 7904: XXXX 1736368726487, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368726487 XXXX 1736368726487, Thread 7904: XXXX 1736368726487, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368726588 XXXX 1736368726587, Thread 7904: XXXX 1736368726587, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368726588 XXXX 1736368726588, Thread 7904: XXXX 1736368726588, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368726688 XXXX 1736368726688, Thread 7904: XXXX 1736368726688, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368726688 XXXX 1736368726688, Thread 7904: XXXX 1736368726688, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368726789 XXXX 1736368726789, Thread 7904: XXXX 1736368726789, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368726789 XXXX 1736368726789, Thread 7904: XXXX 1736368726789, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368726890 XXXX 1736368726890, Thread 7904: XXXX 1736368726890, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368726890 XXXX 1736368726890, Thread 7904: XXXX 1736368726890, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368726991 XXXX 1736368726991, Thread 7904: XXXX 1736368726991, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368726991 XXXX 1736368726991, Thread 7904: XXXX 1736368726991, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368727092 XXXX 1736368727092, Thread 7904: XXXX 1736368727092, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368727092 XXXX 1736368727092, Thread 7904: XXXX 1736368727092, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368727192 XXXX 1736368727192, Thread 7904: XXXX 1736368727192, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368727192 XXXX 1736368727192, Thread 7904: XXXX 1736368727192, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368727293 XXXX 1736368727293, Thread 7904: XXXX 1736368727293, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368727293 XXXX 1736368727293, Thread 7904: XXXX 1736368727293, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368727394 XXXX 1736368727394, Thread 7904: XXXX 1736368727394, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368727394 XXXX 1736368727394, Thread 7904: XXXX 1736368727394, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368727495 XXXX 1736368727495, Thread 7904: XXXX 1736368727495, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368727495 XXXX 1736368727495, Thread 7904: XXXX 1736368727495, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368727596 XXXX 1736368727596, Thread 7904: XXXX 1736368727596, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368727596 XXXX 1736368727596, Thread 7904: XXXX 1736368727596, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368727697 XXXX 1736368727697, Thread 7904: XXXX 1736368727697, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368727697 XXXX 1736368727697, Thread 7904: XXXX 1736368727697, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368727797 XXXX 1736368727797, Thread 7904: XXXX 1736368727797, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368727797 XXXX 1736368727797, Thread 7904: XXXX 1736368727797, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368727898 XXXX 1736368727898, Thread 7904: XXXX 1736368727898, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368727898 XXXX 1736368727898, Thread 7904: XXXX 1736368727898, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368727999 XXXX 1736368727999, Thread 7904: XXXX 1736368727999, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368727999 XXXX 1736368727999, Thread 7904: XXXX 1736368727999, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368728100 XXXX 1736368728100, Thread 7904: XXXX 1736368728100, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368728100 XXXX 1736368728100, Thread 7904: XXXX 1736368728100, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368728201 XXXX 1736368728201, Thread 7904: XXXX 1736368728201, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368728201 XXXX 1736368728201, Thread 7904: XXXX 1736368728201, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368728302 XXXX 1736368728302, Thread 7904: XXXX 1736368728302, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368728302 XXXX 1736368728302, Thread 7904: XXXX 1736368728302, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368728402 XXXX 1736368728402, Thread 7904: XXXX 1736368728402, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368728402 XXXX 1736368728402, Thread 7904: XXXX 1736368728402, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368728503 XXXX 1736368728503, Thread 7904: XXXX 1736368728503, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368728503 XXXX 1736368728503, Thread 7904: XXXX 1736368728503, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368728603 XXXX 1736368728603, Thread 7904: XXXX 1736368728603, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368728603 XXXX 1736368728603, Thread 7904: XXXX 1736368728603, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368728704 XXXX 1736368728704, Thread 7904: XXXX 1736368728704, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368728704 XXXX 1736368728704, Thread 7904: XXXX 1736368728704, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368728804 XXXX 1736368728804, Thread 7904: XXXX 1736368728804, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368728804 XXXX 1736368728804, Thread 7904: XXXX 1736368728804, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368728905 XXXX 1736368728905, Thread 7904: XXXX 1736368728905, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368728905 XXXX 1736368728905, Thread 7904: XXXX 1736368728905, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368729006 XXXX 1736368729006, Thread 7904: XXXX 1736368729006, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368729006 XXXX 1736368729006, Thread 7904: XXXX 1736368729006, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368729107 XXXX 1736368729107, Thread 7904: XXXX 1736368729107, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368729107 XXXX 1736368729107, Thread 7904: XXXX 1736368729107, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368729208 XXXX 1736368729208, Thread 7904: XXXX 1736368729208, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368729208 XXXX 1736368729208, Thread 7904: XXXX 1736368729208, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368729309 XXXX 1736368729309, Thread 7904: XXXX 1736368729309, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368729309 XXXX 1736368729309, Thread 7904: XXXX 1736368729309, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368729410 XXXX 1736368729410, Thread 7904: XXXX 1736368729410, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368729410 XXXX 1736368729410, Thread 7904: XXXX 1736368729410, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368729510 XXXX 1736368729510, Thread 7904: XXXX 1736368729510, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368729510 XXXX 1736368729510, Thread 7904: XXXX 1736368729510, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368729611 XXXX 1736368729611, Thread 7904: XXXX 1736368729611, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368729611 XXXX 1736368729611, Thread 7904: XXXX 1736368729611, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368729712 XXXX 1736368729712, Thread 7904: XXXX 1736368729712, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368729712 XXXX 1736368729712, Thread 7904: XXXX 1736368729712, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368729813 XXXX 1736368729813, Thread 7904: XXXX 1736368729813, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368729813 XXXX 1736368729813, Thread 7904: XXXX 1736368729813, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368729914 XXXX 1736368729914, Thread 7904: XXXX 1736368729914, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368729914 XXXX 1736368729914, Thread 7904: XXXX 1736368729914, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368730015 XXXX 1736368730015, Thread 7904: XXXX 1736368730015, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368730015 XXXX 1736368730015, Thread 7904: XXXX 1736368730015, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368730116 XXXX 1736368730116, Thread 7904: XXXX 1736368730116, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368730116 XXXX 1736368730116, Thread 7904: XXXX 1736368730116, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368730217 XXXX 1736368730217, Thread 7904: XXXX 1736368730217, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368730217 XXXX 1736368730217, Thread 7904: XXXX 1736368730217, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368730318 XXXX 1736368730318, Thread 7904: XXXX 1736368730318, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368730318 XXXX 1736368730318, Thread 7904: XXXX 1736368730318, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368730419 XXXX 1736368730419, Thread 7904: XXXX 1736368730419, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368730419 XXXX 1736368730419, Thread 7904: XXXX 1736368730419, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368730520 XXXX 1736368730520, Thread 7904: XXXX 1736368730520, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368730520 XXXX 1736368730520, Thread 7904: XXXX 1736368730520, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368730621 XXXX 1736368730621, Thread 7904: XXXX 1736368730621, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368730621 XXXX 1736368730621, Thread 7904: XXXX 1736368730621, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368730722 XXXX 1736368730722, Thread 7904: XXXX 1736368730722, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368730722 XXXX 1736368730722, Thread 7904: XXXX 1736368730722, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368730823 XXXX 1736368730823, Thread 7904: XXXX 1736368730823, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368730823 XXXX 1736368730823, Thread 7904: XXXX 1736368730823, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368730924 XXXX 1736368730924, Thread 7904: XXXX 1736368730924, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368730924 XXXX 1736368730924, Thread 7904: XXXX 1736368730924, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368731025 XXXX 1736368731025, Thread 7904: XXXX 1736368731025, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368731025 XXXX 1736368731025, Thread 7904: XXXX 1736368731025, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368731126 XXXX 1736368731126, Thread 7904: XXXX 1736368731126, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368731126 XXXX 1736368731126, Thread 7904: XXXX 1736368731126, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368731227 XXXX 1736368731227, Thread 7904: XXXX 1736368731227, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368731227 XXXX 1736368731227, Thread 7904: XXXX 1736368731227, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368731328 XXXX 1736368731328, Thread 7904: XXXX 1736368731328, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368731328 XXXX 1736368731328, Thread 7904: XXXX 1736368731328, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368731429 XXXX 1736368731429, Thread 7904: XXXX 1736368731429, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368731429 XXXX 1736368731429, Thread 7904: XXXX 1736368731429, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368731530 XXXX 1736368731530, Thread 7904: XXXX 1736368731530, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368731530 XXXX 1736368731530, Thread 7904: XXXX 1736368731530, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368731631 XXXX 1736368731631, Thread 7904: XXXX 1736368731631, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368731631 XXXX 1736368731631, Thread 7904: XXXX 1736368731631, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368731732 XXXX 1736368731732, Thread 7904: XXXX 1736368731732, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368731732 XXXX 1736368731732, Thread 7904: XXXX 1736368731732, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368731833 XXXX 1736368731833, Thread 7904: XXXX 1736368731833, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368731833 XXXX 1736368731833, Thread 7904: XXXX 1736368731833, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368731934 XXXX 1736368731934, Thread 7904: XXXX 1736368731934, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368731934 XXXX 1736368731934, Thread 7904: XXXX 1736368731934, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368732035 XXXX 1736368732035, Thread 7904: XXXX 1736368732035, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368732035 XXXX 1736368732035, Thread 7904: XXXX 1736368732035, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368732136 XXXX 1736368732136, Thread 7904: XXXX 1736368732136, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368732136 XXXX 1736368732136, Thread 7904: XXXX 1736368732136, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368732237 XXXX 1736368732237, Thread 7904: XXXX 1736368732237, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368732237 XXXX 1736368732237, Thread 7904: XXXX 1736368732237, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368732338 XXXX 1736368732338, Thread 7904: XXXX 1736368732338, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368732338 XXXX 1736368732338, Thread 7904: XXXX 1736368732338, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368732439 XXXX 1736368732439, Thread 7904: XXXX 1736368732439, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368732439 XXXX 1736368732439, Thread 7904: XXXX 1736368732439, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368732540 XXXX 1736368732540, Thread 7904: XXXX 1736368732540, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368732540 XXXX 1736368732540, Thread 7904: XXXX 1736368732540, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368732641 XXXX 1736368732641, Thread 7904: XXXX 1736368732641, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368732641 XXXX 1736368732641, Thread 7904: XXXX 1736368732641, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368732742 XXXX 1736368732742, Thread 7904: XXXX 1736368732742, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368732742 XXXX 1736368732742, Thread 7904: XXXX 1736368732742, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368732843 XXXX 1736368732843, Thread 7904: XXXX 1736368732843, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368732843 XXXX 1736368732843, Thread 7904: XXXX 1736368732843, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368732944 XXXX 1736368732944, Thread 7904: XXXX 1736368732944, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368732944 XXXX 1736368732944, Thread 7904: XXXX 1736368732944, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368733045 XXXX 1736368733045, Thread 7904: XXXX 1736368733045, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368733045 XXXX 1736368733045, Thread 7904: XXXX 1736368733045, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368733146 XXXX 1736368733146, Thread 7904: XXXX 1736368733146, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368733146 XXXX 1736368733146, Thread 7904: XXXX 1736368733146, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368733247 XXXX 1736368733247, Thread 7904: XXXX 1736368733247, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368733247 XXXX 1736368733247, Thread 7904: XXXX 1736368733247, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368733348 XXXX 1736368733348, Thread 7904: XXXX 1736368733348, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368733348 XXXX 1736368733348, Thread 7904: XXXX 1736368733348, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368733449 XXXX 1736368733449, Thread 7904: XXXX 1736368733449, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368733449 XXXX 1736368733449, Thread 7904: XXXX 1736368733449, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368733550 XXXX 1736368733550, Thread 7904: XXXX 1736368733550, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368733550 XXXX 1736368733550, Thread 7904: XXXX 1736368733550, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368733651 XXXX 1736368733651, Thread 7904: XXXX 1736368733651, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368733651 XXXX 1736368733651, Thread 7904: XXXX 1736368733651, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368733752 XXXX 1736368733752, Thread 7904: XXXX 1736368733752, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368733752 XXXX 1736368733752, Thread 7904: XXXX 1736368733752, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368733853 XXXX 1736368733853, Thread 7904: XXXX 1736368733853, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368733853 XXXX 1736368733853, Thread 7904: XXXX 1736368733853, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368733954 XXXX 1736368733954, Thread 7904: XXXX 1736368733954, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368733954 XXXX 1736368733954, Thread 7904: XXXX 1736368733954, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368734055 XXXX 1736368734055, Thread 7904: XXXX 1736368734055, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368734055 XXXX 1736368734055, Thread 7904: XXXX 1736368734055, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368734156 XXXX 1736368734156, Thread 7904: XXXX 1736368734156, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368734156 XXXX 1736368734156, Thread 7904: XXXX 1736368734156, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368734257 XXXX 1736368734257, Thread 7904: XXXX 1736368734257, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368734257 XXXX 1736368734257, Thread 7904: XXXX 1736368734257, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368734358 XXXX 1736368734358, Thread 7904: XXXX 1736368734358, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368734358 XXXX 1736368734358, Thread 7904: XXXX 1736368734358, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368734459 XXXX 1736368734459, Thread 7904: XXXX 1736368734459, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368734459 XXXX 1736368734459, Thread 7904: XXXX 1736368734459, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368734560 XXXX 1736368734560, Thread 7904: XXXX 1736368734560, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368734560 XXXX 1736368734560, Thread 7904: XXXX 1736368734560, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368734661 XXXX 1736368734661, Thread 7904: XXXX 1736368734661, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368734661 XXXX 1736368734661, Thread 7904: XXXX 1736368734661, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368734762 XXXX 1736368734762, Thread 7904: XXXX 1736368734762, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368734762 XXXX 1736368734762, Thread 7904: XXXX 1736368734762, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368734863 XXXX 1736368734863, Thread 7904: XXXX 1736368734863, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368734863 XXXX 1736368734863, Thread 7904: XXXX 1736368734863, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368734964 XXXX 1736368734964, Thread 7904: XXXX 1736368734964, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368734964 XXXX 1736368734964, Thread 7904: XXXX 1736368734964, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368735064 XXXX 1736368735064, Thread 7904: XXXX 1736368735064, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368735064 XXXX 1736368735064, Thread 7904: XXXX 1736368735064, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368735165 XXXX 1736368735165, Thread 7904: XXXX 1736368735165, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368735165 XXXX 1736368735165, Thread 7904: XXXX 1736368735165, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368735265 XXXX 1736368735265, Thread 7904: XXXX 1736368735265, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368735265 XXXX 1736368735265, Thread 7904: XXXX 1736368735265, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368735366 XXXX 1736368735366, Thread 7904: XXXX 1736368735366, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368735366 XXXX 1736368735366, Thread 7904: XXXX 1736368735366, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368735467 XXXX 1736368735467, Thread 7904: XXXX 1736368735467, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368735467 XXXX 1736368735467, Thread 7904: XXXX 1736368735467, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368735568 XXXX 1736368735568, Thread 7904: XXXX 1736368735568, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368735568 XXXX 1736368735568, Thread 7904: XXXX 1736368735568, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368735668 XXXX 1736368735668, Thread 7904: XXXX 1736368735668, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368735668 XXXX 1736368735668, Thread 7904: XXXX 1736368735668, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368735769 XXXX 1736368735769, Thread 7904: XXXX 1736368735769, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368735769 XXXX 1736368735769, Thread 7904: XXXX 1736368735769, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368735870 XXXX 1736368735870, Thread 7904: XXXX 1736368735870, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368735870 XXXX 1736368735870, Thread 7904: XXXX 1736368735870, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368735971 XXXX 1736368735971, Thread 7904: XXXX 1736368735971, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368735971 XXXX 1736368735971, Thread 7904: XXXX 1736368735971, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368736071 XXXX 1736368736071, Thread 7904: XXXX 1736368736071, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368736071 XXXX 1736368736071, Thread 7904: XXXX 1736368736071, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368736172 XXXX 1736368736172, Thread 7904: XXXX 1736368736172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368736172 XXXX 1736368736172, Thread 7904: XXXX 1736368736172, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368736272 XXXX 1736368736272, Thread 7904: XXXX 1736368736272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368736272 XXXX 1736368736272, Thread 7904: XXXX 1736368736272, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368736372 XXXX 1736368736372, Thread 7904: XXXX 1736368736372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368736372 XXXX 1736368736372, Thread 7904: XXXX 1736368736372, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368736472 XXXX 1736368736472, Thread 7904: XXXX 1736368736472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368736472 XXXX 1736368736472, Thread 7904: XXXX 1736368736472, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368736572 XXXX 1736368736572, Thread 7904: XXXX 1736368736572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368736572 XXXX 1736368736572, Thread 7904: XXXX 1736368736572, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368736672 XXXX 1736368736672, Thread 7904: XXXX 1736368736672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368736672 XXXX 1736368736672, Thread 7904: XXXX 1736368736672, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368736772 XXXX 1736368736772, Thread 7904: XXXX 1736368736772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368736772 XXXX 1736368736772, Thread 7904: XXXX 1736368736772, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368736872 XXXX 1736368736872, Thread 7904: XXXX 1736368736872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368736872 XXXX 1736368736872, Thread 7904: XXXX 1736368736872, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368736972 XXXX 1736368736972, Thread 7904: XXXX 1736368736972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368736972 XXXX 1736368736972, Thread 7904: XXXX 1736368736972, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368737072 XXXX 1736368737072, Thread 7904: XXXX 1736368737072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368737072 XXXX 1736368737072, Thread 7904: XXXX 1736368737072, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368737172 XXXX 1736368737172, Thread 7904: XXXX 1736368737172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368737172 XXXX 1736368737172, Thread 7904: XXXX 1736368737172, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368737272 XXXX 1736368737272, Thread 7904: XXXX 1736368737272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368737272 XXXX 1736368737272, Thread 7904: XXXX 1736368737272, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368737372 XXXX 1736368737372, Thread 7904: XXXX 1736368737372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368737373 XXXX 1736368737373, Thread 7904: XXXX 1736368737373, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368737472 XXXX 1736368737472, Thread 7904: XXXX 1736368737472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368737472 XXXX 1736368737472, Thread 7904: XXXX 1736368737472, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368737572 XXXX 1736368737572, Thread 7904: XXXX 1736368737572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368737572 XXXX 1736368737572, Thread 7904: XXXX 1736368737572, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368737672 XXXX 1736368737672, Thread 7904: XXXX 1736368737672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368737672 XXXX 1736368737672, Thread 7904: XXXX 1736368737672, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368737772 XXXX 1736368737772, Thread 7904: XXXX 1736368737772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368737772 XXXX 1736368737772, Thread 7904: XXXX 1736368737772, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368737872 XXXX 1736368737872, Thread 7904: XXXX 1736368737872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368737872 XXXX 1736368737872, Thread 7904: XXXX 1736368737872, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368737972 XXXX 1736368737972, Thread 7904: XXXX 1736368737972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368737972 XXXX 1736368737972, Thread 7904: XXXX 1736368737972, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368738072 XXXX 1736368738072, Thread 7904: XXXX 1736368738072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368738072 XXXX 1736368738072, Thread 7904: XXXX 1736368738072, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368738172 XXXX 1736368738172, Thread 7904: XXXX 1736368738172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368738172 XXXX 1736368738172, Thread 7904: XXXX 1736368738172, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368738272 XXXX 1736368738272, Thread 7904: XXXX 1736368738272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368738272 XXXX 1736368738272, Thread 7904: XXXX 1736368738272, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368738372 XXXX 1736368738372, Thread 7904: XXXX 1736368738372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368738372 XXXX 1736368738372, Thread 7904: XXXX 1736368738372, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368738472 XXXX 1736368738472, Thread 7904: XXXX 1736368738472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368738472 XXXX 1736368738472, Thread 7904: XXXX 1736368738472, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368738572 XXXX 1736368738572, Thread 7904: XXXX 1736368738572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368738572 XXXX 1736368738572, Thread 7904: XXXX 1736368738572, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368738672 XXXX 1736368738672, Thread 7904: XXXX 1736368738672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368738672 XXXX 1736368738672, Thread 7904: XXXX 1736368738672, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368738772 XXXX 1736368738772, Thread 7904: XXXX 1736368738772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368738772 XXXX 1736368738772, Thread 7904: XXXX 1736368738772, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368738872 XXXX 1736368738872, Thread 7904: XXXX 1736368738872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368738872 XXXX 1736368738872, Thread 7904: XXXX 1736368738872, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368738972 XXXX 1736368738972, Thread 7904: XXXX 1736368738972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368738972 XXXX 1736368738972, Thread 7904: XXXX 1736368738972, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368739072 XXXX 1736368739072, Thread 7904: XXXX 1736368739072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368739072 XXXX 1736368739072, Thread 7904: XXXX 1736368739072, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368739172 XXXX 1736368739172, Thread 7904: XXXX 1736368739172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368739172 XXXX 1736368739172, Thread 7904: XXXX 1736368739172, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368739272 XXXX 1736368739272, Thread 7904: XXXX 1736368739272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368739272 XXXX 1736368739272, Thread 7904: XXXX 1736368739272, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368739372 XXXX 1736368739372, Thread 7904: XXXX 1736368739372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368739372 XXXX 1736368739372, Thread 7904: XXXX 1736368739372, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368739472 XXXX 1736368739472, Thread 7904: XXXX 1736368739472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368739472 XXXX 1736368739472, Thread 7904: XXXX 1736368739472, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368739572 XXXX 1736368739572, Thread 7904: XXXX 1736368739572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368739572 XXXX 1736368739572, Thread 7904: XXXX 1736368739572, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368739672 XXXX 1736368739672, Thread 7904: XXXX 1736368739672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368739672 XXXX 1736368739672, Thread 7904: XXXX 1736368739672, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368739772 XXXX 1736368739772, Thread 7904: XXXX 1736368739772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368739772 XXXX 1736368739772, Thread 7904: XXXX 1736368739772, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368739872 XXXX 1736368739872, Thread 7904: XXXX 1736368739872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368739872 XXXX 1736368739872, Thread 7904: XXXX 1736368739872, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368739972 XXXX 1736368739972, Thread 7904: XXXX 1736368739972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368739972 XXXX 1736368739972, Thread 7904: XXXX 1736368739972, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368740072 XXXX 1736368740072, Thread 7904: XXXX 1736368740072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368740072 XXXX 1736368740072, Thread 7904: XXXX 1736368740072, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368740172 XXXX 1736368740172, Thread 7904: XXXX 1736368740172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368740173 XXXX 1736368740173, Thread 7904: XXXX 1736368740173, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368740272 XXXX 1736368740272, Thread 7904: XXXX 1736368740272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368740272 XXXX 1736368740272, Thread 7904: XXXX 1736368740272, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368740372 XXXX 1736368740372, Thread 7904: XXXX 1736368740372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368740372 XXXX 1736368740372, Thread 7904: XXXX 1736368740372, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368740472 XXXX 1736368740472, Thread 7904: XXXX 1736368740472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368740473 XXXX 1736368740473, Thread 7904: XXXX 1736368740473, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368740572 XXXX 1736368740572, Thread 7904: XXXX 1736368740572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368740573 XXXX 1736368740573, Thread 7904: XXXX 1736368740573, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368740672 XXXX 1736368740672, Thread 7904: XXXX 1736368740672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368740673 XXXX 1736368740673, Thread 7904: XXXX 1736368740673, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368740772 XXXX 1736368740772, Thread 7904: XXXX 1736368740772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368740772 XXXX 1736368740772, Thread 7904: XXXX 1736368740772, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368740872 XXXX 1736368740872, Thread 7904: XXXX 1736368740872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368740872 XXXX 1736368740872, Thread 7904: XXXX 1736368740872, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368740972 XXXX 1736368740972, Thread 7904: XXXX 1736368740972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368740972 XXXX 1736368740972, Thread 7904: XXXX 1736368740972, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368741072 XXXX 1736368741072, Thread 7904: XXXX 1736368741072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368741073 XXXX 1736368741073, Thread 7904: XXXX 1736368741073, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368741172 XXXX 1736368741172, Thread 7904: XXXX 1736368741172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368741173 XXXX 1736368741173, Thread 7904: XXXX 1736368741173, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368741272 XXXX 1736368741272, Thread 7904: XXXX 1736368741272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368741273 XXXX 1736368741273, Thread 7904: XXXX 1736368741273, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368741372 XXXX 1736368741372, Thread 7904: XXXX 1736368741372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368741373 XXXX 1736368741373, Thread 7904: XXXX 1736368741373, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368741472 XXXX 1736368741472, Thread 7904: XXXX 1736368741472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368741473 XXXX 1736368741473, Thread 7904: XXXX 1736368741473, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368741572 XXXX 1736368741572, Thread 7904: XXXX 1736368741572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368741573 XXXX 1736368741573, Thread 7904: XXXX 1736368741573, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368741672 XXXX 1736368741672, Thread 7904: XXXX 1736368741672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368741673 XXXX 1736368741673, Thread 7904: XXXX 1736368741673, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368741772 XXXX 1736368741772, Thread 7904: XXXX 1736368741772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368741773 XXXX 1736368741773, Thread 7904: XXXX 1736368741773, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368741872 XXXX 1736368741872, Thread 7904: XXXX 1736368741872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368741873 XXXX 1736368741873, Thread 7904: XXXX 1736368741873, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368741972 XXXX 1736368741972, Thread 7904: XXXX 1736368741972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368741973 XXXX 1736368741973, Thread 7904: XXXX 1736368741973, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368742072 XXXX 1736368742072, Thread 7904: XXXX 1736368742072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368742073 XXXX 1736368742073, Thread 7904: XXXX 1736368742073, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368742172 XXXX 1736368742172, Thread 7904: XXXX 1736368742172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368742173 XXXX 1736368742173, Thread 7904: XXXX 1736368742173, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368742272 XXXX 1736368742272, Thread 7904: XXXX 1736368742272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368742273 XXXX 1736368742273, Thread 7904: XXXX 1736368742273, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368742372 XXXX 1736368742372, Thread 7904: XXXX 1736368742372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368742373 XXXX 1736368742373, Thread 7904: XXXX 1736368742373, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368742472 XXXX 1736368742472, Thread 7904: XXXX 1736368742472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368742473 XXXX 1736368742473, Thread 7904: XXXX 1736368742473, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368742572 XXXX 1736368742572, Thread 7904: XXXX 1736368742572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368742573 XXXX 1736368742573, Thread 7904: XXXX 1736368742573, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368742672 XXXX 1736368742672, Thread 7904: XXXX 1736368742672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368742673 XXXX 1736368742673, Thread 7904: XXXX 1736368742673, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368742772 XXXX 1736368742772, Thread 7904: XXXX 1736368742772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368742773 XXXX 1736368742773, Thread 7904: XXXX 1736368742773, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368742872 XXXX 1736368742872, Thread 7904: XXXX 1736368742872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368742873 XXXX 1736368742873, Thread 7904: XXXX 1736368742873, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368742972 XXXX 1736368742972, Thread 7904: XXXX 1736368742972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368742973 XXXX 1736368742973, Thread 7904: XXXX 1736368742973, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368743072 XXXX 1736368743072, Thread 7904: XXXX 1736368743072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368743073 XXXX 1736368743073, Thread 7904: XXXX 1736368743073, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368743172 XXXX 1736368743172, Thread 7904: XXXX 1736368743172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368743173 XXXX 1736368743173, Thread 7904: XXXX 1736368743173, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368743272 XXXX 1736368743272, Thread 7904: XXXX 1736368743272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368743273 XXXX 1736368743273, Thread 7904: XXXX 1736368743273, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368743372 XXXX 1736368743372, Thread 7904: XXXX 1736368743372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368743373 XXXX 1736368743373, Thread 7904: XXXX 1736368743373, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368743472 XXXX 1736368743472, Thread 7904: XXXX 1736368743472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368743473 XXXX 1736368743473, Thread 7904: XXXX 1736368743473, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368743572 XXXX 1736368743572, Thread 7904: XXXX 1736368743572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368743573 XXXX 1736368743573, Thread 7904: XXXX 1736368743573, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368743672 XXXX 1736368743672, Thread 7904: XXXX 1736368743672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368743673 XXXX 1736368743673, Thread 7904: XXXX 1736368743673, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368743772 XXXX 1736368743772, Thread 7904: XXXX 1736368743772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368743773 XXXX 1736368743773, Thread 7904: XXXX 1736368743773, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368743872 XXXX 1736368743872, Thread 7904: XXXX 1736368743872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368743873 XXXX 1736368743873, Thread 7904: XXXX 1736368743873, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368743972 XXXX 1736368743972, Thread 7904: XXXX 1736368743972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368743973 XXXX 1736368743973, Thread 7904: XXXX 1736368743973, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368744072 XXXX 1736368744072, Thread 7904: XXXX 1736368744072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368744073 XXXX 1736368744073, Thread 7904: XXXX 1736368744073, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368744172 XXXX 1736368744172, Thread 7904: XXXX 1736368744172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368744173 XXXX 1736368744173, Thread 7904: XXXX 1736368744173, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368744272 XXXX 1736368744272, Thread 7904: XXXX 1736368744272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368744273 XXXX 1736368744273, Thread 7904: XXXX 1736368744273, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368744372 XXXX 1736368744372, Thread 7904: XXXX 1736368744372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368744373 XXXX 1736368744373, Thread 7904: XXXX 1736368744373, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368744472 XXXX 1736368744472, Thread 7904: XXXX 1736368744472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368744473 XXXX 1736368744473, Thread 7904: XXXX 1736368744473, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368744572 XXXX 1736368744572, Thread 7904: XXXX 1736368744572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368744573 XXXX 1736368744573, Thread 7904: XXXX 1736368744573, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368744672 XXXX 1736368744672, Thread 7904: XXXX 1736368744672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368744673 XXXX 1736368744673, Thread 7904: XXXX 1736368744673, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368744772 XXXX 1736368744772, Thread 7904: XXXX 1736368744772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368744773 XXXX 1736368744773, Thread 7904: XXXX 1736368744773, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368744872 XXXX 1736368744872, Thread 7904: XXXX 1736368744872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368744873 XXXX 1736368744873, Thread 7904: XXXX 1736368744873, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368744972 XXXX 1736368744972, Thread 7904: XXXX 1736368744972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368744973 XXXX 1736368744973, Thread 7904: XXXX 1736368744973, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368745072 XXXX 1736368745072, Thread 7904: XXXX 1736368745072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368745073 XXXX 1736368745073, Thread 7904: XXXX 1736368745073, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368745172 XXXX 1736368745172, Thread 7904: XXXX 1736368745172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368745173 XXXX 1736368745173, Thread 7904: XXXX 1736368745173, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368745272 XXXX 1736368745272, Thread 7904: XXXX 1736368745272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368745273 XXXX 1736368745273, Thread 7904: XXXX 1736368745273, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368745372 XXXX 1736368745372, Thread 7904: XXXX 1736368745372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368745373 XXXX 1736368745373, Thread 7904: XXXX 1736368745373, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368745472 XXXX 1736368745472, Thread 7904: XXXX 1736368745472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368745473 XXXX 1736368745473, Thread 7904: XXXX 1736368745473, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368745572 XXXX 1736368745572, Thread 7904: XXXX 1736368745572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368745573 XXXX 1736368745573, Thread 7904: XXXX 1736368745573, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368745672 XXXX 1736368745672, Thread 7904: XXXX 1736368745672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368745673 XXXX 1736368745673, Thread 7904: XXXX 1736368745673, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368745772 XXXX 1736368745772, Thread 7904: XXXX 1736368745772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368745773 XXXX 1736368745773, Thread 7904: XXXX 1736368745773, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368745872 XXXX 1736368745872, Thread 7904: XXXX 1736368745872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368745873 XXXX 1736368745873, Thread 7904: XXXX 1736368745873, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368745972 XXXX 1736368745972, Thread 7904: XXXX 1736368745972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368745973 XXXX 1736368745973, Thread 7904: XXXX 1736368745973, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368746072 XXXX 1736368746072, Thread 7904: XXXX 1736368746072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368746073 XXXX 1736368746073, Thread 7904: XXXX 1736368746073, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368746172 XXXX 1736368746172, Thread 7904: XXXX 1736368746172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368746173 XXXX 1736368746173, Thread 7904: XXXX 1736368746173, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368746272 XXXX 1736368746272, Thread 7904: XXXX 1736368746272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368746273 XXXX 1736368746273, Thread 7904: XXXX 1736368746273, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368746372 XXXX 1736368746372, Thread 7904: XXXX 1736368746372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368746373 XXXX 1736368746373, Thread 7904: XXXX 1736368746373, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368746472 XXXX 1736368746472, Thread 7904: XXXX 1736368746472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368746473 XXXX 1736368746473, Thread 7904: XXXX 1736368746473, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368746572 XXXX 1736368746572, Thread 7904: XXXX 1736368746572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368746573 XXXX 1736368746573, Thread 7904: XXXX 1736368746573, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368746672 XXXX 1736368746672, Thread 7904: XXXX 1736368746672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368746673 XXXX 1736368746673, Thread 7904: XXXX 1736368746673, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368746772 XXXX 1736368746772, Thread 7904: XXXX 1736368746772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368746773 XXXX 1736368746773, Thread 7904: XXXX 1736368746773, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368746872 XXXX 1736368746872, Thread 7904: XXXX 1736368746872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368746873 XXXX 1736368746873, Thread 7904: XXXX 1736368746873, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368746972 XXXX 1736368746972, Thread 7904: XXXX 1736368746972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368746973 XXXX 1736368746973, Thread 7904: XXXX 1736368746973, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368747072 XXXX 1736368747072, Thread 7904: XXXX 1736368747072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368747073 XXXX 1736368747073, Thread 7904: XXXX 1736368747073, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368747172 XXXX 1736368747172, Thread 7904: XXXX 1736368747172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368747173 XXXX 1736368747173, Thread 7904: XXXX 1736368747173, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368747272 XXXX 1736368747272, Thread 7904: XXXX 1736368747272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368747273 XXXX 1736368747273, Thread 7904: XXXX 1736368747273, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368747372 XXXX 1736368747372, Thread 7904: XXXX 1736368747372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368747373 XXXX 1736368747373, Thread 7904: XXXX 1736368747373, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368747472 XXXX 1736368747472, Thread 7904: XXXX 1736368747472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368747473 XXXX 1736368747473, Thread 7904: XXXX 1736368747473, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368747572 XXXX 1736368747572, Thread 7904: XXXX 1736368747572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368747573 XXXX 1736368747573, Thread 7904: XXXX 1736368747573, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368747672 XXXX 1736368747672, Thread 7904: XXXX 1736368747672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368747673 XXXX 1736368747673, Thread 7904: XXXX 1736368747673, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368747772 XXXX 1736368747772, Thread 7904: XXXX 1736368747772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368747773 XXXX 1736368747773, Thread 7904: XXXX 1736368747773, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368747872 XXXX 1736368747872, Thread 7904: XXXX 1736368747872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368747873 XXXX 1736368747873, Thread 7904: XXXX 1736368747873, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368747972 XXXX 1736368747972, Thread 7904: XXXX 1736368747972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368747973 XXXX 1736368747973, Thread 7904: XXXX 1736368747973, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368748072 XXXX 1736368748072, Thread 7904: XXXX 1736368748072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368748073 XXXX 1736368748073, Thread 7904: XXXX 1736368748073, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368748172 XXXX 1736368748172, Thread 7904: XXXX 1736368748172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368748173 XXXX 1736368748173, Thread 7904: XXXX 1736368748173, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368748272 XXXX 1736368748272, Thread 7904: XXXX 1736368748272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368748273 XXXX 1736368748273, Thread 7904: XXXX 1736368748273, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368748372 XXXX 1736368748372, Thread 7904: XXXX 1736368748372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368748373 XXXX 1736368748373, Thread 7904: XXXX 1736368748373, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368748472 XXXX 1736368748472, Thread 7904: XXXX 1736368748472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368748473 XXXX 1736368748473, Thread 7904: XXXX 1736368748473, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368748572 XXXX 1736368748572, Thread 7904: XXXX 1736368748572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368748573 XXXX 1736368748573, Thread 7904: XXXX 1736368748573, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368748672 XXXX 1736368748672, Thread 7904: XXXX 1736368748672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368748673 XXXX 1736368748673, Thread 7904: XXXX 1736368748673, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368748772 XXXX 1736368748772, Thread 7904: XXXX 1736368748772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368748773 XXXX 1736368748773, Thread 7904: XXXX 1736368748773, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368748872 XXXX 1736368748872, Thread 7904: XXXX 1736368748872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368748873 XXXX 1736368748873, Thread 7904: XXXX 1736368748873, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368748972 XXXX 1736368748972, Thread 7904: XXXX 1736368748972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368748973 XXXX 1736368748973, Thread 7904: XXXX 1736368748973, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368749072 XXXX 1736368749072, Thread 7904: XXXX 1736368749072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368749073 XXXX 1736368749073, Thread 7904: XXXX 1736368749073, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368749172 XXXX 1736368749172, Thread 7904: XXXX 1736368749172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368749173 XXXX 1736368749173, Thread 7904: XXXX 1736368749173, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368749272 XXXX 1736368749272, Thread 7904: XXXX 1736368749272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368749273 XXXX 1736368749273, Thread 7904: XXXX 1736368749273, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368749372 XXXX 1736368749372, Thread 7904: XXXX 1736368749372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368749373 XXXX 1736368749373, Thread 7904: XXXX 1736368749373, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368749472 XXXX 1736368749472, Thread 7904: XXXX 1736368749472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368749473 XXXX 1736368749473, Thread 7904: XXXX 1736368749473, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368749572 XXXX 1736368749572, Thread 7904: XXXX 1736368749572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368749573 XXXX 1736368749573, Thread 7904: XXXX 1736368749573, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368749672 XXXX 1736368749672, Thread 7904: XXXX 1736368749672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368749673 XXXX 1736368749673, Thread 7904: XXXX 1736368749673, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368749772 XXXX 1736368749772, Thread 7904: XXXX 1736368749772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368749773 XXXX 1736368749773, Thread 7904: XXXX 1736368749773, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368749872 XXXX 1736368749872, Thread 7904: XXXX 1736368749872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368749873 XXXX 1736368749873, Thread 7904: XXXX 1736368749873, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368749972 XXXX 1736368749972, Thread 7904: XXXX 1736368749972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368749973 XXXX 1736368749973, Thread 7904: XXXX 1736368749973, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368750072 XXXX 1736368750072, Thread 7904: XXXX 1736368750072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368750073 XXXX 1736368750073, Thread 7904: XXXX 1736368750073, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368750172 XXXX 1736368750172, Thread 7904: XXXX 1736368750172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368750173 XXXX 1736368750173, Thread 7904: XXXX 1736368750173, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368750272 XXXX 1736368750272, Thread 7904: XXXX 1736368750272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368750273 XXXX 1736368750273, Thread 7904: XXXX 1736368750273, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368750372 XXXX 1736368750372, Thread 7904: XXXX 1736368750372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368750373 XXXX 1736368750373, Thread 7904: XXXX 1736368750373, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368750472 XXXX 1736368750472, Thread 7904: XXXX 1736368750472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368750473 XXXX 1736368750473, Thread 7904: XXXX 1736368750473, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368750572 XXXX 1736368750572, Thread 7904: XXXX 1736368750572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368750573 XXXX 1736368750573, Thread 7904: XXXX 1736368750573, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368750672 XXXX 1736368750672, Thread 7904: XXXX 1736368750672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368750673 XXXX 1736368750673, Thread 7904: XXXX 1736368750673, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368750772 XXXX 1736368750772, Thread 7904: XXXX 1736368750772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368750773 XXXX 1736368750773, Thread 7904: XXXX 1736368750773, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368750872 XXXX 1736368750872, Thread 7904: XXXX 1736368750872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368750873 XXXX 1736368750873, Thread 7904: XXXX 1736368750873, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368750972 XXXX 1736368750972, Thread 7904: XXXX 1736368750972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368750973 XXXX 1736368750973, Thread 7904: XXXX 1736368750973, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368751072 XXXX 1736368751072, Thread 7904: XXXX 1736368751072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368751073 XXXX 1736368751073, Thread 7904: XXXX 1736368751073, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368751172 XXXX 1736368751172, Thread 7904: XXXX 1736368751172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368751173 XXXX 1736368751173, Thread 7904: XXXX 1736368751173, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368751272 XXXX 1736368751272, Thread 7904: XXXX 1736368751272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368751273 XXXX 1736368751273, Thread 7904: XXXX 1736368751273, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368751372 XXXX 1736368751372, Thread 7904: XXXX 1736368751372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368751373 XXXX 1736368751373, Thread 7904: XXXX 1736368751373, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368751472 XXXX 1736368751472, Thread 7904: XXXX 1736368751472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368751473 XXXX 1736368751473, Thread 7904: XXXX 1736368751473, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368751572 XXXX 1736368751572, Thread 7904: XXXX 1736368751572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368751573 XXXX 1736368751573, Thread 7904: XXXX 1736368751573, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368751672 XXXX 1736368751672, Thread 7904: XXXX 1736368751672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368751673 XXXX 1736368751673, Thread 7904: XXXX 1736368751673, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368751772 XXXX 1736368751772, Thread 7904: XXXX 1736368751772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368751773 XXXX 1736368751773, Thread 7904: XXXX 1736368751773, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368751872 XXXX 1736368751872, Thread 7904: XXXX 1736368751872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368751873 XXXX 1736368751873, Thread 7904: XXXX 1736368751873, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368751972 XXXX 1736368751972, Thread 7904: XXXX 1736368751972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368751973 XXXX 1736368751973, Thread 7904: XXXX 1736368751973, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368752072 XXXX 1736368752072, Thread 7904: XXXX 1736368752072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368752073 XXXX 1736368752073, Thread 7904: XXXX 1736368752073, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368752172 XXXX 1736368752172, Thread 7904: XXXX 1736368752172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368752173 XXXX 1736368752173, Thread 7904: XXXX 1736368752173, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368752272 XXXX 1736368752272, Thread 7904: XXXX 1736368752272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368752273 XXXX 1736368752273, Thread 7904: XXXX 1736368752273, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368752372 XXXX 1736368752372, Thread 7904: XXXX 1736368752372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368752373 XXXX 1736368752373, Thread 7904: XXXX 1736368752373, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368752472 XXXX 1736368752472, Thread 7904: XXXX 1736368752472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368752473 XXXX 1736368752473, Thread 7904: XXXX 1736368752473, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368752572 XXXX 1736368752572, Thread 7904: XXXX 1736368752572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368752573 XXXX 1736368752573, Thread 7904: XXXX 1736368752573, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368752672 XXXX 1736368752672, Thread 7904: XXXX 1736368752672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368752673 XXXX 1736368752673, Thread 7904: XXXX 1736368752673, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368752772 XXXX 1736368752772, Thread 7904: XXXX 1736368752772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368752773 XXXX 1736368752773, Thread 7904: XXXX 1736368752773, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368752872 XXXX 1736368752872, Thread 7904: XXXX 1736368752872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368752873 XXXX 1736368752873, Thread 7904: XXXX 1736368752873, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368752972 XXXX 1736368752972, Thread 7904: XXXX 1736368752972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368752973 XXXX 1736368752973, Thread 7904: XXXX 1736368752973, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368753072 XXXX 1736368753072, Thread 7904: XXXX 1736368753072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368753073 XXXX 1736368753073, Thread 7904: XXXX 1736368753073, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368753172 XXXX 1736368753172, Thread 7904: XXXX 1736368753172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368753173 XXXX 1736368753173, Thread 7904: XXXX 1736368753173, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368753272 XXXX 1736368753272, Thread 7904: XXXX 1736368753272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368753273 XXXX 1736368753273, Thread 7904: XXXX 1736368753273, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368753372 XXXX 1736368753372, Thread 7904: XXXX 1736368753372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368753373 XXXX 1736368753373, Thread 7904: XXXX 1736368753373, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368753472 XXXX 1736368753472, Thread 7904: XXXX 1736368753472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368753473 XXXX 1736368753473, Thread 7904: XXXX 1736368753473, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368753572 XXXX 1736368753572, Thread 7904: XXXX 1736368753572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368753573 XXXX 1736368753573, Thread 7904: XXXX 1736368753573, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368753672 XXXX 1736368753672, Thread 7904: XXXX 1736368753672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368753673 XXXX 1736368753673, Thread 7904: XXXX 1736368753673, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368753772 XXXX 1736368753772, Thread 7904: XXXX 1736368753772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368753773 XXXX 1736368753773, Thread 7904: XXXX 1736368753773, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368753872 XXXX 1736368753872, Thread 7904: XXXX 1736368753872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368753873 XXXX 1736368753873, Thread 7904: XXXX 1736368753873, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368753972 XXXX 1736368753972, Thread 7904: XXXX 1736368753972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368753973 XXXX 1736368753973, Thread 7904: XXXX 1736368753973, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368754072 XXXX 1736368754072, Thread 7904: XXXX 1736368754072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368754073 XXXX 1736368754073, Thread 7904: XXXX 1736368754073, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368754172 XXXX 1736368754172, Thread 7904: XXXX 1736368754172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368754173 XXXX 1736368754173, Thread 7904: XXXX 1736368754173, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368754272 XXXX 1736368754272, Thread 7904: XXXX 1736368754272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368754273 XXXX 1736368754273, Thread 7904: XXXX 1736368754273, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368754372 XXXX 1736368754372, Thread 7904: XXXX 1736368754372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368754373 XXXX 1736368754373, Thread 7904: XXXX 1736368754373, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368754472 XXXX 1736368754472, Thread 7904: XXXX 1736368754472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368754473 XXXX 1736368754473, Thread 7904: XXXX 1736368754473, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368754572 XXXX 1736368754572, Thread 7904: XXXX 1736368754572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368754573 XXXX 1736368754573, Thread 7904: XXXX 1736368754573, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368754672 XXXX 1736368754672, Thread 7904: XXXX 1736368754672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368754673 XXXX 1736368754673, Thread 7904: XXXX 1736368754673, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368754772 XXXX 1736368754772, Thread 7904: XXXX 1736368754772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368754773 XXXX 1736368754773, Thread 7904: XXXX 1736368754773, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368754872 XXXX 1736368754872, Thread 7904: XXXX 1736368754872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368754873 XXXX 1736368754873, Thread 7904: XXXX 1736368754873, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368754972 XXXX 1736368754972, Thread 7904: XXXX 1736368754972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368754973 XXXX 1736368754973, Thread 7904: XXXX 1736368754973, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368755072 XXXX 1736368755072, Thread 7904: XXXX 1736368755072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368755073 XXXX 1736368755073, Thread 7904: XXXX 1736368755073, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368755172 XXXX 1736368755172, Thread 7904: XXXX 1736368755172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368755173 XXXX 1736368755173, Thread 7904: XXXX 1736368755173, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368755272 XXXX 1736368755272, Thread 7904: XXXX 1736368755272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368755273 XXXX 1736368755273, Thread 7904: XXXX 1736368755273, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368755372 XXXX 1736368755372, Thread 7904: XXXX 1736368755372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368755373 XXXX 1736368755373, Thread 7904: XXXX 1736368755373, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368755472 XXXX 1736368755472, Thread 7904: XXXX 1736368755472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368755473 XXXX 1736368755473, Thread 7904: XXXX 1736368755473, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368755572 XXXX 1736368755572, Thread 7904: XXXX 1736368755572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368755573 XXXX 1736368755573, Thread 7904: XXXX 1736368755573, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368755672 XXXX 1736368755672, Thread 7904: XXXX 1736368755672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368755673 XXXX 1736368755673, Thread 7904: XXXX 1736368755673, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368755772 XXXX 1736368755772, Thread 7904: XXXX 1736368755772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368755773 XXXX 1736368755773, Thread 7904: XXXX 1736368755773, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368755872 XXXX 1736368755872, Thread 7904: XXXX 1736368755872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368755873 XXXX 1736368755873, Thread 7904: XXXX 1736368755873, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368755972 XXXX 1736368755972, Thread 7904: XXXX 1736368755972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368755973 XXXX 1736368755973, Thread 7904: XXXX 1736368755973, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368756072 XXXX 1736368756072, Thread 7904: XXXX 1736368756072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368756073 XXXX 1736368756073, Thread 7904: XXXX 1736368756073, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368756172 XXXX 1736368756172, Thread 7904: XXXX 1736368756172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368756173 XXXX 1736368756173, Thread 7904: XXXX 1736368756173, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368756272 XXXX 1736368756272, Thread 7904: XXXX 1736368756272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368756273 XXXX 1736368756273, Thread 7904: XXXX 1736368756273, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368756372 XXXX 1736368756372, Thread 7904: XXXX 1736368756372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368756373 XXXX 1736368756373, Thread 7904: XXXX 1736368756373, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368756472 XXXX 1736368756472, Thread 7904: XXXX 1736368756472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368756473 XXXX 1736368756473, Thread 7904: XXXX 1736368756473, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368756572 XXXX 1736368756572, Thread 7904: XXXX 1736368756572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368756573 XXXX 1736368756573, Thread 7904: XXXX 1736368756573, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368756672 XXXX 1736368756672, Thread 7904: XXXX 1736368756672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368756673 XXXX 1736368756673, Thread 7904: XXXX 1736368756673, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368756772 XXXX 1736368756772, Thread 7904: XXXX 1736368756772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368756773 XXXX 1736368756773, Thread 7904: XXXX 1736368756773, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368756872 XXXX 1736368756872, Thread 7904: XXXX 1736368756872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368756873 XXXX 1736368756873, Thread 7904: XXXX 1736368756873, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368756972 XXXX 1736368756972, Thread 7904: XXXX 1736368756972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368756973 XXXX 1736368756973, Thread 7904: XXXX 1736368756973, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368757072 XXXX 1736368757072, Thread 7904: XXXX 1736368757072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368757073 XXXX 1736368757073, Thread 7904: XXXX 1736368757073, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368757172 XXXX 1736368757172, Thread 7904: XXXX 1736368757172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368757173 XXXX 1736368757173, Thread 7904: XXXX 1736368757173, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368757272 XXXX 1736368757272, Thread 7904: XXXX 1736368757272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368757273 XXXX 1736368757273, Thread 7904: XXXX 1736368757273, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368757372 XXXX 1736368757372, Thread 7904: XXXX 1736368757372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368757373 XXXX 1736368757373, Thread 7904: XXXX 1736368757373, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368757472 XXXX 1736368757472, Thread 7904: XXXX 1736368757472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368757473 XXXX 1736368757473, Thread 7904: XXXX 1736368757473, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368757572 XXXX 1736368757572, Thread 7904: XXXX 1736368757572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368757573 XXXX 1736368757573, Thread 7904: XXXX 1736368757573, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368757672 XXXX 1736368757672, Thread 7904: XXXX 1736368757672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368757673 XXXX 1736368757673, Thread 7904: XXXX 1736368757673, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368757772 XXXX 1736368757772, Thread 7904: XXXX 1736368757772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368757773 XXXX 1736368757773, Thread 7904: XXXX 1736368757773, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368757872 XXXX 1736368757872, Thread 7904: XXXX 1736368757872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368757873 XXXX 1736368757873, Thread 7904: XXXX 1736368757873, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368757972 XXXX 1736368757972, Thread 7904: XXXX 1736368757972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368757973 XXXX 1736368757973, Thread 7904: XXXX 1736368757973, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368758072 XXXX 1736368758072, Thread 7904: XXXX 1736368758072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368758073 XXXX 1736368758073, Thread 7904: XXXX 1736368758073, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368758172 XXXX 1736368758172, Thread 7904: XXXX 1736368758172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368758173 XXXX 1736368758173, Thread 7904: XXXX 1736368758173, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368758272 XXXX 1736368758272, Thread 7904: XXXX 1736368758272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368758273 XXXX 1736368758273, Thread 7904: XXXX 1736368758273, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368758372 XXXX 1736368758372, Thread 7904: XXXX 1736368758372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368758373 XXXX 1736368758373, Thread 7904: XXXX 1736368758373, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368758472 XXXX 1736368758472, Thread 7904: XXXX 1736368758472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368758473 XXXX 1736368758473, Thread 7904: XXXX 1736368758473, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368758572 XXXX 1736368758572, Thread 7904: XXXX 1736368758572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368758573 XXXX 1736368758573, Thread 7904: XXXX 1736368758573, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368758672 XXXX 1736368758672, Thread 7904: XXXX 1736368758672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368758673 XXXX 1736368758673, Thread 7904: XXXX 1736368758673, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368758772 XXXX 1736368758772, Thread 7904: XXXX 1736368758772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368758773 XXXX 1736368758773, Thread 7904: XXXX 1736368758773, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368758872 XXXX 1736368758872, Thread 7904: XXXX 1736368758872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368758873 XXXX 1736368758873, Thread 7904: XXXX 1736368758873, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368758972 XXXX 1736368758972, Thread 7904: XXXX 1736368758972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368758973 XXXX 1736368758973, Thread 7904: XXXX 1736368758973, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368759072 XXXX 1736368759072, Thread 7904: XXXX 1736368759072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368759073 XXXX 1736368759073, Thread 7904: XXXX 1736368759073, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368759172 XXXX 1736368759172, Thread 7904: XXXX 1736368759172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368759173 XXXX 1736368759173, Thread 7904: XXXX 1736368759173, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368759272 XXXX 1736368759272, Thread 7904: XXXX 1736368759272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368759273 XXXX 1736368759273, Thread 7904: XXXX 1736368759273, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368759372 XXXX 1736368759372, Thread 7904: XXXX 1736368759372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368759373 XXXX 1736368759373, Thread 7904: XXXX 1736368759373, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368759472 XXXX 1736368759472, Thread 7904: XXXX 1736368759472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368759473 XXXX 1736368759473, Thread 7904: XXXX 1736368759473, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368759572 XXXX 1736368759572, Thread 7904: XXXX 1736368759572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368759573 XXXX 1736368759573, Thread 7904: XXXX 1736368759573, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368759672 XXXX 1736368759672, Thread 7904: XXXX 1736368759672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368759673 XXXX 1736368759673, Thread 7904: XXXX 1736368759673, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368759772 XXXX 1736368759772, Thread 7904: XXXX 1736368759772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368759773 XXXX 1736368759773, Thread 7904: XXXX 1736368759773, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368759872 XXXX 1736368759872, Thread 7904: XXXX 1736368759872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368759873 XXXX 1736368759873, Thread 7904: XXXX 1736368759873, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368759972 XXXX 1736368759972, Thread 7904: XXXX 1736368759972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368759973 XXXX 1736368759973, Thread 7904: XXXX 1736368759973, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368760072 XXXX 1736368760072, Thread 7904: XXXX 1736368760072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368760073 XXXX 1736368760073, Thread 7904: XXXX 1736368760073, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368760172 XXXX 1736368760172, Thread 7904: XXXX 1736368760172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368760173 XXXX 1736368760173, Thread 7904: XXXX 1736368760173, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368760272 XXXX 1736368760272, Thread 7904: XXXX 1736368760272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368760273 XXXX 1736368760273, Thread 7904: XXXX 1736368760273, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368760372 XXXX 1736368760372, Thread 7904: XXXX 1736368760372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368760373 XXXX 1736368760373, Thread 7904: XXXX 1736368760373, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368760472 XXXX 1736368760472, Thread 7904: XXXX 1736368760472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368760473 XXXX 1736368760473, Thread 7904: XXXX 1736368760473, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368760572 XXXX 1736368760572, Thread 7904: XXXX 1736368760572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368760573 XXXX 1736368760573, Thread 7904: XXXX 1736368760573, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368760672 XXXX 1736368760672, Thread 7904: XXXX 1736368760672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368760673 XXXX 1736368760673, Thread 7904: XXXX 1736368760673, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368760772 XXXX 1736368760772, Thread 7904: XXXX 1736368760772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368760773 XXXX 1736368760773, Thread 7904: XXXX 1736368760773, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368760872 XXXX 1736368760872, Thread 7904: XXXX 1736368760872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368760873 XXXX 1736368760873, Thread 7904: XXXX 1736368760873, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368760972 XXXX 1736368760972, Thread 7904: XXXX 1736368760972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368760973 XXXX 1736368760973, Thread 7904: XXXX 1736368760973, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368761072 XXXX 1736368761072, Thread 7904: XXXX 1736368761072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368761073 XXXX 1736368761073, Thread 7904: XXXX 1736368761073, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368761172 XXXX 1736368761172, Thread 7904: XXXX 1736368761172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368761173 XXXX 1736368761173, Thread 7904: XXXX 1736368761173, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368761272 XXXX 1736368761272, Thread 7904: XXXX 1736368761272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368761273 XXXX 1736368761273, Thread 7904: XXXX 1736368761273, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368761372 XXXX 1736368761372, Thread 7904: XXXX 1736368761372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368761373 XXXX 1736368761373, Thread 7904: XXXX 1736368761373, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368761472 XXXX 1736368761472, Thread 7904: XXXX 1736368761472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368761473 XXXX 1736368761473, Thread 7904: XXXX 1736368761473, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368761572 XXXX 1736368761572, Thread 7904: XXXX 1736368761572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368761573 XXXX 1736368761573, Thread 7904: XXXX 1736368761573, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368761672 XXXX 1736368761672, Thread 7904: XXXX 1736368761672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368761673 XXXX 1736368761673, Thread 7904: XXXX 1736368761673, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368761772 XXXX 1736368761772, Thread 7904: XXXX 1736368761772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368761773 XXXX 1736368761773, Thread 7904: XXXX 1736368761773, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368761872 XXXX 1736368761872, Thread 7904: XXXX 1736368761872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368761873 XXXX 1736368761873, Thread 7904: XXXX 1736368761873, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368761972 XXXX 1736368761972, Thread 7904: XXXX 1736368761972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368761973 XXXX 1736368761973, Thread 7904: XXXX 1736368761973, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368762072 XXXX 1736368762072, Thread 7904: XXXX 1736368762072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368762073 XXXX 1736368762073, Thread 7904: XXXX 1736368762073, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368762172 XXXX 1736368762172, Thread 7904: XXXX 1736368762172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368762173 XXXX 1736368762173, Thread 7904: XXXX 1736368762173, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368762272 XXXX 1736368762272, Thread 7904: XXXX 1736368762272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368762273 XXXX 1736368762273, Thread 7904: XXXX 1736368762273, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368762372 XXXX 1736368762372, Thread 7904: XXXX 1736368762372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368762373 XXXX 1736368762373, Thread 7904: XXXX 1736368762373, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368762472 XXXX 1736368762472, Thread 7904: XXXX 1736368762472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368762473 XXXX 1736368762473, Thread 7904: XXXX 1736368762473, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368762572 XXXX 1736368762572, Thread 7904: XXXX 1736368762572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368762573 XXXX 1736368762573, Thread 7904: XXXX 1736368762573, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368762672 XXXX 1736368762672, Thread 7904: XXXX 1736368762672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368762673 XXXX 1736368762673, Thread 7904: XXXX 1736368762673, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368762772 XXXX 1736368762772, Thread 7904: XXXX 1736368762772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368762773 XXXX 1736368762773, Thread 7904: XXXX 1736368762773, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368762872 XXXX 1736368762872, Thread 7904: XXXX 1736368762872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368762873 XXXX 1736368762873, Thread 7904: XXXX 1736368762873, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368762972 XXXX 1736368762972, Thread 7904: XXXX 1736368762972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368762973 XXXX 1736368762973, Thread 7904: XXXX 1736368762973, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368763072 XXXX 1736368763072, Thread 7904: XXXX 1736368763072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368763073 XXXX 1736368763073, Thread 7904: XXXX 1736368763073, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368763172 XXXX 1736368763172, Thread 7904: XXXX 1736368763172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368763173 XXXX 1736368763173, Thread 7904: XXXX 1736368763173, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368763272 XXXX 1736368763272, Thread 7904: XXXX 1736368763272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368763273 XXXX 1736368763273, Thread 7904: XXXX 1736368763273, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368763372 XXXX 1736368763372, Thread 7904: XXXX 1736368763372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368763373 XXXX 1736368763373, Thread 7904: XXXX 1736368763373, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368763472 XXXX 1736368763472, Thread 7904: XXXX 1736368763472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368763473 XXXX 1736368763473, Thread 7904: XXXX 1736368763473, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368763572 XXXX 1736368763572, Thread 7904: XXXX 1736368763572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368763573 XXXX 1736368763573, Thread 7904: XXXX 1736368763573, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368763672 XXXX 1736368763672, Thread 7904: XXXX 1736368763672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368763673 XXXX 1736368763673, Thread 7904: XXXX 1736368763673, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368763772 XXXX 1736368763772, Thread 7904: XXXX 1736368763772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368763773 XXXX 1736368763773, Thread 7904: XXXX 1736368763773, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368763872 XXXX 1736368763872, Thread 7904: XXXX 1736368763872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368763873 XXXX 1736368763873, Thread 7904: XXXX 1736368763873, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368763972 XXXX 1736368763972, Thread 7904: XXXX 1736368763972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368763973 XXXX 1736368763973, Thread 7904: XXXX 1736368763973, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368764072 XXXX 1736368764072, Thread 7904: XXXX 1736368764072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368764073 XXXX 1736368764073, Thread 7904: XXXX 1736368764073, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368764172 XXXX 1736368764172, Thread 7904: XXXX 1736368764172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368764173 XXXX 1736368764173, Thread 7904: XXXX 1736368764173, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368764272 XXXX 1736368764272, Thread 7904: XXXX 1736368764272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368764273 XXXX 1736368764273, Thread 7904: XXXX 1736368764273, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368764372 XXXX 1736368764372, Thread 7904: XXXX 1736368764372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368764373 XXXX 1736368764373, Thread 7904: XXXX 1736368764373, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368764472 XXXX 1736368764472, Thread 7904: XXXX 1736368764472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368764473 XXXX 1736368764473, Thread 7904: XXXX 1736368764473, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368764572 XXXX 1736368764572, Thread 7904: XXXX 1736368764572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368764573 XXXX 1736368764573, Thread 7904: XXXX 1736368764573, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368764672 XXXX 1736368764672, Thread 7904: XXXX 1736368764672, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368764673 XXXX 1736368764673, Thread 7904: XXXX 1736368764673, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368764772 XXXX 1736368764772, Thread 7904: XXXX 1736368764772, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368764773 XXXX 1736368764773, Thread 7904: XXXX 1736368764773, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368764872 XXXX 1736368764872, Thread 7904: XXXX 1736368764872, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368764873 XXXX 1736368764873, Thread 7904: XXXX 1736368764873, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368764972 XXXX 1736368764972, Thread 7904: XXXX 1736368764972, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368764973 XXXX 1736368764973, Thread 7904: XXXX 1736368764973, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368765072 XXXX 1736368765072, Thread 7904: XXXX 1736368765072, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368765073 XXXX 1736368765073, Thread 7904: XXXX 1736368765073, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368765172 XXXX 1736368765172, Thread 7904: XXXX 1736368765172, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368765173 XXXX 1736368765173, Thread 7904: XXXX 1736368765173, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368765272 XXXX 1736368765272, Thread 7904: XXXX 1736368765272, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368765273 XXXX 1736368765273, Thread 7904: XXXX 1736368765273, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368765372 XXXX 1736368765372, Thread 7904: XXXX 1736368765372, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368765373 XXXX 1736368765373, Thread 7904: XXXX 1736368765373, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368765472 XXXX 1736368765472, Thread 7904: XXXX 1736368765472, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368765473 XXXX 1736368765473, Thread 7904: XXXX 1736368765473, Exiting Thread 7904: Commands::runScriptBasic  
+7904 1736368765572 XXXX 1736368765572, Thread 7904: XXXX 1736368765572, Entering Thread 7904: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+7904 1736368765574 XXXX 1736368765574, Thread 7904: com.Send returned false 
+7904 1736368765574 XXXX 1736368765574, Thread 7904: transfer: exception after writeHeaderAndGetResult null 
+7904 1736368765574 XXXX 1736368765574, Thread 7904: XXXX 1736368765574, Entering Thread 7904: ToolCommUsb::recoverFromProtocolError, type = NO_SCRIPT  
+7904 1736368765575 XXXX 1736368765575, Thread 7904: Send Abort Script Engine Command 
+7904 1736368765575 XXXX 1736368765575, Thread 7904: XXXX 1736368765575, Entering Thread 7904: ToolCommUsb::killScriptEngine  
+7904 1736368765575 XXXX 1736368765575, Thread 7904: com.Send returned false 
+7904 1736368765575 XXXX 1736368765575, Thread 7904: Failed sending Abort Script Engine Command. Set nuclear option = true 
+7904 1736368765575 XXXX 1736368765575, Thread 7904: About to nuke 
+7904 1736368765575 XXXX 1736368765575, Thread 7904: XXXX 1736368765575, Entering Thread 7904: ToolCommUsb::nuclearOption  
+7904 1736368765575 XXXX 1736368765575, Thread 7904: com.Send returned false 
