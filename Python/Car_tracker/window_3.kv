@@ -1,0 +1,278 @@
+<DrawerClickableItem@MDNavigationDrawerItem>
+    focus_color: "#619262"
+    text_color: "#FD9D5D"
+    icon_color: "#AAAD23"
+    ripple_color: "#c5bdd2"
+    selected_color: "#0c6c4d"
+
+
+# This is the root widget
+MDScreen:
+
+# Class Rule
+    MDTopAppBar:
+        title: "Car Tracker App!"
+        elevation: 4
+        pos_hint: {"top": 1}
+        specific_text_color: "#000000"
+        left_action_items: [["menu", lambda x: nav_drawer.set_state("open")]]
+        right_action_items: [['cog', lambda x: app.open_settings(), "Settings"]]
+        md_bg_color: app.theme_cls.primary_color
+
+
+    MDNavigationLayout:
+
+        MDScreenManager:
+            id: screen_manager
+
+            HomeScreen:
+                name: "main window"
+                id: home
+
+            ViewMileage:
+                name: "view mileage"
+
+            ViewService:
+                name: "view service"
+
+            SetUpAlerts:
+                name: "set up alerts"
+
+        MDNavigationDrawer:
+            id: nav_drawer
+            radius: (0, 16, 16, 0)
+
+            MDNavigationDrawerMenu:
+
+                MDNavigationDrawerHeader:
+                    title: "Menu Options"
+                    title_color: "#4a4939"
+                    text: "choose a screen"
+                    spacing: "4dp"
+                    padding: "12dp", 0, 0, "56dp"
+
+                DrawerClickableItem:
+                    text: "Home Screen"
+                    icon: "home"
+                    on_press:
+                        nav_drawer.set_state("close")
+                        screen_manager.current = "main window"
+                        root.ids.screen_manager.children[0].ids.get_service.text = "Select Service"
+                        root.ids.screen_manager.children[0].ids.get_vehicle.text = "Select Vehicle"
+                        # root.ids.screen_manager.children[0].ids.date_label.text = ""
+
+                DrawerClickableItem:
+                    text: "View Mielage"
+                    icon: "counter"
+                    on_press:
+                        nav_drawer.set_state("close")
+                        screen_manager.current = "view mileage"
+                        print(root.ids.screen_manager.children[0])
+
+                DrawerClickableItem:
+                    text: "View Service"
+                    icon: "car-cog"
+                    on_press:
+                        nav_drawer.set_state("close")
+                        screen_manager.current = "view service"
+
+                DrawerClickableItem:
+                    text: "Set Up Alerts"
+                    icon: "car-brake-alert"
+                    on_press:
+                        nav_drawer.set_state("close")
+                        screen_manager.current = "set up alerts"
+
+<HomeScreen>:
+
+    MDBoxLayout:
+        size_hint_y: 0.9
+        size_hint_x: 1
+
+        MDBoxLayout:
+            orientation: "vertical"
+            padding: "35dp"
+            pos_hint: {"center_x" : 0.5}
+
+            MDBoxLayout:
+                orientation: "vertical"
+                padding: "25dp"
+                # md_bg_color: 0, 1, .29, 0.2
+                pos_hint: {"center_x" : 0.5}
+                size_hint: (1, 0.4)
+
+                MDFillRoundFlatIconButton:
+                    id: get_service
+                    icon: "car-cog"
+                    font_size: "28dp"
+                    text: "Select Service"
+                    on_press: root.service_list()
+                    pos_hint: {"center_x" : 0.5, "center_y" : 0.8}
+                    md_bg_color: app.theme_cls.primary_color
+                    size_hint: (0.8, 0.8)
+
+            MDBoxLayout:
+                orientation: "vertical"
+                padding: "25dp"
+                # md_bg_color: 0, 0, 1, 0.2
+                pos_hint: {"center_x" : 0.5, "center_y": 1}
+                size_hint: (1, 0.4)
+                spacing: "15dp"
+
+                MDFillRoundFlatIconButton:
+                    id: get_vehicle
+                    text: "Select Vehicle"
+                    font_size: "28dp"
+                    on_press: root.car_list()
+                    pos_hint: {"center_x" : 0.5}
+                    size_hint: (0.8, 0.8)
+                    md_bg_color: app.theme_cls.primary_color
+                    icon: "car"
+
+            MDBoxLayout:
+                orientation: "vertical"
+                padding: "25dp"
+                pos_hint: {"center_x" : 0.5}
+                size_hint:(1, 0.4)
+                spacing: "15dp"
+
+                MDTextField:
+                    id: mileage
+                    hint_text: "Enter miles"
+                    size_hint_x: 0.5
+                    pos_hint: {"center_x": 0.5}
+                    helper_text: "Please enter miles or select vehicle"
+                    helper_text_mode: "on_error"
+                    max_text_length: 6
+
+            MDBoxLayout:
+                id: box
+                orientation: "vertical"
+                pos_hint: {"center_x" : 0.5}
+                size_hint:(1, 0.5)
+
+                MDRaisedButton:
+                    text: "Open date picker"
+                    pos_hint: {'center_x': .5, 'center_y': 0.5}
+                    on_release: root.show_date_picker()
+                    md_bg_color: app.theme_cls.primary_color
+                    spacing: "20dp"
+
+                MDLabel:
+                    id: date_label
+                    halign: "center"
+                    valign: "bottom"
+                    text: ""
+
+            MDBoxLayout:
+                orientation: "vertical"
+                padding: "25dp"
+                pos_hint: {"center_x" : 0.5}
+                size_hint:(1, 0.8)
+                # md_bg_color: 1, 1, 1, 1
+
+                MDFloatingActionButton:
+                    icon: "send"
+                    type: "large"
+                    text: "Send"
+                    md_bg_color: app.theme_cls.primary_color
+                    pos_hint: {"center_x": .5}
+                    on_press: root.send_information()
+
+            MDBoxLayout:
+                orientation: "vertical"
+                padding: "25dp"
+                pos_hint: {"center_x" : 0.5}
+                size_hint:(1, 0.4)
+
+                MDLabel:
+                    text: 'Send Miles'
+                    halign: 'center'
+
+<ViewMileage>
+
+    GridLayout:
+        size_hint_y: 0.9
+        size_hint_x: 1
+        cols: 1
+        rows: 2
+
+        MDBoxLayout:
+            id: box1
+            orientation: "horizontal"
+            padding: "25dp"
+            pos_hint: {"center_x" : 0.5}
+            size_hint:(1, 0.1)
+            # md_bg_color: 1, 0, 0, 1
+
+            MDFillRoundFlatIconButton:
+                id: get_vehicle
+                text: "Select Vehicle"
+                font_size: "28dp"
+                on_press: root.car_list()
+                pos_hint: {"center_x" : 0.5}
+                size_hint: (0.8, 0.8)
+                md_bg_color: app.theme_cls.primary_color
+                icon: "car"
+
+
+        MDBoxLayout:
+            id: box2
+            orientation: "vertical"
+            padding: "25dp"
+            pos_hint: {"center_x" : 0.5}
+            size_hint:(1, 0.5)
+            # md_bg_color: 1, 1, 0, 1
+
+<ViewService>
+
+    GridLayout:
+        size_hint_y: 0.9
+        size_hint_x: 1
+        cols: 1
+        rows: 3
+
+        MDBoxLayout:
+            id: box1
+            orientation: "horizontal"
+            padding: "15dp"
+            pos_hint: {"center_x" : 0.5}
+            size_hint:(1, 0.1)
+            # md_bg_color: 1, 1, 0, 1
+
+            MDFillRoundFlatIconButton:
+                id: get_vehicle
+                text: "Select Vehicle"
+                font_size: "28dp"
+                on_press: root.car_list()
+                pos_hint: {"center_x" : 0.5}
+                size_hint: (1, 1)
+                md_bg_color: app.theme_cls.primary_color
+                icon: "cog"
+
+        MDBoxLayout:
+            id: box3
+            orientation: "horizontal"
+            padding: "15dp"
+            pos_hint: {"center_x" : 0.5}
+            size_hint:(1, 0.1)
+            # md_bg_color: 1, 0, 0, 1
+
+            MDFillRoundFlatIconButton:
+                id: get_service
+                text: "Select Service"
+                font_size: "28dp"
+                on_press: root.service_list()
+                pos_hint: {"center_x" : 0.5}
+                size_hint: (1, 1)
+                md_bg_color: app.theme_cls.primary_color
+                icon: "cog"
+
+
+        MDBoxLayout:
+            id: box2
+            orientation: "vertical"
+            padding: "25dp"
+            pos_hint: {"center_x" : 0.5}
+            size_hint:(1, 0.5)
+            # md_bg_color: 1, 1, 0, 1
