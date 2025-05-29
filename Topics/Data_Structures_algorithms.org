@@ -53,3 +53,50 @@ print_numbers_version_two()
 #+RESULTS:
 : This took 50 loops!
 : [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 42, 44, 46, 48, 50, 52, 54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94, 96, 98, 100]
+** Data Structures
++ Data structure :: How the data, numbers, strings, etc., are organized.
+
+  Here the data is organized into three independent strings, each contained into a single variable.
+  #+begin_src python :results output
+x = "Hello "
+y = "How are you "
+z = "today?"
+print (x + y + z)
+  #+end_src
+
+  #+RESULTS:
+  : Hello How are you today?
+
+  We can also store this in an array instead,
+#+begin_src python :results output
+array = ["Hello ", "How are you ", "today?" ]
+print (array[0] + array[1] + array[2])
+#+end_src
+
+#+RESULTS:
+: Hello How are you today?
+
+Organization can significantly impact /how fast code runs/ by orders of magnitude.
+** Measuring Speed
+When we measure how "fast" an operation takes, we do not refer to how fast the operation takes in pure /time/ but how many /steps/ it takes. We can never say how fast operations will take in time due to the variety of hardware out there. It is an undependable measurement. We can measure by computational steps and compare the amount of steps to see which operation will be faster.
+
+Terms that all refer to number of steps an operation takes:
+*speed, time complexity, efficiency, performance, runtime
+** The Array
+*Array Terms*
++ Size :: refers to how many data elements the array holds
++ Index :: of an array is the number that identifies where a piece of data lives in the array. Array's start at index 0
+*** Data Structure Operations
+Code interacts with data structures referred to as /operations/
++ Read :: This is looking something up at a particular spot within the data structure. In array's, we look up the value at a particular index.
++ Search :: Refers to looking for a particular value within a data structure.
++ Insert :: Insertion refers to adding a new value to an additional slot within the array.
++ Delete :: Refers to removing a value from our data structure.
+**** Reading
+A computer can read an array in one step because it can jump to any particular index. This is due to how computer memory works. Each memory cell is allocated when an array is initialized. Each cell has an address that the computer can go directly to.
+
+Example: Shopping array
+| Item           | apples | bananas | cucumbers | dates | elderberries |
+| Memory address |   1010 |    1011 |      1012 |  1013 |         1014 |
+| Index          |      0 |       1 |         2 |     3 |            4 |
+The computer stores the start of the array's address. It knows if I want index 3, it just adds 3 to the starting address at index 0.
