@@ -5,7 +5,7 @@ from datetime import datetime
 
 class Write_to_db():
 
-    # Method to write data into InfluxDB
+    # Method to write data into InfluxDB.
     def write_influx(self, measurement, cultivar, parameter, value, date, uuid):
         # Create a data point to be written to InfluxDB
         point = ((Point(measurement)  # Create the point with the specified measurement

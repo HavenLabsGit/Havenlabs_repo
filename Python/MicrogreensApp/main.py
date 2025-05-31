@@ -30,7 +30,7 @@ from kivy.core.window import Window
 
 # Global list
 
-sprouts = ["Arugula", "Broccoli Raab","Rainbow Raddish", "Dwarf Gray Sugar Peas", "Speckled Peas", "Sulforaphane Mix", "Black Quinoa", "Red Swiss Chard", "Yellow Mustard", "Crimson Lentils", "Purple Kohirabi", "Red Cabbage"]
+sprouts = ["Arugula", "Broccoli","Rainbow Raddish", "Dwarf Gray Sugar Peas", "Speckled Peas", "Sulforaphane Mix", "Black Quinoa", "Red Swiss Chard", "Yellow Mustard", "Crimson Lentils", "Purple Kohirabi", "Red Cabbage"]
 version =["A", "B", "C", "D", "E", "F", "G"]
 
 class Growing(Screen):
@@ -86,7 +86,7 @@ class Growing(Screen):
         if self.date != "" and cultivar != "" and seed_weight != ""  and uuid != "" and microgreen != "Pick Sprout":
             self.on_leave()
             self.open_snackbar()
-            write.write_influx(microgreen, cultivar, "Weight", seed_weight, self.date, uuid)
+            write.write_influx(microgreen, cultivar, "Seed Weight", seed_weight, self.date, uuid)
             write.write_influx(microgreen, cultivar, "PH", water_ph, self.date, uuid)
 
         else:
@@ -192,6 +192,7 @@ class Growing(Screen):
            } for i in sprouts
         ]
         self.menu = MDDropdownMenu(caller=item, items=microgreen_selection)
+        self.menu.hor_growth = "left"
         self.menu.open()
         self.ids.harvest_card.shadow_color = "olive"
 
@@ -328,8 +329,8 @@ class Harvest(Screen):
         if self.date != "" and cultivar != "" and harvest_weight != "" and harvest_height != "" and uuid != "" and microgreen != "Pick Sprout":
             self.on_leave()
             self.open_snackbar()
-            write.write_influx(microgreen, cultivar, "Weight", harvest_weight, self.date, uuid)
-            write.write_influx(microgreen, cultivar, "Height", harvest_height, self.date, uuid)
+            write.write_influx(microgreen, cultivar, "Harvest Weight", harvest_weight, self.date, uuid)
+            write.write_influx(microgreen, cultivar, "Harvest Height", harvest_height, self.date, uuid)
         else:
         # If any necessary field is missing, display errors
             self._handle_missing_data(harvest_height, harvest_weight, cultivar, uuid, microgreen)
@@ -436,6 +437,7 @@ class Harvest(Screen):
             } for i in sprouts
         ]
         self.menu = MDDropdownMenu(caller=item, items=microgreen_selection)
+        self.menu.hor_growth = "left"
         self.menu.open()
         self.ids.harvest_card.shadow_color = "olive"
 
