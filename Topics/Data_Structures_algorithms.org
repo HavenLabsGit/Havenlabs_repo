@@ -56,7 +56,7 @@ print_numbers_version_two()
 ** Data Structures
 + Data structure :: How the data, numbers, strings, etc., are organized.
 
-  Here the data is organized into three independent strings, each contained into a single variable.
+Here the data is organized into three independent strings, each contained into a single variable.
   #+begin_src python :results output
 x = "Hello "
 y = "How are you "
@@ -64,10 +64,10 @@ z = "today?"
 print (x + y + z)
   #+end_src
 
-  #+RESULTS:
-  : Hello How are you today?
+#+RESULTS:
+: Hello How are you today?
 
-  We can also store this in an array instead,
+We can also store this in an array instead,
 #+begin_src python :results output
 array = ["Hello ", "How are you ", "today?" ]
 print (array[0] + array[1] + array[2])
@@ -77,6 +77,7 @@ print (array[0] + array[1] + array[2])
 : Hello How are you today?
 
 Organization can significantly impact /how fast code runs/ by orders of magnitude.
+
 ** Measuring Speed
 When we measure how "fast" an operation takes, we do not refer to how fast the operation takes in pure /time/ but how many /steps/ it takes. We can never say how fast operations will take in time due to the variety of hardware out there. It is an undependable measurement. We can measure by computational steps and compare the amount of steps to see which operation will be faster.
 
@@ -100,3 +101,31 @@ Example: Shopping array
 | Memory address |   1010 |    1011 |      1012 |  1013 |         1014 |
 | Index          |      0 |       1 |         2 |     3 |            4 |
 The computer stores the start of the array's address. It knows if I want index 3, it just adds 3 to the starting address at index 0.
+**** Searching
+Searching is inverse of a read, we give the computer a value and ask what the index is. There are different ways to search which can increase efficiency. A *linear search* checks each cell and moves forward. We say a linear search takes a maximum of N steps.
+**** Insertion
+Efficiency of inserting new data into an array depends on where we insert within the array. Since a computer knows the size of an array, we can insert new data at the end with one step. Inserting new data into the middle will take more steps.
++ Step 1 we want to insert figs between bananas and cucumbers
+  | "apples" | "bananas" | "cucumbers" | "dates" | "elderberries" | next memory cell |
++ Step 2
+  | "apples" | "bananas" | "cucumbers" | "dates" | "" | "elderberries" |
++ Step 3
+  | "apples" | "bananas" | "cucumbers" | "" | "dates" | "elderberries" |
++ Step 4
+  | "apples" | "bananas" | "" | "cucumbers" | "dates" | "elderberries" |
++ Step 5
+  | "apples" | "bananas" | "figs" | "cucumbers" | "dates" | "elderberries" |
+**** Deletion
+Process of deleting an item from the array. In above, if we delete cucumbers, we then need to shift date and elderberries over to the empty cell. Thus this operation takes 3 steps. If we had an array of 500 and deleted the first cell, we then spend 499 steps shifting data.
+** Sets
++ Set :: is a data structure that does not allow duplicate values to be contained within it
+
+  Because a set doesn't have duplicates, we have to search the entire array for the value first. Thus it is less efficient than a regular array. While an array has *n + 1 steps* a set array has *2n + 1 steps*. Sets should be used where it is critical to have no duplicate data. If that is not a concern, an array is a more efficient choice.
+** Exercises
+1. For an array containing 100 elements , provide the number of steps the following operations would take:
+   a. Reading - *1 step*
+   b. Searching for a value not contained within the array - *100 steps*
+   c. Insertion at the beginning of the array - *101 steps*
+   d. Insertion at the end of the array - *1 step*
+   e. Deletion at the beginning of the array - *100 steps*
+   f. Deletion at the end of the array - *1 step*
