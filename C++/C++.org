@@ -1,0 +1,164 @@
+#+title: C++
+* Getting Started
+** Variables
+
+| Data type | Description                                                                             |      Example |
+| char      | A single byte, capable of holding one character                                         |          'A' |
+| int       | An integer whole number                                                                 |          100 |
+| float     | A floating-point number, correct to six decimal places                                  |     0.123456 |
+| double    | A floating-point number, correct to ten decimal places                                  | 0.0123456789 |
+| bool      | A boolean value of *true* or *false*, or numerically zero is false and any non-zero is true | *false* or 0 *true* or 1 |
+
+#+begin_src C++ :tangle Example_Programs/variables.cpp
+#include <iostream>
+using namespace std;
+
+int main(){
+
+    char letter; letter = 'A'; // Declared and then initalized
+    int number; number = 100;
+    float decimal = 7.5; // Declared and initalized
+    double pi = 3.14159;
+    bool isTrue = false;
+
+    cout << "char letter: " << letter << endl;
+    cout << "int number: " << number << endl;
+    cout << "float decimal: " << decimal << endl;
+    cout << "double pi: " << pi << endl;
+    cout << "bool isTrue: " << isTrue << endl;
+
+    return 0;
+}
+
+#+end_src
+
+#+RESULTS:
+| char   | letter:  |       A |
+| int    | number:  |     100 |
+| float  | decimal: |     7.5 |
+| double | pi:      | 3.14159 |
+| bool   | isTrue:  |       0 |
+** Variable Arrays
+Declare array like every other variable, but include the size.
+
+#+begin_src C++ :tangle Example_Programs/arrays.cpp
+#include <iostream>
+using namespace std;
+
+int main(){
+
+    // Declared and initalized
+    float nums[3];
+    nums[0] = 1.5; nums[1] = 2.75; nums[2] = 3.25;
+
+    char name[5] = {'m', 'i', 'k', 'e', '\0'};
+    int coords[2][3] = { {1, 2, 3},{4, 5, 6} };
+
+
+    cout << "nums[0]: " << nums[0] << endl;
+    cout << "nums[1]: " << nums[1] << endl;
+    cout << "nums[2]: " << nums[2] << endl;
+    cout << "name[0]: " << name[0] << endl;
+    cout << "Text String: " << name << endl;
+    cout << "coords[0][2]: " << coords[0][2] << endl;
+    cout << "coords[1][2]: " << coords[1][2] << endl;
+
+    return 0;
+}
+
+#+end_src
+
+#+RESULTS:
+| nums[0]:      |     1.5 |      |
+| nums[1]:      |    2.75 |      |
+| nums[2]:      |    3.25 |      |
+| name[0]:      |       m |      |
+| Text          | String: | mike |
+| coords[0][2]: |       3 |      |
+| coords[1][2]: |       6 |      |
+** Vector Arrays
+A vector array is an alternative to a regular array and has the advantage that its size can be changed as the program requires. In order to use vector arrays, we need the C++ *vector* library. This comes with predefined functions:
+
+| Function:          | Description                                                                   |
+| at( number )       | Gets the value contained in the specified element number                      |
+| back()             | Gets the value in the final element                                           |
+| clear()            | Removes all vector elements                                                   |
+| empty()            | Returns True (1) if the vector is empty, or returns false (0) otherwise       |
+| pop_back()         | Removes the final element                                                     |
+| front()            | Gets the value in the first element                                           |
+| push_back( value ) | Adds a final element to the end of the vector, containing the specified value |
+| size()             | Gets the number of elements                                                   |
+
+#+begin_src C++ :tangle Example_Programs/vector_arrays.cpp
+#include <iostream>
+#include <vector>
+using namespace std;
+
+int main(){
+
+    vector <int> vec( 3, 100 );
+
+    cout << "Vector size: " << vec.size() << endl;
+    cout << "Is empty?: " << vec.empty() << endl;
+    cout << "First element: " << vec.at(0) << endl;
+
+    vec.pop_back(); // Remove final element
+    cout << "Vector size: " << vec.size() << endl;
+    cout << "Final Element: " << vec.back() << endl;
+
+    vec.clear(); // Removes all elements
+    cout << "Vector size: " << vec.size() << endl;
+
+    vec.push_back(200); // Add an element
+    cout << "Vector size: " << vec.size() << endl;
+    cout << "First element " << vec.front() << endl;
+
+    return 0;
+}
+
+#+end_src
+
+#+RESULTS:
+| Vector | size:    |   3 |
+| Is     | empty?:  |   0 |
+| First  | element: | 100 |
+| Vector | size:    |   2 |
+| Final  | Element: | 100 |
+| Vector | size:    |   0 |
+| Vector | size:    |   1 |
+| First  | element  | 200 |
+| Final  | Element: | 200 |
+** Constants
+A constant can be created for any data type by using the *const* word. The *enum* keyword provides a handy way to create a sequence of integer constants in a concise manner. We can also create custom data type using *typedef* keyword.
+
+#+begin_src C++ :tangle Example_Programs/constants.cpp
+#include <iostream>
+using namespace std;
+
+int main(){
+
+    const double PI = 3.1415926536;
+    cout << "6\" circle circumference: " << (PI * 6) << endl;
+
+    enum {RED=1, YELLOW, GREEN, BROWN, BLUE, PINK, BLACK };
+    cout << "I shot a red worth: " << RED << endl;
+    cout << "Then a blue worth: " << BLUE << endl;
+    cout << "Total scored: " << (RED + BLUE) << endl;
+
+    typedef enum { NEGATIVE, POSITIVE } charge;
+    charge neutral = NEGATIVE, live = POSITIVE;
+    cout << "Neutral wire: " << neutral << endl;
+    cout << "Live wire: " << live << endl;
+
+    return 0;
+}
+
+#+end_src
+
+#+RESULTS:
+| 6"      | circle  | circumference: | 18.8496 |        |   |
+| I       | shot    |              a | red     | worth: | 1 |
+| Then    | a       |           blue | worth:  |      5 |   |
+| Total   | scored: |              6 |         |        |   |
+| Neutral | wire:   |              0 |         |        |   |
+| Live    | wire:   |              1 |         |        |   |
