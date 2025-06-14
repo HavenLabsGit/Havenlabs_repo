@@ -129,3 +129,84 @@ Process of deleting an item from the array. In above, if we delete cucumbers, we
    d. Insertion at the end of the array - *1 step*
    e. Deletion at the beginning of the array - *100 steps*
    f. Deletion at the end of the array - *1 step*
+* Why Algorithms Matter
+** Ordered Arrays
++ Ordered Array :: Identical to the "classic" array except all values are always kept in ordered.
+Take the array:
+| 3 | 17 | 80 | 202|
+Now we want to insert the number 75.
++ Step 1: Check value at index 0. Complete a *comparison* of the two values, 3 and 75.
++ Step 2: Move right and compare.
++ Step 3: Move right and compare. 80 is greater, so we need to insert to the left.
++ Step 4: Move the value 202 to the right.
+| 3 | 17 | 80 |    |202  |
++ Step 5: Move the value 80 to the right.
+| 3 | 17 |   | 80 | 202 |
++ Step 6: Insert the value 75
+| 3 | 17 | 75 | 80 | 202 |
+
+When we insert into an ordered array, we *always need to search first*. There were initially 4 elements and the insertion took 6 steps. We can say,
+
+*insertion took N + 2 steps in total*
+
+The best case scenario is where the insertion is at the end thus N + 1 steps.
+*** Searching Ordered Array
+When searching an ordered array, we can stop once we come to a specific value. For example, if we are searching for 22, we can stop when we hit 75.
+
+#+begin_src ruby :results output
+def linear_search(array, search_value)
+
+  # We iterate through every element in the array:
+  array.each_with_index do |element, index|
+
+    puts element
+    # If we find the value we're looking for, we return uts index:
+    if element == search_value
+      return index
+    # If we reach an element that is greater than the value
+    # we are looking for, we can exit the loop early:
+
+    elsif element > search_value
+      break
+    end
+  end
+
+# We return nil if we do not find the value within the array:
+return nil
+
+end
+
+p linear_search([3, 17, 75, 80, 202], 22)
+#+end_src
+
+#+RESULTS:
+: 3
+: 17
+: 75
+: nil
+*** Binary Search
+Binary search, divide and conquer. This algorithm is used with ordered arrays. We need to know that which way, left or right, is higher or lower to effectively find the number.
+
+Lets binary search for the number 7:
+
+ | ❓ | ❓ | ❓ | ❓ | ❓ | ❓ | ❓ | ❓ | ❓ |
+
++ Step 1 - central cell
+
+ | ❓ | ❓ | ❓ | ❓ | 9 | ❔ | ❔ | ❔ | ❔ |
+
++ Step 2 - middlemost cell lower than 9
+
+ | ❓ | 4 | ❓ | ❓ | 9 | ❔ | ❔ | ❔ | ❔ |
+
+We can eliminate cells 4 and to the left
+
+ | ❔ | 4 | ❓ | ❓ | 9 | ❔ | ❔ | ❔ | ❔ |
+
++ Step 3 - choose one of the cells between 4 and 9
+
+ | ❔ | 4 | 6 | ❓ | 9 | ❔ | ❔ | ❔ | ❔ |
+
++ Step 4 - we found 7 by elimination
+
+ | ❔ | 4 | 6 | 7 | 9 | ❔ | ❔ | ❔ | ❔ |
