@@ -9,7 +9,8 @@
 | double    | A floating-point number, correct to ten decimal places                                  | 0.0123456789 |
 | bool      | A boolean value of *true* or *false*, or numerically zero is false and any non-zero is true | *false* or 0 *true* or 1 |
 
-#+begin_src C++ :tangle Example_Programs/variables.cpp
+#+begin_src C++ :tangle Example_Programs/variables.cpp  :results output
+
 #include <iostream>
 using namespace std;
 
@@ -33,15 +34,15 @@ int main(){
 #+end_src
 
 #+RESULTS:
-| char   | letter:  |       A |
-| int    | number:  |     100 |
-| float  | decimal: |     7.5 |
-| double | pi:      | 3.14159 |
-| bool   | isTrue:  |       0 |
+: char letter: A
+: int number: 100
+: float decimal: 7.5
+: double pi: 3.14159
+: bool isTrue: 0
 ** Variable Arrays
 Declare array like every other variable, but include the size.
 
-#+begin_src C++ :tangle Example_Programs/arrays.cpp
+#+begin_src C++ :tangle Example_Programs/arrays.cpp :results output
 #include <iostream>
 using namespace std;
 
@@ -69,13 +70,13 @@ int main(){
 #+end_src
 
 #+RESULTS:
-| nums[0]:      |     1.5 |      |
-| nums[1]:      |    2.75 |      |
-| nums[2]:      |    3.25 |      |
-| name[0]:      |       m |      |
-| Text          | String: | mike |
-| coords[0][2]: |       3 |      |
-| coords[1][2]: |       6 |      |
+: nums[0]: 1.5
+: nums[1]: 2.75
+: nums[2]: 3.25
+: name[0]: m
+: Text String: mike
+: coords[0][2]: 3
+: coords[1][2]: 6
 ** Vector Arrays
 A vector array is an alternative to a regular array and has the advantage that its size can be changed as the program requires. In order to use vector arrays, we need the C++ *vector* library. This comes with predefined functions:
 
@@ -89,7 +90,7 @@ A vector array is an alternative to a regular array and has the advantage that i
 | push_back( value ) | Adds a final element to the end of the vector, containing the specified value |
 | size()             | Gets the number of elements                                                   |
 
-#+begin_src C++ :tangle Example_Programs/vector_arrays.cpp
+#+begin_src C++ :tangle Example_Programs/vector_arrays.cpp :results output
 #include <iostream>
 #include <vector>
 using namespace std;
@@ -119,19 +120,19 @@ int main(){
 #+end_src
 
 #+RESULTS:
-| Vector | size:    |   3 |
-| Is     | empty?:  |   0 |
-| First  | element: | 100 |
-| Vector | size:    |   2 |
-| Final  | Element: | 100 |
-| Vector | size:    |   0 |
-| Vector | size:    |   1 |
-| First  | element  | 200 |
-| Final  | Element: | 200 |
+: Vector size: 3
+: Is empty?: 0
+: First element: 100
+: Vector size: 2
+: Final Element: 100
+: Vector size: 0
+: Vector size: 1
+: First element 200
 ** Constants
 A constant can be created for any data type by using the *const* word. The *enum* keyword provides a handy way to create a sequence of integer constants in a concise manner. We can also create custom data type using *typedef* keyword.
 
-#+begin_src C++ :tangle Example_Programs/constants.cpp
+#+begin_src C++ :tangle Example_Programs/constants.cpp :results output
+
 #include <iostream>
 using namespace std;
 
@@ -156,9 +157,141 @@ int main(){
 #+end_src
 
 #+RESULTS:
-| 6"      | circle  | circumference: | 18.8496 |        |   |
-| I       | shot    |              a | red     | worth: | 1 |
-| Then    | a       |           blue | worth:  |      5 |   |
-| Total   | scored: |              6 |         |        |   |
-| Neutral | wire:   |              0 |         |        |   |
-| Live    | wire:   |              1 |         |        |   |
+: 6" circle circumference: 18.8496
+: I shot a red worth: 1
+: Then a blue worth: 5
+: Total scored: 6
+: Neutral wire: 0
+: Live wire: 1
+* Performing Operations
+** Arithmetic
+| Operator | Operation      |
+| +        | Addition       |
+| -        | Subtraction    |
+| *        | Multiplication |
+| /        | Division       |
+| %        | Modulus        |
+| ++       | Increment      |
+| --       | Decremented    |
+
++ Modulus :: Will divide the first given number by the second given number and return the remainder of the operation
++ Increment/Decrement :: Alter the given value by 1 and return the result. If placed before the operator *prefix*, its value is immediately changed. If place after the operand *postfix*, the value is noted first and then changed.
+
+  #+begin_src C++ :results output
+#include <iostream>
+using namespace std;
+
+int main(){
+
+    int a = 8, b = 4;
+
+    cout << "Addition result: " << (a + b) << endl;
+    cout << "Subtraction result " << (a - b) << endl;
+    cout << "Multiplication result: " << (a * b) << endl;
+    cout << "Division result: " << (a / b) << endl;
+    cout << "Modulus result: " << (a % b) << endl;
+    cout << "Postfix increment: " << a++ << endl;
+    cout << "Postfilx result: " << a << endl;
+    cout << "Prefix increment: " << ++b << endl;
+    cout << "Prefix result: " << b << endl;
+}
+  #+end_src
+
+  #+RESULTS:
+  : Addition result: 12
+  : Subtraction result 4
+  : Multiplication result: 32
+  : Division result: 2
+  : Modulus result: 0
+  : Postfix increment: 8
+  : Postfilx result: 9
+  : Prefix increment: 5
+  : Prefix result: 5
+
+** Assigning Values
+
+| Operator | Example | Equivalent    |
+| =        | a = b   | a = b         |
+| +=       | a += b  | a = ( a + b ) |
+| -=       | a -= b  | a = ( a - b ) |
+| *=       | a *= b  | a = ( a * b ) |
+| /=       | a /= b  | a = ( a / b ) |
+| %=       | a %= b  | a = ( a % b ) |
+
+  #+begin_src C++ :results output
+#include <iostream>
+using namespace std;
+
+int main(){
+
+    int a, b;
+
+    cout << "Assign values: ";
+    cout << "a = " << (a = 8) << " ";
+    cout << "b = " << (b = 4);
+
+    cout << endl << "Add & assign: ";
+    cout << "a += b (8 += 4) a = " << (a += b);
+    cout << endl << "Subtract & assign: ";
+    cout << "a -= b (12 -= 4) a = " << (a -= b);
+    cout << endl << "Multiply & assign: ";
+    cout << "a *= b (8 *= 4) a = " << (a *= b);
+    cout << endl << "Divide & assign: ";
+    cout << "a /= b (32 /= 4) a = " << (a /= b);
+    cout << endl << "Modulus & assign: ";
+    cout << "a %= b (8 %= 4) a = " << (a %= b);
+
+
+}
+  #+end_src
+
+  #+RESULTS:
+  : Assign values: a = 8 b = 4
+  : Add & assign: a += b (8 += 4) a = 12
+  : Subtract & assign: a -= b (12 -= 4) a = 8
+  : Multiply & assign: a *= b (8 *= 4) a = 32
+  : Divide & assign: a /= b (32 /= 4) a = 8
+  : Modulus & assign: a %= b (8 %= 4) a = 0
+
+** Comparing Values
+
+| Operator | Comparative Test         |
+| ==       | Equality                 |
+| !=       | Inequality               |
+| >        | Greater Than             |
+| <        | Less Than                |
+| >=       | Greater than or equal to |
+| <=       | Less than or equal to    |
+
+  #+begin_src C++ :results output
+#include <iostream>
+using namespace std;
+
+int main(){
+
+    int nil = 0, num = 0, max = 1; char cap = 'A', low = 'a';
+
+    cout << "Equality comparisons: ";
+    cout << "(0 == 0)" << (nil == num ) << "(true)";
+    cout << "(A == a)" << (cap == low ) << "(false)";
+
+    cout <<  endl << "Inequality comparisons: ";
+    cout << "(0 != 1) " << (nil != max) << " (true)";
+    cout <<  endl << "Greater comparisons: ";
+    cout << "(0 > 1) " << (nil > max ) << " (false)";
+    cout <<  endl << "Lesser comparisons: ";
+    cout << "(0 < 1) " << (nil < max ) << " (true)";
+    cout <<  endl << "Greater or equal comparisons: ";
+    cout << "(0 >= 0) " << (nil >= num ) << " (true)";
+    cout <<  endl << "Lesser or equal comparisons: ";
+    cout << "(1 <= 0) " << (max <= num ) << " (false)";
+}
+  #+end_src
+
+  #+RESULTS:
+  : Equality comparisons: (0 == 0)1(true)(A == a)0(false)
+  : Inequality comparisons: (0 != 1) 1 (true)
+  : Greater comparisons: (0 > 1) 0 (false)
+  : Lesser comparisons: (0 < 1) 1 (true)
+  : Greater or equal comparisons: (0 >= 0) 1 (true)
+  : Lesser or equal comparisons: (1 <= 0) 0 (false)

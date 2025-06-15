@@ -199,7 +199,7 @@ Lets binary search for the number 7:
 
  | ❓ | 4 | ❓ | ❓ | 9 | ❔ | ❔ | ❔ | ❔ |
 
-We can eliminate cells 4 and to the left
++ We can eliminate cells 4 and to the left
 
  | ❔ | 4 | ❓ | ❓ | 9 | ❔ | ❔ | ❔ | ❔ |
 
@@ -210,3 +210,137 @@ We can eliminate cells 4 and to the left
 + Step 4 - we found 7 by elimination
 
  | ❔ | 4 | 6 | 7 | 9 | ❔ | ❔ | ❔ | ❔ |
+
+
+**** Code Implementation: Binary Search
+
+#+begin_src ruby :results output
+def binary_search(array, search_value)
+
+    # First, we establish the lower and upper bounds of where the value
+    # we're searching for can be. To start, the lower bound is the first
+    # value in the array, while the upper bound is the last value:
+
+    lower_bound = 0
+    upper_bound = array.length - 1
+
+    # We begin a loop in which we keep inspecting the middlemost value
+    # between the upper and lower bounds:
+
+    while lower_bound <= upper_bound do
+
+      # We find the midpoint between the upper and lower bounds:
+      # (We don't have to worry about the result being a nin-interger
+      # since in Ruby, the result of division of integers will always be rounded
+      # down to the nearest integer.)
+
+      midpoint = (upper_bound + lower_bound) / 2
+
+      # We inspect the value at the midpoint:
+
+      value_at_midpoint = array[midpoint]
+
+      # If the value at the midpoint is the one we're looking for, we're done.
+      # If not, we change the lower or upper bound based on wheter we need
+      # to guess higher or lower:
+      puts "Lower bound: #{lower_bound} Upper bound: #{upper_bound}"
+      if search_value == value_at_midpoint
+        puts "Search Value #{search_value} found at #{midpoint}"
+        return midpoint
+      elsif search_value < value_at_midpoint
+        upper_bound = midpoint - 1
+      elsif search_value > value_at_midpoint
+        lower_bound = midpoint + 1
+      end
+    end
+
+    return nil
+end
+random_array = [
+  8, 11, 18, 21, 32, 42, 44, 51, 55, 56, 58, 63, 65, 67, 72, 74, 78, 80, 83, 87,
+  89, 92, 95, 98, 102, 108, 111, 115, 122, 134, 135, 138, 141, 144, 149, 152, 159, 165, 172, 177,
+  181, 188, 191, 194, 197, 200, 203, 207, 214, 218, 221, 227, 233, 239, 244, 249, 255, 261, 267, 271,
+  279, 284, 291, 296, 302, 309, 315, 322, 328, 336, 344, 351, 358, 363, 369, 372, 379, 386, 392, 398,
+  405, 411, 418, 425, 437, 443, 454, 462, 471, 482, 493, 507, 516, 527, 539, 548, 557, 567, 578, 589
+]
+
+p binary_search([3, 17, 22, 75, 85, 80, 110, 124, 190, 192, 202], 22)
+p binary_search([3, 17, 22, 75, 85, 80, 110, 124, 190, 192, 202], 124)
+p binary_search(random_array, 358)
+      #+end_src
+
+      #+RESULTS:
+      #+begin_example
+      Lower bound: 0 Upper bound: 10
+      Lower bound: 0 Upper bound: 4
+      Search Value 22 found at 2
+      2
+      Lower bound: 0 Upper bound: 10
+      Lower bound: 6 Upper bound: 10
+      Lower bound: 6 Upper bound: 7
+      Lower bound: 7 Upper bound: 7
+      Search Value 124 found at 7
+      7
+      Lower bound: 0 Upper bound: 99
+      Lower bound: 50 Upper bound: 99
+      Lower bound: 50 Upper bound: 73
+      Lower bound: 62 Upper bound: 73
+      Lower bound: 68 Upper bound: 73
+      Lower bound: 71 Upper bound: 73
+      Search Value 358 found at 72
+      72
+      #+end_example
+
+
+**** Binary verse Linear Search
+
+The linear search cant take a maximum steps equal to the elements. Each time we double an array, the number of steps double as well.
+
+Compare an array of 10,000 steps. While a linear search takes 10,000 steps, a binary search will take 13 steps.
+
+Here is a function to calculate number of steps for a binary search:
+
+#+begin_src C
+#include <stdio.h>
+
+#define half 2
+
+int main() {
+  int steps = 100000;
+  int sum = 0;
+  while (steps > 1) {
+
+    steps = (steps / half);
+    sum++;
+    printf("Midpoint %d\n", steps);
+  }
+  printf("Total_Steps: %d", sum);
+}
+
+#+end_src
+
+#+RESULTS:
+| Midpoint     | 50000 |
+| Midpoint     | 25000 |
+| Midpoint     | 12500 |
+| Midpoint     |  6250 |
+| Midpoint     |  3125 |
+| Midpoint     |  1562 |
+| Midpoint     |   781 |
+| Midpoint     |   390 |
+| Midpoint     |   195 |
+| Midpoint     |    97 |
+| Midpoint     |    48 |
+| Midpoint     |    24 |
+| Midpoint     |    12 |
+| Midpoint     |     6 |
+| Midpoint     |     3 |
+| Midpoint     |     1 |
+| Total_Steps: |    16 |
+** Exercises
+1. How many steps would it take to perform a linear search fro the number 8 in the ordered array, [2, 4, 6, 8, 10, 12, 13]?
+   + 4 steps
+2. How many steps would binary search take for previous array?
+   + 1, because 8 is the middle most item
+3. What is the maximum number of steps to search an array of 100,000 items?
+   + 16 is worst case
