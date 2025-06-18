@@ -295,3 +295,89 @@ int main(){
   : Lesser comparisons: (0 < 1) 1 (true)
   : Greater or equal comparisons: (0 >= 0) 1 (true)
   : Lesser or equal comparisons: (1 <= 0) 0 (false)
+
+** Assessing Logic
+
+| Operator | Operation   |
+| &&       | Logical AND |
+| Pipe * 2 | Logical OR  |
+| !        | Logical NOT |
+
+#+begin_src C++ :results output
+#include <iostream>
+using namespace std;
+
+int main(){
+
+    int a = 1, b = 0;
+
+    cout << "AND logic" << endl;
+    cout << "(a && a) " << (a && a) << " (true) ";
+    cout << "(a && b) " << (a && b) << " (false) ";
+    cout << "(b && b) " << (b && b) << " (false)" << endl;
+
+    cout << "OR logic" << endl;
+    cout << "(a || a) " << (a && a) << " (true) ";
+    cout << "(a || b) " << (a && b) << " (true) ";
+    cout << "(b || b) " << (b && b) << " (false)" << endl;
+
+    cout << "NOT logic" << endl;
+    cout << "a = " << a << " !a = " << !a << " ";
+    cout << "b = " << b << " !b = " << !b << " " << endl;
+
+}
+  #+end_src
+
+  #+RESULTS:
+  : AND logic
+  : (a && a) 1 (true) (a && b) 0 (false) (b && b) 0 (false)
+  : OR logic
+  : (a || a) 1 (true) (a || b) 0 (true) (b || b) 0 (false)
+  : NOT logic
+  : a = 1 !a = 0 b = 0 !b = 1
+
+** Examing Conditons
+
++ ?: "Ternary" operator :: The operator first evaluates an expression for a *true* or *false* condition then returns one of two specified values depending on the result of the evaluation
++ Ternary Syntax :: *(test-expression) ? if-true-return-this : if-false-return-this ;*
+
+  example, branch when a variable in not a value of one:
+  *(var != 1 ) ? if-true-return-this : if-false-return-this ;*
+
+Another common use in C++ programs is to assign min/max values
+#+begin_src C++
+// Assign minimum value if ture
+c = ( a < b ) ? a : b;
+#+end_src
+When evaluated, it will return true when a is less than b, thus a gets assigned to c.
+
+A third common use is the modulus operator to identify an odd or even number
+*( var % 2 != 0 ) ? if-true(odd)-do-this : if-false(even)-do-this ;*
+
+#+begin_src C++ :results output
+#include <iostream>
+using namespace std;
+
+int main(){
+
+    int a, b, max;
+    a = 1, b = 2;
+
+    cout << "Variable a value is: ";
+    cout << (( a != 1 ) ? "not one, " : "one, ");
+    cout << (( a % 2 != 0 ) ? "odd" : "even");
+
+    cout << endl << "Variable b value is: ";
+    cout << (( b != 1 ) ? "not one, " : "one, ");
+    cout << (( b % 2 != 0 ) ? "odd" : "even");
+
+    max = ( a > b ) ? a : b;
+    cout << endl << "Greater value is: " << max << endl;
+
+}
+  #+end_src
+
+  #+RESULTS:
+  : Variable a value is: one, odd
+  : Variable b value is: not one, even
+  : Greater value is: 2
