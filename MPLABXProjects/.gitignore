@@ -1,0 +1,32 @@
+# MPLAB X
+nbproject/private/
+dist/
+build/
+*.X/
+*.hex
+*.elf
+*.bin
+*.map
+*.p1
+*.sdb
+*.sym
+*.o
+*.obj
+*.lst
+*.d
+
+# XC Compiler temporary files
+*.pre
+*.s
+*.i
+
+# IDE-specific
+.DS_Store
+*.log
+*.bak
+*.tmp
+
+# OS-specific
+Thumbs.db
+ehthumbs.db
+desktop.ini
