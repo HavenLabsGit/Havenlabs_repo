@@ -336,7 +336,7 @@ int main(){
   : NOT logic
   : a = 1 !a = 0 b = 0 !b = 1
 
-** Examing Conditons
+** Examining Conditions
 
 + ?: "Ternary" operator :: The operator first evaluates an expression for a *true* or *false* condition then returns one of two specified values depending on the result of the evaluation
 + Ternary Syntax :: *(test-expression) ? if-true-return-this : if-false-return-this ;*
@@ -381,3 +381,128 @@ int main(){
   : Variable a value is: one, odd
   : Variable b value is: not one, even
   : Greater value is: 2
+
+** Establishing Size
++ Sizeof(var) :: Returns a number that is the number of bytes allocated to store data
+
+#+begin_src C++ :results output
+#include <iostream>
+using namespace std;
+
+int main(){
+
+    int num; int nums[50]; float decimal;
+    bool isTrue; unsigned int max; char letter;
+    double pi; short int number; char letters[50];
+
+        cout << "int size: " << sizeof(num) << endl;
+        cout << "50 int size: " << sizeof(nums) << endl;
+        cout << "short int size: " << sizeof(number) << endl;
+        cout << "unsigned int size: " << sizeof(max) << endl;
+
+        cout << "double size: " << sizeof(pi) << endl;
+        cout << "float size: " << sizeof(letter) << endl;
+        cout << "char size: " << sizeof(letter) << endl;
+        cout << "50 char size: " << sizeof(letters) << endl;
+        cout << "bool size: " << sizeof(isTrue) << endl;
+
+
+    }
+  #+end_src
+
+  #+RESULTS:
+  : int size: 4
+  : 50 int size: 200
+  : short int size: 2
+  : unsigned int size: 4
+  : double size: 8
+  : float size: 1
+  : char size: 1
+  : 50 char size: 50
+  : bool size: 1
+
+** Setting Precedence
+
+The precedence of operators on the same row is determined by their position in the expression according to the direction listed for that operation, Left-To-Right (LTR) or Right-To-Left (RTL).
+
+| Operator                                                                                                                               | Directions |
+| ( ) Function Call     [ ] Array Index     -> Class pointer     . Class member                                                          | LTR        |
+| ! Logical NOT     -- Decrement    + Positive Sign     sizeof Size of     * pointer     ++ Increment    - Negative sign    & Address of | RTL        |
+| * Multiply    % Modulus    / Divide                                                                                                    | LTR        |
+| + Add    - Subtract                                                                                                                    | LTR        |
+| <= Less or equal     < Less than     >= Greater or equal    > Greater than                                                             | LTR        |
+| = = Equality! = Inequality                                                                                                             | LTR        |
+| && Logical AND                                                                                                                         | LTR        |
+| ll Logical OR                                                                                                                          | LTR        |
+| ?: Ternary                                                                                                                             | RTL        |
+| +=     -=     *=     /=     %=    Alignments                                                                                           | RTL        |
+| , Comma                                                                                                                                | LTR        |
+
+
+#+begin_src C++ :results output
+#include <iostream>
+using namespace std;
+
+int main(){
+
+    int num = 1 + 4 * 3;
+    cout << endl << "Default order:" << num << endl;
+    }
+  #+end_src
+
+** Casting Data Types
+
++ Casting :: Forcing any variable into a different data type
++ Casting syntax in C :: variable-name = (data-type) variable-name ;
++ Casting syntax in C++ :: variable-name = static_cast < data-type > variable-name ;
+
+  Casting is often necessary to accurately store the results of an arithmetic operation because dividing one integer by another will always produce an integer result.
+
+#+begin_src C++ :results output
+#include <iostream>
+using namespace std;
+
+int main(){
+
+        float result = (float) 7/2;
+        // We need to bracket the 7 because of operator precedence cast the first operand into a float before the division
+        float result2 = static_cast < float > (7)/2;
+
+        float result3 = static_cast < float > (7/2);
+
+        cout << result << " " << result2 << " " << result3 << endl;
+    }
+  #+end_src
+
+  #+RESULTS:
+  : 3.5 3.5 3
+
+#+begin_src C++ :results output
+#include <iostream>
+using namespace std;
+
+int main(){
+
+    int num = 7, factor = 2;
+    char letter = 'A'; float result = 0.0;
+
+    cout << "Integer division: " << (num / factor ) << endl;
+
+    result = (float)(num)/factor;
+    cout << "Cast division float: " << result << endl;
+
+    num = static_cast <int> (letter);
+    cout << "Cast character int: " << num << endl;
+
+    letter = static_cast <char> (70);
+    cout << "Cast integer char: " << letter << endl;
+
+
+    }
+  #+end_src
+
+  #+RESULTS:
+  : Integer division: 3
+  : Cast division float: 3.5
+  : Cast character int: 65
+  : Cast integer char: F
