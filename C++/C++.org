@@ -506,3 +506,26 @@ int main(){
   : Cast division float: 3.5
   : Cast character int: 65
   : Cast integer char: F
+* Making Statements
+** Branching with if
++ if :: performs basic conditional test that evaluates a given expression for a boolen value. *if( test expression ){statements-to-execute-when-true}*
++ if else :: Offers an alternative when false *if( test expression ){statements-to-execute-when-true} else( test expression ){statements-to-execute-when-false}*
+
+  #+begin_src C++ :results output
+#include <iostream>
+using namespace std;
+
+int main(){
+    int num = 8;
+    char letter ='A';
+
+    if ( num > 5 )
+        {cout << "Number exceeds five" << endl;}
+    else
+        {cout << "number is five or less" << endl;}
+
+}
+  #+end_src
+
+  #+RESULTS:
+  : Number exceeds five
