@@ -529,3 +529,248 @@ int main(){
 
   #+RESULTS:
   : Number exceeds five
+** Switching Branches
++ switch :: Takes a given variable value then seeks a matching value among a number of *case* statements. When no match is found, no case statements will be executed but you can add a default statement.
+
+#+begin_src C++ :results output
+#include <iostream>
+using namespace std;
+
+int main(){
+
+    int num = 3;
+    switch(num){
+        case 1 : cout << num << ": Monday"; break;
+        case 2 : cout << num << ": Tuesday"; break;
+        case 3 : cout << num << ": Wednesday"; break;
+        case 4 : cout << num << ": Thursday"; break;
+        case 5 : cout << num << ": Friday"; break;
+    }
+}
+  #+end_src
+
+  #+RESULTS:
+  : 3: Wednesday
+** Looping for
++ for loop :: for ( initializer ; test-expression ; incrementer ){ statement }
+
+#+begin_src C++ :results output
+#include <iostream>
+using namespace std;
+
+int main(){
+
+    for (int i = 0; i < 4; i++){
+        cout << "Loop iteration " << i << endl;
+        for(int j = 1; j < 4; j++){
+            cout << " Inner loop iteration: " << j << endl;
+        }
+    }
+}
+  #+end_src
+
+  #+RESULTS:
+  #+begin_example
+  Loop iteration 0
+   Inner loop iteration: 1
+   Inner loop iteration: 2
+   Inner loop iteration: 3
+  Loop iteration 1
+   Inner loop iteration: 1
+   Inner loop iteration: 2
+   Inner loop iteration: 3
+  Loop iteration 2
+   Inner loop iteration: 1
+   Inner loop iteration: 2
+   Inner loop iteration: 3
+  Loop iteration 3
+   Inner loop iteration: 1
+   Inner loop iteration: 2
+   Inner loop iteration: 3
+  #+end_example
+** Looping while
++ while loop :: do { statement-to-be-executed } while ( test-expression )
+
+#+begin_src C++ :results output
+#include <iostream>
+#include <vector>
+using namespace std;
+
+int main(){
+
+    vector <int> vec(10);
+    int i = 0;
+
+    while (i < vec.size()){
+        i++;
+        vec[i-1] = i;
+        cout << " | " << vec.at(i-1);
+        if (i == 3) {cout << " | Skipped"; continue;}
+        if (i == 8) {cout << endl << "Done"; break;}
+    }
+
+}
+  #+end_src
+
+  #+RESULTS:
+  :  | 1 | 2 | 3 | Skipped | 4 | 5 | 6 | 7 | 8
+  : Done
+** Functions
+*** Declaring Functions
+Each function is declared early in the program code as a "prototype" comprising a data type for the value it will return and the function name followed by paraentheses, which may contain optional list of "argument" data types of passed values it may use.
+
+*return-data-type function-name ( arguments-data-type-list );*
+
++ Variable Scape :: Variables that are dceclared in a function van only be used locally within that function and are not accesible globally for use with other functions.
+
+#+begin_src C++ :results output
+#include <iostream>
+using namespace std;
+
+float bodyTempC();
+float bodyTempF();
+
+int main(){
+
+    cout << "Centigrade: " << bodyTempC() << endl;
+    cout << "Farenheit: " << bodyTempF() << endl;
+    return 0;
+}
+
+float bodyTempC(){
+    float temperature = 37.0;
+    return temperature;
+}
+
+float bodyTempF(){
+    float temperature = 98.6;
+    return temperature;
+}
+  #+end_src
+
+  #+RESULTS:
+  : Centigrade: 37
+  : Farenheit: 98.6
+*** Passing arguments
+The arguments must match the ones specified in the prototype decleration. The arguments passed to a function only supply a copy of the original value, known as *passing by value*.
+
+
+#+begin_src C++ :results output
+#include <iostream>
+using namespace std;
+
+float fToC(float degreesF = 32.0);
+
+int main(){
+float fahrenheit, centigrade;
+
+cout << "Enter a Farenheit temperature:\t";
+cin >> farenheit;
+
+centigrade = fToC(farenheit);
+
+cout << fahrenheit << "F is " << centigrade << "C";
+
+cout << endl << "Freezing point: " << fToC() << "C";
+
+}
+
+float fToC(float degreesF){
+    float degreesC = (( 5.0 / 9.0 )* (degreesF - 32.0 ));
+    return degreesC;
+}
+  #+end_src
+
+*** Overloading Functions
+Function *overloading* allows functions of the same name to happily co-exist in the same program, providing their *arguments differ in number, data type, or both*. The compiler will match a function call to the correct version by recognizing the argument calls.
+
+#+begin_src C++ :results output
+#include <iostream>
+using namespace std;
+
+float computeArea(float);
+float computeArea(float,float);
+float computeArea(char,float,float);
+
+int main(){
+
+    float num, area;
+    cout << "Enter dimension in feet: " << endl;
+    num = 32.87;
+
+    area = computeArea(num);
+    cout << "Circle: Area = " << area << " sq.ft" << endl;
+
+    area = computeArea(num, num);
+    cout << "Square: Area = " << area << " sq.ft" << endl;
+
+    area = computeArea('T', num, num);
+    cout << "Triangle: Area = " << area << " sq.ft" << endl;
+}
+
+float computeArea(float diameter){
+    float radius = (diameter / 2);
+    return( 3.141593 * (radius * radius));
+}
+
+float computeArea(float width, float height){
+    return (width * height);
+}
+
+float computeArea(char letter, float width, float height){
+    return((width / 2) * height);
+};
+  #+end_src
+
+  #+RESULTS:
+  : Enter dimension in feet:
+  : Circle: Area = 848.573 sq.ft
+  : Square: Area = 1080.44 sq.ft
+  : Triangle: Area = 540.218 sq.ft
+
+*** Optimizing Functions
+Functions can call themselves recursively, to repeatedly execute the statements contained in their function body - much like a loop. As wit hloops. a recursive function must contain an incrementer and a contitional test to call itself again or stop repeating itself.
+*return-data-type function-name ( argument-list )*
+*{*
+*statements-to-be-executed;*
+*incrementer;*
+*conditional-test-to-recall-or-exit;
+**}*
+
+#+begin_src C++ :results output
+#include <iostream>
+using namespace std;
+
+int computeFactorials(int, int);
+int factorial(int);
+
+int main(){
+
+    computeFactorials( 1, 8 );
+}
+
+int computeFactorials(int num, int max){
+        cout << "Factorial of " << num << ":";
+        cout << factorial(num) << endl;
+        num++;
+        if(num > max) return 0;
+        else computeFactorials(num, max);
+    }
+
+int factorial(int n){
+    int result;
+    if(n == 1) result = 1;
+    else result = (factorial(n -1) * n);
+    return result;
+}
+  #+end_src
+
+  #+RESULTS:
+  : Factorial of 1:1
+  : Factorial of 2:2
+  : Factorial of 3:6
+  : Factorial of 4:24
+  : Factorial of 5:120
+  : Factorial of 6:720
+  : Factorial of 7:5040
+  : Factorial of 8:40320
