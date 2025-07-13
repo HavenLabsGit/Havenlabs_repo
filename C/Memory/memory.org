@@ -1,0 +1,335 @@
+#+title: Memory
+
+* Dynamic Memory Allocation
+There are two main way in which memory is allocated and organized: *stack vs heap*
+
+/memory is an ordered list of locations to store data that have an unique sequential memory address./
+
+** Stack
+Regular variables are stored on the *stack*. As the program needs more memory for variables, the data is *stacked in order* right next to existing memory allocated for already existing variables.
+
+#+begin_src C
+
+int main(){
+
+        int a = 4;
+        int b = 7;
+        myfunction(a,b);
+
+    }
+
+void myfunction( int c, int d ){
+
+    printf("%d %d", c, d);
+}
+
+
+#+end_src
+
+| Memory address | Stack |
+|           2000 | a = 4 |
+|           1999 | b = 7 |
+|           1998 | c = 8 |
+|           1997 | d = 9 |
+|                | ⬇     |
+
++ The stack is *ordered* and all data on the stack has a *fixed sized*.
++ Arrays take up the size of the type multiplied by the number of elements (float a[10] = 4 bytes x 10 elements = 40 bytes)
++ Exactly when and what order things are placed on the stack depends on how functions are called and when they return
++ When a function is called, its local variables are placed on the stack, when it returns, they are removed
+  + The stack actually includes other information, such as memory locations for return values
+
+** Heap
+The *heap* is for dynamic allocation of memory. We can request blocks of memory on the heap of different sizes at runtime (as the program is executing)
+ + We will be given a block of memory, and we can set a pointer (in our stack) to point to this memory
+
+Blocks of data on the heap can be different sizes, and are not necessarily in order.
+
+The *heap* grows from bottom of memory and upwards while the *stack* goes downwards.
+
+*** Malloc
+We can request a block of memory on the heap with several functions
++ malloc() :: function that can request a block of memory
++ We can create a *dynamic array* by creating a block of memory for # of elements required x the size of each element
+
+**** malloc( number_of_bytes )
+allocates *number_of_bytes* worth of space on the heap
+
++ It returns a void pointer to this block of memory... i.e. a "typeless" pointer that could be to any type required
++ We can use *sizeof( type )* to get the size of a type (int, float, double, etc.) to help us with these calculations
+
+#+begin_src C :results raw
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(void){
+
+    int *a = malloc( sizeof(int) * 10 );
+// The above is a dynamic allocated array since we can treat it like an array.
+
+    for (int i = 0; i < 10; i++) a[i] = 10 -i;
+
+    for (int i = 0; i < 10; i++)
+        printf("a[%d] = %d\n", i, a[i]);
+
+    printf("a: %p\n", a);
+
+    free(a); // We need to free memory after using it
+
+    return 0;
+}
+
+#+end_src
+
+#+RESULTS:
+a[0] = 10
+a[1] = 9
+a[2] = 8
+a[3] = 7
+a[4] = 6
+a[5] = 5
+a[6] = 4
+a[7] = 3
+a[8] = 2
+a[9] = 1
+a: 0x555ed02d32a0
+
+
+** Stack verse Heap
+Memory locations on stack are freed up whenever a function returns and the function's local variables no longer need to exist.
++ If we keep calling local variables, we keep adding more and more data to the stack.
++ Potential issue with recursion? What if our function calls itself 1,000,000 times!
+
++ Memory Leaks :: Forget to free the space and now it can not be allocated anymore
+
+*** Manual Memory Management
+In C we need to manually manage memory on the heap by freeing space that we've requested after we finished using it
++ Call the *free()* function to free the memory allocated at a specific address.
++ Manual Memory Management :: help improve the performance, but comes at the cost of *memory leaks*
+
+**** Memory Leaks
+A *memory leak* can occur when we fail to free dynamically allocated memory.
++ *Problem*
+  + The space is no longer available for our program to use
+  + Our program may no longer even *have access* to the space if the pointer is referencing it no longer exists
++ *Result*
+  + Performance can slow drastically, program can crash
+  + A "slow" memory leak can be difficult to detect
+
+**** Other issues
++ Pointers might exist to memory that's already been freed!
++ The program may attempt to free memory that has already been freed!
+
+**** Example
+This program will just keep calling memory_hog() which will continually take memory until it finally crashes by taking all the memory.
+
+#+begin_src C
+// Proram to take all the memory
+
+// call 128,000 bytes
+while(1) memory_hog(128000);
+
+void memory_hog(int size){
+
+        int *a = malloc(size);
+}
+
+#+end_src
+
+*** Calloc
+
++ calloc() :: will zero the memory when it is called first
+
+
+#+begin_src C :results raw
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(void){
+
+    int *a = calloc( 10, sizeof(int) );
+// The above is a dynamic allocated array since we can treat it like an array.
+
+    for (int i = 0; i < 10; i++) a[i] = 10 -i;
+
+    for (int i = 0; i < 10; i++)
+        printf("a[%d] = %d\n", i, a[i]);
+
+    printf("a: %p\n", a);
+
+    free(a); // We need to free memory after using it
+
+    return 0;
+}
+
+#+end_src
+
+**** Calloc verse Malloc
+
+Here is an example code that fills memory with random data. This can cause an issue if we are assuming that the data is 0's. It can cause issues with operations if not understood.
+
+#+begin_src C
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
+
+    int main(void){
+
+        int size = 0;
+        int *junk = 0;
+        srand ( time(0) );
+
+        for (int i = 0; i < 10; i++){
+            size = rand() % 16000;
+            junk = malloc( size * sizeof(int) );
+            for (int j = 0; j < size; j++){
+                junk[j] = rand();
+            }
+            free(junk);
+        }
+
+        int *array;
+        array = malloc( 1000 * sizeof(int) );
+        for (int i = 0; i < 10; i++)
+            printf("%d", array[i]);
+        free(array);
+    }
+
+#+end_src
+
+#+RESULTS:
+: 1403146556412994832108197854611042693351451243407767186802864360662164937800016400063841722289302
+
+Here is using *calloc()* to clear it out to zeros. The cost of *calloc()* is it takes time to set the memory to 0, a performance cost.
+
+#+begin_src C
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
+
+    int main(void){
+
+        int size = 0;
+        int *junk = 0;
+        srand ( time(0) );
+
+        for (int i = 0; i < 10000; i++){
+            size = rand() % 16000;
+            junk = malloc( size * sizeof(int) );
+            for (int j = 0; j < size; j++){
+                junk[j] = rand();
+            }
+            free(junk);
+        }
+        clock_t tic, toc;
+        int *array;
+
+        /* array = calloc( 1000, sizeof(int) ); */
+        /* for (int i = 0; i < 10; i++) */
+        /*     printf("%d", array[i]); */
+        /* free(array); */
+
+        tic = clock();
+        array = malloc( 10000 * sizeof(int) );
+        toc = clock();
+        printf("malloc: %fs", (double) (toc - tic) /  CLOCKS_PER_SEC);
+        free(array);
+
+        tic = clock();
+        array = calloc( 10000, sizeof(int) );
+        toc = clock();
+        printf("\ncalloc: %fs", (double) (toc - tic) / CLOCKS_PER_SEC);
+        free(array);
+
+        return 0;
+    }
+
+#+end_src
+
+Performance test of *malloc()* to *calloc()*
+if the memory is already set to 0's, calloc() actually performs faster than malloc().
+#+RESULTS:
+| malloc: | 0.000001s |
+| calloc: | 0.000002s |
+
+
+*** Realloc
+
++ Realloc :: increases size of allocated space in memory. It does not erase or overwrite anything already in the memory space.
+
+#+begin_src C :results raw
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(void){
+    int *a = malloc(sizeof(int) * 5);
+
+    for (int i = 0; i < 5; i++) a[i] = i;
+
+    for (int i = 0; i < 5; i++)
+        printf("a[%d] = %d\n", i, a[i]);
+
+
+    a = realloc(a, sizeof(int) * 10);
+    printf("\n");
+
+    for (int i = 5; i < 10; i++) a[i] = i;
+    for (int i = 0; i < 10; i++)
+        printf("a[%d] = %d\n", i, a[i]);
+
+    free(a);
+
+    return 0;
+}
+
+#+end_src
+
+#+RESULTS:
+a[0] = 0
+a[1] = 1
+a[2] = 2
+a[3] = 3
+a[4] = 4
+
+a[0] = 0
+a[1] = 1
+a[2] = 2
+a[3] = 3
+a[4] = 4
+a[5] = 5
+a[6] = 6
+a[7] = 7
+a[8] = 8
+a[9] = 9
+
+realloc takes the *original* pointer and returns a *new* pointer.
+
+#+begin_src C :results raw
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(void){
+    int *a = malloc(sizeof(int) * 5);
+
+    for (int i = 0; i < 5; i++) a[i] = i;
+
+    printf("a before: %p\n", a);
+
+    a = realloc(a, sizeof(int) * 10);
+
+    printf("a after: %p \n", a);
+
+    free(a);
+
+    return 0;
+}
+
+#+end_src
+
+#+RESULTS:
+a before: 0x5653a81f22a0
+a after: 0x5653a81f32d0
+
+Above you can see a new pointer. If there is enough room in memory, realloc will just expand the memory location and the pointer will be the same. If there is something in the space of memory where it needs to expand, it will copy to a new location.
+
+*Security Risk*: When you realloc and it moves the data to a new location, the old data will still be at the old pointer to memory. If you need to clear old positions in memory, that is up to you to clear it out either manually or using calloc().

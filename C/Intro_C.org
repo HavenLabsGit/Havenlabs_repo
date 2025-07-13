@@ -1,0 +1,957 @@
+#+TITLE: Intro C
+* The C Compiler
+** The Preprocessor
+It "preprocesses" the C code before handing it off to the compiler. It scans for any preprocesses that donated a pound #
+** The Compiler
+Compiler transfers the processed program into an object module:: machine code for one section of the program.
+*** Two Major Phases
+1) Analysis - front end, parses into it's constituent parts.
+2) Synthesis -  front end, generates the machine code
+** The Linker
+It will link all object modules to form an executable image of the program
+
+* The Function main
+Serves the purpose of where code execution begins. All programs require a main function.
+** First Component ~ Variable Declarations
+** Second Component ~ Statements
+* Pre-processes
+
+#define instructs C preprocesser to replace x -> y
+
+#+begin_src C
+#define STOP 0
+for (counter >= STOP)
+    same as
+for (counter >= 0)
+#+end_src
+
+#+RESULTS:
+
+#include tells the preprocesser to insert another file into the source file
+
+#+begin_src C
+#include <stdio.h> /* Tells the preprocesser file can be found in th predefined directory which is defined by the system*/
+#include "program.h" /* The file can be found in the same directory as  the C Source file */
+#+end_src
+
+#+RESULTS:
+* Input and Output
+** printf() output
+
+Performs the output to the standard device. Contains two things:
+
+1) Text to print out
+2) Specifications on how to print the values
+
+   #+begin_src C
+   printf("%d is a prime number.", 43);
+   #+end_src
+
+   #+RESULTS:
+   : 43 is a prime number.
+
+** printf() Conversions
+
+| Character | Argument type                                                          |
+| d, i      | int; signed decimal notation                                           |
+| o         | int; unsigned octal                                                    |
+| x, X      | int; unsiged hexadecimal notation, use abcdef for 0x and ABCDEF for 0X |
+| u         | int, unsiged decimal notation                                          |
+| c         | int; single character after conversion to unsiged char                 |
+| s         | char *; characters from string are printed out until '\0' is reached   |
+| f         | double; decimal notation of the form [-]mmm.ddd where d is number of   |
+|           | precision. Default is 6, 0 suppresses decimal                          |
+| e, E      | double decimal notation of the form [-]m.dddddd e+/-xx                 |
+| g, G      | double; %e or %E is used if exponent is less than -4                   |
+| p         | void *; print as a pointer                                             |
+| n         | int *; the number of characters written so far by this call to printf  |
+|           | is writen into the argument. No argument is converted                  |
+| %         | no argument is converted; print a %                                    |
+** scanf() Conversions
+
+| Character | Argument type                                                                            |
+| d         | decimal integer: int *                                                                   |
+| i         | integer: int * The integer may be in octal (leading 0) or hex (0x 0X)                    |
+| o         | int; unsigned octal                                                                      |
+| x         | int; unsiged hexadecimal notation, use abcdef for 0x and ABCDEF for 0X                   |
+| u         | int, unsiged decimal notation                                                            |
+| c         | int; the next character's are put in the array ip to the number given by the width filed |
+|           | the default is 1. No '\0' is added                                                       |
+| s         | pointer value as printed by printf("%p"); void *                                         |
+| p         | void *; print as a pointer                                                               |
+| n         | int *; writes the number of read so far by this call                                     |
+|           | is writen into the argument. No argument is converted                                    |
+| %         | literal no assignment is made                                                            |
+
+The defualt for an int or usigned int is a long 2^32 bits. To reduce the value, d, i, o, u and x may be precede by h to indicate that a pointer to short rather than int. hh would indicate a byte
+
+#+begin_src C
+  uint8_t col;
+
+  scanf("%hhu", &col);
+  printf("You entered %u", col);
+#+end_src
+
+** Questions
+
+What is output of each printf statement?
+
+#+begin_src C
+#define LETTER '1'
+#define ZERO 0
+#define NUMBER 123
+
+printf("%c", 'a');
+
+printf("x%x", 12288);
+
+printf("$%d.%c.%d\n", NUMBER, LETTER, ZERO);
+#+end_src
+
+#+RESULTS:
+: ax3000$123.1.0
+
+* Variable and operators
+- Variable :: hold the value upon which a program acts
+- Operators :: are the programming devices for manipulating these values
+** Variable Declaration contains 3 scopes
+1) the variable's identifier  <- gets from the variable's declaration
+2) its type <- gets from the variable's declaration
+3) its scopes <- region of the program where the variable is accessible
+   a. Global is accessed anywhere
+   b. Local on accessible in a particular region
+
+Variables can use the const which will specify that its value will not be changed.
+#+begin_src C
+const double e = 2.712332487232
+#+end_src
+** Relational and Logical Operators
+The operators are:
+> >= < <=
+All have same precedence but have lower precedence then arthmetic operators.
+i < lim-1 is taken as i < (lim-1)
+** Storage class
+1) Automatic variables lose their values when their block of completes
+2) Static (global variables) retain their value until the program completes
+** Rules for Variables
++ Variables beginning with an underscore are used only in special library's
++ Only use all uppercase for #define variables
+** Symbol table
+- symbol table :: c compiler keeps track of variables through a symbol table to translate program to machine code. Each symbol contains the following:
+  1) name
+  2) type
+  3) the place in memory the variable has been allocated
+  4) an identifier to indicate the block in which the variable is declared
+
+     | Name    | Type | Offset | Scope |
+     | counter | int  |      0 | main  |
+*** Symbol table example
+#+begin_src C
+#include <stdio.h>
+{
+
+    int amount;
+    int rate;
+    int time;
+
+    int hours;
+    int minutes;
+    int seconds;
+
+    /* Get input: number of bytes and the network transfer rate */
+    printf("How many bytes of data to be transferred? ");
+    scanf("%d", &amount);
+
+    printf("What is the transfer rate in bytes per second? ");
+    scanf("%d", &rate);
+
+    /*Calculate total time */
+    time - amount / rate;
+
+    /*Convert time into hours, minutes and seconds */
+    hours = time / 3600;
+    minutes = (time % 3600);
+    seconds = ((time % 3600) % 60);
+
+
+}
+#+end_src
+
+[[file:symbol_table.jpeg]]
+
+** Allocating Space for Variables
+There are two regions of memory where variables are allocated storage, global data section and the run-time stack.
+- global data section :: where all global variables are stored (static variables)
+  - run-time stack :: where all local variables are stored
+
+[[file:space_variables.jpeg]]
+
+** Constants
+Can use the const to declare a literal constant. Used for when we do not want to change a value in a program.
+#+begin_src C
+    const double pi = 3.14159
+#+end_src
+** Bitwise Operators
+| AND         | &   |
+| OR          | |   |
+| NOT         | ~   |
+| XOR         | ^   |
+| left shift  | <<  |
+| right shift | >>  |
+
+*** Examples
+
+#+begin_src C
+int Or = 0x1234 | 0x5678; /* equals 0x567C */
+int And = 0x1234 & 0x5678; /* equals 0x1230 */
+int Ex_Or = 0x1234 ^ 0x5678; /* equals 0x444C */
+int Not = ~0x1234;         /* equals 0xEDCB */
+int And_Int = 1234 & 5678;     /* equals 1026 */
+
+printf("Your values: \n OR %X\n AND %X\n XOR %X\n NOT %X\n AND %d", Or, And, Ex_Or, Not, And_Int);
+#+end_src
+
+** Logical Operators
+
+| Symbol | Operation   |
+| !      | logical NOT |
+| &&     | logical AND |
+| or or  | logical OR  |
+
+** Special Operators
+| Operator Symbol  | Operation              | Example  |
+| ++               | increment (postfix)    | x++      |
+| --               | decrement (postfix)    | x--      |
+| ++               | increment (prefix)     | ++x      |
+| --               | decrement (prefix)     | --x      |
+| +=               | add and assign         | x += y   |
+| -=               | subtract and assign    | x -= y   |
+| *=               | multiply and assign    | x *= y   |
+| /=               | divide and assign      | x /= y   |
+| %=               | modulus and assign     | x %= y   |
+| &=               | AND and assign         | x &= y   |
+| |=               | or and assign          | x |= y   |
+| ^=               | xor and assign         | x ^= y   |
+| <<=              | left-shift and assign  | x <<= y  |
+| >>=              | right shift and assign | x >>= y  |
+
+*** Example pre and post increment
+#+begin_src C
+#include <stdio.h>
+
+int x, y, w, z = 0;
+
+x = 4;
+y = x++;
+printf("%d", y);
+
+w = 4;
+z = ++w;
+printf("\t%d", z);
+
+int test = ( 9 % 9 );
+printf("\t%d", test);
+#+end_src
+
+#+RESULTS:
+| 4 | 5 | 0 |
+
+*** Conditional Expressions
+    conditional expressions are a unique feature of C that allow for simple decisions to be made with simple expressions. The symbol for the conditional expressions are:
+        *?* and *:*
+
+        Example:
+        #+begin_src C
+        x = a ? b : c;
+        #+end_src
+
+        X will either get the value b or value c depending on the value of a. If a is a nonzero (logically true) then x will be assigned value of b. It works like multiplexing
+
+          b         c
+          |         |
+        _________________
+        \               /
+         \             / - a
+          \___________/
+                |
+                x
+
+**** Comprehensive Example
+#+begin_src C
+#include <stdio.h>
+
+int inGlobal;
+
+    int main()
+        {
+            int inLocal;
+            int outLocalA;
+            int outLocalB;
+
+            /* Initalize */
+            inLocal = 5;
+            inGlobal = 3;
+
+            /* Perform calculation */
+            outLocalA = inLocal++ & ~inGlobal;
+            outLocalB = (inLocal + inGlobal) - (inLocal - inGlobal);
+
+            /* Print out results */
+            printf("The results are : outLocalA = %d, outLocalB = %d\n", outLocalA, outLocalB);
+        }
+#+end_src
+
+#+RESULTS:
+| The results are : outLocalA = 4 | outLocalB = 6 |
+** typedef
+Used to create a new name to represent the ANSI C type.
+example
+#+begin_src C
+typedef unsigned int uint16_t
+uint16_t x,y;
+** Questions
+    1) Assume the space for variable *FF* is allocated at offset 3, generate the compiler symbol table for the following code:
+       #+begin_src C
+       {
+           float ff;
+           char cc;
+           int ii;
+           char dd;
+       }
+       #+end_src
+      | Name | Type  | Offset | Scope |
+      | ff   | float |      0 | main  |
+      | cc   | char  |     -1 | main  |
+      | ii   | int   |     -2 | main  |
+      | dd   | char  |     -3 | main  |
+    2) For the following code, what are the values for each printf
+       #+begin_src C
+       #include <stdio.h>
+
+       int t; /* Global variable */
+       {
+           int t = 2;
+
+            printf("%d\t", t); /* A */
+            {
+                printf("%d\t", t); /* B */
+                t = 3;
+            }
+            printf("%d\t", t); /* C */
+       }
+       {
+
+           printf("%d\t", t); /* D */
+        }
+
+       #+end_src
+
+       #+RESULTS:
+       | 2 | 2 | 3 | 0 |
+    3) Given that a and b are both integers, where a and b have been assigned values 6 and 9, what is the value of each following expression? Give their new value.
+       | Expression            | Value of expression | Value of a afterwards | Value of b afterwards |
+       | a or b                |                  15 |                     6 |                     9 |
+       | a or or b             |                   1 |                     6 |                     9 |
+       | a & b                 |                   0 |                     6 |                     9 |
+       | a && b                |                   1 |                     6 |                     9 |
+       | !( a + b )            |                   0 |                     6 |                     9 |
+       | a % b                 |                   6 |                     6 |                     9 |
+       | b / a                 |                   1 |                     6 |                     9 |
+       | a = b                 |                   9 |                     9 |                     9 |
+       | a = b = 5             |                   5 |                     5 |                     5 |
+       | a = (++b < 3) ? a : b |                  10 |                    10 |                    10 |
+       | a <<= b               |                3072 |                  3072 |                    10 |
+       | ++a + b--             |                  16 |                     7 |                     8 |
+       |                       |                     |                       |                       |
+
+* Structures
++ Struct :: a data type that holds different information, called members. Groups the data under one name
+
+  #+begin_src C :results raw
+    #include <stdio.h>
+    #include <string.h>
+    struct Student{
+        char name[50];
+        char id[10];
+        int age;
+        int grades[5];
+    };
+
+        int main(void){
+        struct Student kevin;
+
+        strcpy(kevin.name, "Kevin");
+        strcpy(kevin.id, "00123123");
+        kevin.age = 40;
+        kevin.grades[0] = 1;
+        kevin.grades[1] = 2;
+        kevin.grades[2] = 3;
+        kevin.grades[3] = 4;
+        kevin.grades[4] = 5;
+
+        printf("Name: %s\n", kevin.name);
+        printf("ID: %s\n", kevin.id);
+        printf("Age: %d\n", kevin.age);
+        for(int i = 0; i < (sizeof(kevin.grades)/4); i++)
+            printf("Grade[%d]: %d\n",i,kevin.grades[i]);
+
+    }
+  #+end_src
+
+  #+RESULTS:
+  Name: Kevin
+  ID: 00123123
+  Age: 40
+  Grade[0]: 1
+  Grade[1]: 2
+  Grade[2]: 3
+  Grade[3]: 4
+  Grade[4]: 5
+
+Instead of using struct Student where we have to type struct Student variable each time, we can use typedef to make it cleaner.
+
+We can pass a structure into a function:
+
+#+begin_src C :results raw
+#include <stdio.h>
+#include <string.h>
+
+typedef struct {
+    char name[50];
+    char id[10];
+    int age;
+    int grades[5];
+}Student;
+
+void print_student(Student student);
+
+int main(void){
+
+        Student kevin;
+
+        strcpy(kevin.name, "Kevin");
+        strcpy(kevin.id, "00123123");
+        kevin.age = 40;
+        kevin.grades[0] = 1;
+        kevin.grades[1] = 2;
+        kevin.grades[2] = 3;
+        kevin.grades[3] = 4;
+        kevin.grades[4] = 5;
+
+        print_student(kevin);
+}
+void print_student(Student student){
+        printf("Name: %s\n", student.name);
+        printf("ID: %s\n", student.id);
+        printf("Age: %d\n", student.age);
+        for(int i = 0; i < (sizeof(student.grades)/4); i++)
+            printf("Grade[%d]: %d\n",i,student.grades[i]);
+        }
+#+end_src
+
+#+RESULTS:
+Name: Kevin
+ID: 00123123
+Age: 40
+Grade[0]: 1
+Grade[1]: 2
+Grade[2]: 3
+Grade[3]: 4
+Grade[4]: 5
+
+#+begin_src C :results raw
+#include <stdio.h>
+
+typedef struct {
+    int x;
+    int y;
+    } Point;
+
+void print_points(Point points[]);
+
+int main(void){
+// Initialize structs in different ways
+Point p1 = {5, 10};
+printf("p1.x: %d\n", p1.x);
+printf("p1.y: %d\n", p1.y);
+
+Point p2 = {.x = 2, .y = 8};
+printf("p2.x: %d\n", p2.x);
+printf("p2.y: %d\n", p2.y);
+
+// We can think of assignments as a memory copy
+p1 = p2;
+printf("Assign P1 to P2\n");
+printf("p1.x: %d\n", p1.x);
+printf("p1.y: %d\n", p1.y);
+
+Point points[10];
+
+for (int i = 0; i < 10; i++){
+    points[i].x = i;
+    points[i].y = 10 - i;
+
+}
+print_points(points);
+}
+void print_points(Point points[]){
+    for (int i = 0; i < 10; i++)
+        printf("P%d = (%d,%d)\n", i, points[i].x, points[i].y);
+}
+#+end_src
+
+#+RESULTS:
+p1.x: 5
+p1.y: 10
+p2.x: 2
+p2.y: 8
+Assign P1 to P2
+p1.x: 2
+p1.y: 8
+P0 = (0,10)
+P1 = (1,9)
+P2 = (2,8)
+P3 = (3,7)
+P4 = (4,6)
+P5 = (5,5)
+P6 = (6,4)
+P7 = (7,3)
+P8 = (8,2)
+P9 = (9,1)
+
+#+begin_src C :results raw
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(void){
+    // This structure holds a pointer to the memory location of the array, it doesn't actually hold the array.
+
+    typedef struct{
+        int *array;
+    } Data;
+
+Data x;
+Data y;
+// Dynamically allocate 5 ints into memory
+    x.array = malloc(sizeof(int) * 5);
+    y.array = malloc(sizeof(int) * 5);
+
+x.array[0] = 1;
+x.array[1] = 2;
+x.array[2] = 3;
+x.array[3] = 4;
+x.array[4] = 5;
+
+y.array[0] = 9;
+y.array[1] = 9;
+y.array[2] = 9;
+y.array[3] = 9;
+y.array[4] = 9;
+
+x = y;
+
+for (int i = 0; i < 5; i++)
+    printf("x.array[%d] = %d\n", i,x.array[i]);
+}
+
+    #+end_src
+
+#+RESULTS:
+/We are seeing the memory location of y.array, x.array is not holding all 9's/
+x.array[0] = 9
+x.array[1] = 9
+x.array[2] = 9
+x.array[3] = 9
+x.array[4] = 9
+
+* Constants and Literals
+Constants and literals are hard codded values.
++ Literals :: represents the values
+  - Decimal integer, hexadecimal integer 0x, binary integer 0b, floating point integer (can use f at end or scientific notation)
+  - Literal Qualifiers are things such as unsiged, long, etc.
++ Constants :: represents the literals IE Name
+
+* Control flow
+** Statements and blocks
+- Statement :: an expressions that becomes a statement when it's followed by a semicolon.
+               Semicolon is a terminator.
+  #+begin_src C
+x = 0; i++;
+  #+end_src
+- Braces {} :: used to group declarations and statements together into a *compound statement* or *block* so that they are equivalent to a single statement.
+** If-Else
+If True, evaluate statement_{1} if False then statement_{2} executes instead.
+*** The construction
+if (expression)
+    statement_{1}
+else
+    statement_{2}
+Since the else is optional, there can be ambiguity with omitting the else. It's resolved by using brackets.
+Example:
+#+begin_src C
+if (n > 0)
+    if (a > b)
+        z = a;
+    else
+        z = b; /* Wrong if you want to omit else */
+
+if (n > 0) {
+    if (a > b)
+        z = a;
+}
+else
+     z = b;
+#+end_src
+
+** Else-If
+*** The construction
+if (expression)
+    statement
+else if (expression)
+    statement
+else if (expression)
+    statement
+else
+    statement
+Once a statement is true, the chain is terminated.
+
+*** Binary Search Funciton example
+#+begin_src C :results raw
+#include <stdio.h>
+#include <time.h>
+
+/* binsearch: find x in v[0] <= v[1] <= .... <= v[n-1] */
+int binsearch(int x, int v[], int n){
+
+     int low, high, mid;
+
+     low = 0;
+     high = n -1;
+     while (low <= high){
+     mid = (low+high) /2;
+     if (x < v[mid])
+         high = mid -1;
+    else if ( x > v[mid] )
+         low = mid -1;
+    else /* found match! */
+         return mid;
+}
+     return -1; /* no matchn */
+
+}
+
+int binsearch2(int x, int v[], int n){
+
+     int low, high, mid;
+
+     low = 0;
+     high = n -1;
+     mid = (low+high) /2;
+     while (low <= high && x != v[mid]){
+     if (x < v[mid])
+         high = mid -1;
+    else
+        low = mid -1;
+}
+     if (x == v[mid])
+        return mid;
+    else
+     return -1; /* no matchn */
+
+}
+
+int main()
+{
+    double time_took = 0.0;
+    clock_t begin = clock();
+
+    int numbertest[10] = {3, 5, 9 , 11, 18, 19, 34, 56, 78, 99};
+    printf("position:%d\n", binsearch(18, numbertest, 10));
+    printf("position:%d\n", binsearch2(18, numbertest, 10));
+
+    clock_t end = clock();
+    time_took += (double)(end - begin) / CLOCKS_PER_SEC;
+    printf("The elapsed time is %f seconds", time_took);
+
+}
+#+end_src
+
+#+RESULTS:
+position:4
+position:4
+The elapsed time is 0.000037 seconds
+
+
+** Switch
+*** Construction
+switch (expression) {
+    case constant-expression: statements
+    case constant-expression: statements
+    default: statements
+    }
+
+*** Explanation
+Each cases are labeled by one or more integer valued constant's or constant expressions. If a case matches the expression, execution starts at that case.
+The case labled default is executed if no other cases are satisfied. Default is optional .
+
+break and Return are common ways to leave a switch.
+
+*** Example
+
+#+begin_src C
+void HexToBin(char * hexdec)
+{
+
+    long int i = 0;
+
+    while (hexdec[i]) {
+        switch (hexdec[i]) {
+        case '0':
+            printf("0000");
+            break;
+        case '1':
+            printf("0001");
+            break;
+        case '2':
+            printf("0010");
+            break;
+        case '3':
+            printf("0011");
+            break;
+        case '4':
+            printf("0100");
+            break;
+        case '5':
+            printf("0101");
+            break;
+        case '6':
+            printf("0110");
+            break;
+        case '7':
+            printf("0111");
+            break;
+        case '8':
+            printf("1000");
+            break;
+        case '9':
+            printf("1001");
+            break;
+        case 'A':
+        case 'a':
+            printf("1010");
+            break;
+        case 'B':
+        case 'b':
+            printf("1011");
+            break;
+        case 'C':
+        case 'c':
+            printf("1100");
+            break;
+        case 'D':
+        case 'd':
+            printf("1101");
+            break;
+        case 'E':
+        case 'e':
+            printf("1110");
+            break;
+        case 'F':
+        case 'f':
+            printf("1111");
+            break;
+        default:
+            printf("\nInvalid hexadecimal digit %c",
+                   hexdec[i]);
+        }
+        i++;
+    }
+}
+#+end_src
+
+** Loops
+*** While
+**** Construction
+while (expression)
+    statement
+**** Explanation
+the expression is evaluated. The cycle continues until expression becomes zero to which execution resumes after statement
+*** For
+**** Construction
+for (expression_{1}; expression_{2}; expression_{3})
+    statement
+**** Explanation
+The three components of a *for* loop are expressions. Most commonly, expr_{1} and expr_{3} are assignments or function calls. Expr_{2} is a relational expression.
+Any of the three parts can be omitted, although the semicolon must remain.
+
+The operator comma "," can be used in for statements. A pair of expressions is evaluated left to right. Thus in a for statement you can evaluate multiple expressions.
+
+
+*** Do-while
+**** Construction
+do
+    statement
+while (expression);
+**** Explanation
+The statement is executed, then the expression is evaluated. If it is true, the statement is evaluated again. It terminates once expression becomes false.
+
+** Break and Continue
+- Break :: Causes an immediate exit.
+** Goto and Labels
+**** Construction
+for (....)
+    for (...){
+        ...
+        if (disaster)
+            goto error;
+            }
+    ....
+
+    error:
+        clean up my mess
+**** Explanation
+goto is rarely used but can be useful for breaking out of deeply nested loop. Break only exits the innermost loop.
+* Pointers
+  + Pointers :: a variable that stores a *memory address*
+    + Typically holds the memory address of another variable, i.e. points to that other variable
+    + Pointers have a type, but the type is the type of the variable it points to
+
+      int *a; points to variable a which is an int type
+
+
+** To use a pointer
+
++ Define pointer variable
+  #+begin_src C
+double *var_text
+  #+end_src
+
++ Assign the address of the variable whose address we want to hold
++ Once we have address, we can retrieve the value of the variable from the address by using *
+#+begin_src C :results raw
+
+#include <stdio.h>
+int main () {
+int  varNumValue = 10;
+int  *ipointervarNumValue; // initalize pointer varable
+ipointervarNumValue = &varNumValue; // assign pointer to address of varNumValue
+printf("Address of the variable varNumValue is: %x\n", &varNumValue  );
+printf("Address stored in the variable ipointervarNumValue is: %x\n", ipointervarNumValue);
+printf("Value of the variable *ipointervarNumValue is: %d\n", *ipointervarNumValue );
+return 0;
+}
+#+end_src
+
+#+RESULTS:
+Address of the variable varNumValue is: 957f66c4
+Address stored in the variable ipointervarNumValue is: 957f66c4
+Value of the variable *ipointervarNumValue is: 10
+
+*** De-reference
+
++ De-reference :: Star lets us de-reference. You are accessing the value/data at the specific memory location.
+
+#+begin_src C :results raw
+#include <stdio.h>
+
+int b = 42;
+int *a = &b; // set pointer a to address of b
+
+printf("b: %d\n", b);
+printf("&b: %p\n", &b);
+printf("a: %p\n", a);
+
+*a = 50;
+
+printf("b: %d\n", b);
+printf("&b: %p\n", &b);
+printf("a: %p\n", a);
+#+end_src
+
+#+RESULTS:
+b: 42
+&b: 0x7ffc19c6cb04
+a: 0x7ffc19c6cb04
+b: 50
+&b: 0x7ffc19c6cb04
+a: 0x7ffc19c6cb04
+
+*** Pass By reference
+
+#+begin_src C :results raw
+#include <stdio.h>
+
+void swap(int *a, int *b);
+
+int main(void){
+
+    int x, y;
+    x = 5;
+    y = 10;
+    printf("x: %d y: %d\n", x, y);
+    swap(&x, &y);
+    printf("x: %d y: %d\n", x, y);
+
+
+    return 0;
+}
+
+void swap(int *a, int *b){
+    int temp = 0;
+    temp = *a;
+    ,*a = *b;
+    ,*b = temp;
+
+}
+#+end_src
+
+#+RESULTS:
+x: 5 y: 10
+x: 10 y: 5
+
+*** Dynamic Memory Locating
+#+begin_src C :results raw
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(void){
+    int *a;
+    int length = 0;
+
+    printf("Enter a length: ");
+    scanf("%d", &length);
+
+    a = malloc(length * sizeof(int));
+
+    printf("a: %p\n", a);
+
+    for (int i = 0; i < length; i++)
+        a[i] = i;
+
+    for (int i = 0; i < length; i++)
+        printf("a[%d]=%d\n", i, a[i]);
+
+    free(a);
+}
+
+#+end_src
+
+** Three types of pointers
++ Null Pointer :: type of pointer which points to nothing
++ Dangler Pointer :: type of pointer can be created by deleting the object without modifying the pointer
++ Generic Pointer :: type of pointer is declared using a variable of type void
++ Wild Pointer :: a pointer to which has not be initialized. Only initialized during run time.
+* Enums
+To declare an enum:
++ Use keyword *enum*
++ Followed by enumerated data type
++ Followed by the variable list
+
+  #+begin_src C
+enum primaryColor = {red, yellow, blue};
+
+enum direction = {up, down, left = 10, right};
+  #+end_src
+
+  up = 0, down = 1, left = 10, right = 12.
+* Arrays
