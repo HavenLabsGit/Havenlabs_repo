@@ -774,3 +774,173 @@ int factorial(int n){
   : Factorial of 6:720
   : Factorial of 7:5040
   : Factorial of 8:40320
+
+* Creating Classes and Objects
++ Class :: is a data structure that can contain both variables and functions in a single entity. These are known as *members* and the functions are known as it's *methods*
+
+  Access to class members from outside the calss is controlled by *access specifiers* in the class decleration. This typically will deny access to the variable members but allow access to methods that can store and retrieve data from those variable members.
+
+  *Class declaration*
+  class ClassName
+  {
+    access specifier :
+        member 1 :
+        member 2 :
+    access specifier :
+        member 3 :
+        member 4 :
+  };
+
+  + Public :: are accessible from any place where the class is visible
+
+  + Private :: are accessible only to other members of the same class
+
+  + Protected :: are accessible only to other members of the same class
+
+    Default, all members have private access.
+
+    #+begin_src C++
+class Dog
+{
+    private: // The default access level
+        int age, weight;
+        string color;
+    public:
+    void bark();
+};
+
+Dog fido; // Creates isntance names "fido"
+    #+end_src
+Alternately, you can create an instance object by specifying its name between the closing brace and semicolons.
+
+    #+begin_src C++
+class Dog
+{
+    private: // The default access level
+        int age, weight;
+        string color;
+    public:
+    void bark();
+}fido, pooch, rex, sammy;
+    #+end_src
+
+** Creating an Object
+
++ setter methods assign data
++ getter methods retrieve data
+
+#+begin_src C++ :results raw
+#include <string>
+#include <iostream>
+using namespace std;
+
+class Dog
+{
+    int age, weight;
+    string color;
+    public:
+        void bark() { cout << "WOOF!" << endl; }
+        // Public setter methods
+        void setAge (int yrs) {age = yrs;}
+        void setWeight (int lbs) {weight = lbs;}
+        void setColor (string clr) {color = clr;}
+
+        // Public getter methods
+        int getAge() { return age;}
+        int getWeight() {return weight;}
+        string getColor() {return color;}
+};
+
+int main()
+{
+    Dog fido;
+    fido.setAge(3);
+    fido.setWeight(15);
+    fido.setColor("Brown");
+
+    cout << "Fido is a " << fido.getColor() << " dog" << endl;
+    cout << "Fido is " << fido.getAge() << " years old" << endl;
+    cout << "Fido weighs " << fido.getWeight() << " pounds" << endl;
+
+    fido.bark();
+
+    return 0;
+}
+#+end_src
+
+#+RESULTS:
+Fido is a Brown dog
+Fido is 3 years old
+Fido weighs 15 pounds
+WOOF!
+
+** Creating Multiple Objects
+We can combine setter methods into a single method that accepts arguments for each private variable. Where methods have more than two lines, they should not be created inline but as a "prototype" in the class declaration block and define seperately. The definition must prefix the method name with the class name and scope resolution operator :: to identify the class containing its protoype.
+
+#+begin_src C++ :results raw
+#include <string>
+#include <iostream>
+using namespace std;
+
+class Dog
+{
+    int age, weight;
+    string color;
+    public:
+        void bark() { cout << "WOOF!" << endl; }
+        // Public setter methods
+        void setValues(int, int, string);
+
+        // Public getter methods
+        int getAge() { return age;}
+        int getWeight() {return weight;}
+        string getColor() {return color;}
+};
+
+void Dog::setValues(int age, int weight, string color)
+    {
+        this -> age = age;
+        this -> weight = weight;
+        this -> color = color;
+    }
+int main()
+{
+    Dog fido;
+    Dog pooch;
+    fido.setValues(3, 15, "brown");
+    pooch.setValues(4, 18, "gray");
+    cout << "Fido is a " << fido.getColor() << " dog" << endl;
+    cout << "Fido is " << fido.getAge() << " years old" << endl;
+    cout << "Fido weighs " << fido.getWeight() << " pounds" << endl;
+
+    fido.bark();
+
+    cout << "Pooch is a " << pooch.getColor() << " dog" << endl;
+    cout << "Pooch is " << pooch.getAge() << " years old" << endl;
+    cout << "Pooch weighs " << pooch.getWeight() << " pounds" << endl;
+
+    pooch.bark();
+
+    return 0;
+}
+#+end_src
+
+#+RESULTS:
+Fido is a brown dog
+Fido is 3 years old
+Fido weighs 15 pounds
+WOOF!
+Pooch is a gray dog
+Pooch is 4 years old
+Pooch weighs 18 pounds
+WOOF!
+
+Where a class method has an argument of the same name as a clas member the *this ->* class pointer can be used to explicitly refer to the class member.
+*** Scope Resolution Operator
+The scope resolution operator :: allows you to:
+
++ Access a global variable when it's shadowed by a local variable.
++ Define functions or variables that belong to a class or namespace outside their original declaration.
++ Access static members of a class.
++ Access members of a namespace.
+

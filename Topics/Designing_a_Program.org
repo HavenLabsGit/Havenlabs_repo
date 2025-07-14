@@ -1,0 +1,118 @@
+#+title: Designing A Program
+* Introduction
+It is overwhelming to know how to start coding for a program. The first steps are design in human language. A general guide is as follows:
+1. Project Concept Definition 🌱 - Write a short paragraph describing your idea. This is your "vision document."
+2. Think Before You Code 🧠 : System Design - Answer these questions
+   1. 🗂️ Data Layouts
+   2. 📦 Data Storage
+   3. 🧮 Algorithms
+   4. 🎛️ Interface Design
+3. 🗃️ 3. Write a Design Doc - This is the blue print for your code, not actual code.
+4. 🧱 4. Start Coding - With Milestones
+* Deeper Dive - Data Layout
+Let's walk through and figure out how to create a data layout. This example I am going to create an object of time block to block time in my calendar.
+I know I will need this data type to build a time block:
++ Start time
++ End time
++ Date
++ Color by what tag is selected
+
+** 🧩 Step 1: Identify the Real-World Concept
+The time block represents a task or chunk of time in a schedule. We can say,
+#+begin_quote
+"On July 13th, from 10:00AM to 12:00PM, I'm studying C++, which is tagged programming, and colored orange"
+#+end_quote
+We also should note that we can only do one task at a time, so the blocks can not overlap
+** 🧰 Step 2: Extract Key Properties (Attributes)
+Now from our sentence, we can extract key properties
+| Property   | What it Means       | Data Type candidate         |
+|------------+---------------------+-----------------------------|
+| date       | What day is it on   | std::chrono::year_month_day |
+| start_time | When to start block | structure int               |
+| end_time   | When to end block   | structure int               |
+| label      | Name of task        | std::string                 |
+| tag        | category of task    | enum                        |
+| color      | color of category   | structure                   |
+
+** 🧠 Step 3: Group Related Properties into Structures
+Lets define some structure
+#+begin_src C++
+
+    struct Time{
+        int hour; // 0-12
+        int minutes; // 0-59
+        char morning = ['A', 'M'];
+        char evening = ['P', 'M'];
+    };
+
+    struct Date{
+        int year;
+        int month;
+        int day;
+    };
+
+    typedef enum { BLUE, GREEN, YELLOW, RED, ORANGE, PURPLE} Color;
+
+    struct{
+        std::string label;
+        Date date;
+        Time start_time;
+        Time end_time;
+        Tag tag;
+        Color color;
+        bool completed;
+        }
+
+#+end_src
+
+** 🔄 Step 4: Define Operations You Need
++ Check if two blocks overlap → compare start_time and end_time
++ Convert time to string for display
++ Update values (edit time, tag, etc.)
++ Save/load from file
+#+begin_src C++
+bool overlaps_with(const TimeBlock& other) const;
+std::string to_string() const;
+void mark_complete();
+void change_time(const Time& new_start, const Time& new_end);
+#+end_src
+* 🗃️ Design Doc
+Write an English blueprint with no code
+** Time Block Scheduler - Design Document
+*** Purpose
+A simple interactive C++ time block scheduler with cli interface
+*** Core Entities
++ Timeblock
++ Schedule
+*** Operations
++ Create time block
++ Edit time block
++ Mark complete
++ Save/load from file
++ Prevent overlap
+*** File Structure
++ main.cpp
++ timeblock.hpp / timeblock.cpp
++ schedule.hpp / schedule.cpp
++ persistence.hpp / persistence.cpp
+*  ⌨️ Coding Section
+** Phase 1: Core Logic
+* Determining Factors
+** ✅ Use struct when:
+   + You’re modeling plain data or value types (like Point, Color, Time, Date).
+   + The members are mostly public, because you want direct access.
+   + You want something closer to a C-style data structure.
+   + The structure’s behavior is simple, like printing, comparing, or swapping.
+** ✅ Use class when:
+   + You’re encapsulating complex behavior or invariants.
+   + You need private data and public methods.
+   + You’re managing lifecycle, state, or internal logic.
+   + You want to implement inheritance or use polymorphism.
+| Type      | Is it just data? | Has complex logic? | Needs private state? | Best keyword     |
+|-----------+------------------+--------------------+----------------------+------------------|
+| Time      | ✅ Yes           | ❌ No              | ❌ No                | struct           |
+| Date      | ✅ Yes           | ❌ No              | ❌ No                | struct           |
+| Color     | ✅ Yes           | ❌ No              | ❌ No                | struct or enum   |
+| TimeBlock | ✅ Mostly data   | ✅ A little logic  | ❌ Not yet           | struct (for now) |
+| Schedule  | ❌ Logic-heavy   | ✅ Yes             | ✅ Yes               | class            |
+| Storage   | ❌ Logic-heavy   | ✅ Yes             | ✅ Yes               | class            |
