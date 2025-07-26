@@ -218,6 +218,52 @@ This study plan will help you understand C++ OOP concepts through familiar elect
    1. Like the SET, RESET, OUTPUT pins that let you interact with the IC
    2. Public interface to the internal functionality
    3. Allow controlled access to the component's capabilities
+*** Key Insights
++ Constructors are automatic :: just like POR circuits that run automatically when power is applied
++ Methods are the interface :: just like IC pins are the only way to interact with internal circuitry
++ Private members are protected :: just like internal IC components are sealed in the package
++ Multiple objects share behavior :: just like multiple ICs from the same design work identically
++ Method calls are like pin operations :: each call is like applying a signal to a pin and getting a response
+*** Constructor
+*Constructor Process = Power-On Reset (POR) Sequence*
+Electronics POR:           C++ Constructor:
+1. Apply power            1. Allocate memory
+2. Check supply voltage   2. Initialize member variables
+3. Start oscillator       3. Set initial states
+4. Wait for clock stable  4. Perform setup operations
+5. Reset all registers    5. Object ready for use
+6. Set safe defaults      6. Return control to program
+7. System ready
++ Contructor Best Practice :: You should initialize every single member variable in the constructor body, just like how every parameter on a capacitor's datasheet gets a definite value.
+*The Flow*
+#+begin_src C++
+// CREATION (Constructor): "Build me a capacitor with these specs"
+Capacitor cap1(10, 25, 5.0, CERAMIC);  // 10µF, 25V, 5% tolerance, ceramic
+
+// USAGE (Methods): "What can this capacitor do?"
+double reactance = cap1.calculateReactance(1000);  // Uses the internal capacitance value
+#+end_src
+1. Constructor called: Someone wants a capacitor with specific specs
+2. Constructor runs: Takes those specs and "manufactures" the capacitor (sets member variables)
+3. Constructor finishes: Now you have a capacitor object with those characteristics
+4.Methods called: Use the actual capacitor's stored characteristics to do calculations
+*** Methods
+**** Method Categories vs IC Pin Functions
+| Method Type          | IC Pin Analogy          | Purpose                                  | Electronics Example             | C++ Example            |
+|----------------------|-------------------------|------------------------------------------|----------------------------------|------------------------|
+| Getter Methods       | Status/Monitor Pins     | Read internal state without changing it  | Reading READY pin on ADC         | getTemperature()       |
+| Setter Methods       | Control/Config Pins     | Change internal state in controlled way  | Setting RESET pin HIGH/LOW       | setFrequency(1000)     |
+| Action Methods       | Function Pins           | Trigger operations or behaviors          | Pulsing CONVERT pin on ADC       | startConversion()      |
+| Calculation Methods  | Built-in Processing     | Use internal "circuitry" to compute      | Internal math in DSP chip        | calculateRMS(signal)   |
+| Communication Methods| Serial Interface Pins   | Exchange data with outside world         | UART TX/RX pins                   | sendData("hello")      |
+| Status Methods       | Diagnostic Pins         | Report overall system state              | ERROR or FAULT pins              | printStatus()          |
+**** Method Access Levels = IC Package Design
+| Access Level | Electronics Analogy            | Visibility                     | Example                                               |
+|--------------+-------------------------------+--------------------------------+-------------------------------------------------------|
+| Public       | External IC Pins              | Accessible to other circuits   | Power pins, I/O pins, communication pins             |
+| Private      | Internal Circuitry            | Hidden inside IC package       | Internal transistors, bias circuits, reference voltages |
+| Protected    | Test Points/Family Features   | Accessible to "family members" only | Debug pins, manufacturing test points          |
+
 ** Practice Exercises: Classes and Objects
 *** Exercise 1: Capacitor Class
 *Electronics Analogy*: Design a capacitor class like you would specify a physical capacitor
@@ -232,7 +278,7 @@ This study plan will help you understand C++ OOP concepts through familiar elect
     - Check if applied voltage is safe (under voltage rating)
     - Print specifications
 
-**Starter Code Hint**:
+*Starter Code Hint*:
 #+begin_src C++
 class Capacitor {
 private:
@@ -252,9 +298,83 @@ public:
     // Add other methods...
 };
 #+end_src
-```
+**** Capacitor Class
+#+begin_src C++ :results raw
+#include <string>
+#include <cmath>
+#include <iostream>
+class Capacitor {
+    // Member Variables
+public:
+    typedef enum {CERAMIC, ELECTROLYTIC, FILM, TANTALUM, MICA} dielectric;
+private:
+    double capacitance;     // uFarads
+    double voltageRating;   // Volts
+    double tolerance;       // %
+    dielectric materialType;
+public:
+    Capacitor(double uF, double vRating, double tol, dielectric material) {
+        capacitance = uF;
+        voltageRating = vRating;
+        tolerance = tol;
+        materialType = material;
+    }
 
-** Exercise 2: LED Class
+    double calculateReactance(double frequency) const {
+        double reactance = (1/(2 * M_PI * frequency * (capacitance * 0.000001)));
+        return reactance;
+    }
+
+    double calculateCharge(){
+            double Q = (capacitance * voltageRating);
+            return Q; // in coulomb's
+        }
+
+};
+
+int main(){
+    Capacitor cap1(10, 25, 5.0, Capacitor::CERAMIC);
+    double reactance = cap1.calculateReactance(1000);
+    std::cout << "Reactance: " << reactance << " Ohms"<< std::endl;
+    double charge = cap1.calculateCharge();
+    std::cout << "Charge: " << charge << "u Coulomb's"<< std::endl;
+}
+#+end_src
+
+#+RESULTS:
+Reactance: 15.9155 Ohms
+Charge: 250u Coulomb's
+
+
+**** Lessons Learned
+I originally had,
+#+begin_src C++
+private:
+    double capacitance;     // Farads
+    double voltageRating;   // Volts
+    double tolerance;       // %
+    typedef enum {CERAMIC, ELECTROLYTIC, FILM, TANTALUM, MICA} dielectric;
+    dielectric materialType;
+public:
+    Capacitor(double uF, double vRating, double tol, dielectric material) {
+        uF = capacitance;
+        vRating = voltageRating;
+        tol = tolerance;
+    }
+#+end_src
+I reversed the assignments in the constructor.
+*Analogy*
++ The parameters (uF, vRating, tol, material) are like the specifications on the purchase order - these are the values someone wants
++ The member variables (capacitance, voltageRating, tolerance, materialType) are like the actual components being manufactured
++ You want to manufacture the capacitor TO the specifications, not change the specifications to match some random capacitor!
+  #+begin_src C++
+memberVariable = parameter;  // ✅ Correct: Set the component to match the spec
+parameter = memberVariable;  // ❌ Wrong: Change the spec to match random component
+uF = capacitance;  // This tries to change the specification!
+capacitance = uF;  // This sets the component to match the specification!
+#+end_src
+
+*** Exercise 2: LED Class
 *Electronics Analogy*: Model an LED like a real component with forward voltage, current, and color characteristics
 
 *Requirements*:
@@ -270,7 +390,7 @@ public:
 
 *Challenge*: Add different LED types (Red=1.8V, Blue=3.2V, White=3.3V)
 
-** Exercise 3: Voltage Divider Class (Intermediate)
+*** Exercise 3: Voltage Divider Class (Intermediate)
 *Electronics Analogy*: Create a voltage divider circuit class that calculates output voltage
 
 *Requirements*:
@@ -285,7 +405,7 @@ public:
 
 *Extension*: Add load resistance effects on the output
 
-** Exercise 4: Digital Logic Gate Class (Advanced)
+*** Exercise 4: Digital Logic Gate Class (Advanced)
 *Electronics Analogy*: Create logic gate classes like 74xx series ICs
 
 *Requirements*:
@@ -303,7 +423,7 @@ public:
 
 *Challenge*: Create a `FlipFlop` class that maintains state
 
-** Exercise 5: ADC (Analog-to-Digital Converter) Class (Advanced)
+*** Exercise 5: ADC (Analog-to-Digital Converter) Class (Advanced)
 *Electronics Analogy*: Model a microcontroller's ADC peripheral
 
 *Requirements*:
@@ -322,7 +442,7 @@ public:
 
 *Real-world behavior*: Add noise, offset, and gain errors
 
-** Exercise 6: Circuit Board Assembly (Advanced)
+*** Exercise 6: Circuit Board Assembly (Advanced)
 *Electronics Analogy*: Create a system that contains multiple components
 
 *Requirements*:
