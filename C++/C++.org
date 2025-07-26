@@ -944,3 +944,302 @@ The scope resolution operator :: allows you to:
 + Access static members of a class.
 + Access members of a namespace.
 
+** Initalizing Class Members
+Class variable members can be initalziaed by a special *constructor* method that is called whenever an instance of the class is created. The constructor method is always named exactly as the class name and rquires arguments to set the inital value of class variables.
+
+When a constructor method is is declared, an associtaed *destructor* method should also be declared when the instance of a class is destroyed.
+
+Constructor and destructor mehtods have no return value and are called automatically.
+
+
+
+#+begin_src C++ :results raw
+#include <string>
+#include <iostream>
+using namespace std;
+
+class Dog
+{
+    int age, weight;
+    string color;
+    public:
+        void bark() { cout << "WOOF!" << endl; }
+        // Public setter methods
+        Dog(int, int, string);
+        ~Dog();
+
+        // Public getter methods
+        int getAge() { return age;}
+        int getWeight() {return weight;}
+        string getColor() {return color;}
+};
+
+Dog::Dog(int age, int weight, string color)
+    {
+        this -> age = age;
+        this -> weight = weight;
+        this -> color = color;
+    }
+
+Dog::~Dog()
+{
+  cout << "Object destroyed" << endl;
+}
+
+int main()
+{
+    Dog fido(3, 15, "brown");
+    Dog pooch(4, 18, "gray");
+
+    cout << "Fido is a " << fido.getColor() << " dog. ";
+    cout << "Fido is " << fido.getAge() << " years old. ";
+    cout << "Fido weighs " << fido.getWeight() << " pounds." << endl;
+
+    fido.bark();
+
+    cout << "Pooch is a " << pooch.getColor() << " dog. ";
+    cout << "Pooch is " << pooch.getAge() << " years old. ";
+    cout << "Pooch weighs " << pooch.getWeight() << " pounds." << endl;
+
+    pooch.bark();
+
+    return 0;
+}
+#+end_src
+
+#+RESULTS:
+Fido is a brown dog. Fido is 3 years old. Fido weighs 15 pounds.
+WOOF!
+Pooch is a gray dog. Pooch is 4 years old. Pooch weighs 18 pounds.
+WOOF!
+Object destroyed
+Object destroyed
+
+** Overloading Methods
+
+#+begin_src C++ :results raw
+#include <string>
+#include <iostream>
+using namespace std;
+
+class Dog
+{
+    int age, weight;
+    string color;
+    public:
+        void bark() { cout << "WOOF!" << endl; }
+        void bark(string noise){cout << noise << endl;}
+        Dog();
+        Dog(int, int);
+        Dog(int, int, string);
+        ~Dog();
+        // Public getter methods
+        int getAge() { return age;}
+        int getWeight() {return weight;}
+        string getColor() {return color;}
+};
+
+Dog::Dog(int age, int weight, string color)
+    {
+        this -> age = age;
+        this -> weight = weight;
+        this -> color = color;
+    }
+Dog::Dog()
+{
+    age = 1;
+    weight = 2;
+    color = "black";
+}
+Dog::Dog(int age, int weight)
+{
+    this -> age = age;
+    this -> weight = weight;
+    color = "white";
+}
+Dog::~Dog()
+{
+  cout << "Object destroyed" << endl;
+}
+
+int main()
+{
+    Dog rex;
+    Dog fido(3, 15, "brown");
+    Dog pooch(4, 18, "gray");
+    Dog sammy(2, 6);
+
+    cout << "Rex is a " << rex.getAge();
+    cout << " year old " << rex.getColor();
+    cout << " dog who weighs " << rex.getWeight();
+    cout << " pounds.";
+
+    rex.bark("GRRR!");
+
+    cout << "Sammy is a " << sammy.getAge();
+    cout << " year old " << sammy.getColor();
+    cout << " dog who weighs " << sammy.getWeight();
+    cout << " pounds.";
+    sammy.bark("BOWOW!");
+
+    cout << "Fido is a " << fido.getColor() << " dog. ";
+    cout << "Fido is " << fido.getAge() << " years old. ";
+    cout << "Fido weighs " << fido.getWeight() << " pounds." << endl;
+
+    fido.bark();
+
+    cout << "Pooch is a " << pooch.getColor() << " dog. ";
+    cout << "Pooch is " << pooch.getAge() << " years old. ";
+    cout << "Pooch weighs " << pooch.getWeight() << " pounds." << endl;
+
+    pooch.bark();
+
+    return 0;
+}
+#+end_src
+
+#+RESULTS:
+Rex is a 1 year old black dog who weighs 2 pounds.GRRR!
+Sammy is a 2 year old white dog who weighs 6 pounds.BOWOW!
+Fido is a brown dog. Fido is 3 years old. Fido weighs 15 pounds.
+WOOF!
+Pooch is a gray dog. Pooch is 4 years old. Pooch weighs 18 pounds.
+WOOF!
+Object destroyed
+Object destroyed
+Object destroyed
+Object destroyed
+
+** Inheriting Class Properties
+A class can be created or derived from an exsising class. a derived calss *inherits* members of the parent (base) class from which it is derived, including it's own members. For example, a Polygon base class may define width and height properties that is also common to classes of Triangle and Rectangle.
+A derived class declaration adds a colon : after its class name, followed by an access specifier and the class from which it derives.
+
+Don't confuse class instance and derived classes - an instance is a copy of a class, whereas a derived class is a new class that inherits properties of the base class from which it is derived.
+#+begin_src C++ :results raw
+#include <iostream>
+using namespace std;
+
+class Polygon
+{
+
+    protected:
+        int width, height;
+    public:
+        void setValues(int w, int h){width = w, height = h;}
+};
+
+class Rectangle : public Polygon
+{
+    public:
+        int area(){return (width * height);}
+};
+
+class Triangle : public Polygon
+{
+    public:
+        int area() {return((width * height)/2);}
+};
+
+int main()
+{
+    Rectangle rect; Triangle trgl;
+
+    rect.setValues(4, 5);
+    trgl.setValues(4, 5);
+    cout << "Rectangle area : " << rect.area() << endl;
+    cout << "Triangle area : " << trgl.area() << endl;
+    return 0;
+
+}
+
+#+end_src
+
+#+RESULTS:
+Rectangle area : 20
+Triangle area : 10
+
+** Calling Base Constructors
+The default constructor of a base class is always called when a new object of a dervied class is created. A base class destructor is called when the object gets destroyed.
+
+#+begin_src C++ :results raw
+#include <iostream>
+using namespace std;
+
+class Parent
+{
+    public:
+        Parent()
+        {cout << "Default Parent constructor called.";}
+
+        Parent(int a)
+        {cout << endl << "Overloaded Parent constructor called.";}
+};
+
+class Daughter:public Parent
+{
+    public:
+        Daughter()
+        {cout << endl << " Derived Daughter class default constructor called.";}
+};
+
+class Son:public Parent
+{
+    public:
+        Son(int a):Parent(a)
+                   {cout << endl << " Derived Son class overloaded constructor called.";}
+};
+
+int main()
+    {
+        Daughter emma ;
+        Son andrew(0);
+        return 0;
+    }
+#+end_src
+
+#+RESULTS:
+Default Parent constructor called.
+ Derived Daughter class default constructor called.
+Overloaded Parent constructor called.
+ Derived Son class overloaded constructor called.
+
+** Overriding Base Methods
+A method can be declared in a derived class to override a matching method in the base class *if both methods* have the same name, arguments, and return type. This effectively hides the base class method as it becomes inaccessible unless it is called explicitly using the :: scope resolution operator. This technique of overriding base class methods must be used with care, a single overriding method in a derived class will hide *ALL* overloaded methods.
+
+#+begin_src C++ :results raw
+#include <iostream>
+using namespace std;
+
+class Man
+{
+    public:
+        void speak(){cout << "Hello! " << endl;}
+
+        void speak(string msg)
+            {cout << " " << msg << endl;}
+};
+
+class Hombre:public Man
+{
+    public:
+        void speak(string msg){cout << msg << endl;}
+};
+
+int main()
+{
+    Man henry;
+    Hombre enrique;
+
+    henry.speak();
+    henry.speak("It's a beautiful evening");
+    enrique.speak("Hola!");
+    enrique.Man::speak("Es una tarde hermosa.");
+    return 0;
+}
+#+end_src
+
+#+RESULTS:
+Hello!
+ It's a beautiful evening
+Hola!
+ Es una tarde hermosa.

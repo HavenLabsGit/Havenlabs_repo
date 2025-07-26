@@ -1,0 +1,792 @@
+#+title: C Electronic Analogies
+* C++ Object-Oriented Programming Study Plan
+** Using Electronics Analogies for Understanding
+
+*** Week 1-2: Foundation - Classes and Objects
+*Electronics Analogy: Integrated Circuits and IC Instances*
+
+*Concepts to Learn:*
++ Class definition (IC design/schematic)
++ Object instantiation (manufacturing physical ICs)
++ Member variables (internal components/registers)
++ Member functions (IC functionality/operations)
+
+*Key Analogies:*
++ *Class = IC Design* :: Like how you design a 555 timer IC schematic with specific internal components
++ *Object = Physical IC* :: Each manufactured 555 timer chip is an instance of the design
++ *Member Variables = Internal Components* :: Resistors, capacitors, flip+flops inside the IC
++ *Member Functions = Pin Operations* :: SET, RESET, OUTPUT pins that perform specific operations
+
+*Practice Projects:*
++ Create a `Resistor` class with resistance value and power rating
++ Build an `OpAmp` class with gain, offset, and slew rate properties
++ Design a `DigitalPin` class with HIGH/LOW states and read/write methods
+
+*** Week 3-4: Encapsulation and Access Control
+*Electronics Analogy: IC Package and Pin Interface*
+
+*Concepts to Learn:*
++ Public, private, protected access specifiers
++ Getter/setter methods
++ Data hiding principles
+
+*Key Analogies:*
++ **Private Members = Internal IC Circuitry**: You can't directly access the internal transistors of a microcontroller
++ **Public Members = IC Pins**: The only way to interact with the IC is through its pins
++ **Protected Members = Test Points**: Accessible during development/debugging but not in final product
++ **Getters/Setters = Pin Interface Protocol**: Like I2C or SPI communication protocols
+
+**Practice Projects:**
++ Create a `Microcontroller` class where internal registers are private but accessible via public methods
++ Design a `VoltageRegulator` class with private feedback components but public voltage adjustment
++ Build a `Sensor` class with private calibration data and public reading methods
+
+*** Week 5-6: Constructors and Destructors
+**Electronics Analogy: Power-On Reset and Shutdown Sequences**
+
+**Concepts to Learn:**
++ Default constructors
++ Parameterized constructors
++ Copy constructors
++ Destructors
++ Constructor initialization lists
+
+**Key Analogies:**
++ **Constructor = Power+On Reset (POR)**: Initializes all internal states when power is applied
++ **Destructor = Power+Down Sequence**: Safely shuts down, saves state, releases resources
++ **Parameterized Constructor = Configuration Pins**: Setting initial conditions via hardware strapping
++ **Copy Constructor = IC Cloning**: Creating identical copies with same initial state
+
+**Practice Projects:**
++ Create a `Timer` class that initializes with specific frequency and duty cycle
++ Build a `MemoryChip` class that allocates storage on creation and deallocates on destruction
++ Design an `ADC` class with different resolution and reference voltage configurations
+
+*** Week 7-8: Inheritance
+**Electronics Analogy: IC Families and Variants**
+
+**Concepts to Learn:**
++ Base and derived classes
++ Protected access in inheritance
++ Virtual functions
++ Function overriding
++ Multiple inheritance
+
+**Key Analogies:**
++ **Base Class = IC Family**: Like the 74xx logic family base design
++ **Derived Class = IC Variants**: 74LS00, 74HC00, 74ALS00 + same function, different implementations
++ **Virtual Functions = Configurable Pins**: Pins that can have different functions based on configuration
++ **Protected Members = Family+Specific Features**: Accessible to all variants in the family
++ **Multiple Inheritance = Multi+Function ICs**: Like microcontrollers that inherit from CPU, Timer, and ADC families
+
+**Practice Projects:**
++ Create a base `LogicGate` class and derive `ANDGate`, `ORGate`, `NOTGate` classes
++ Build a `Processor` hierarchy: `CPU` → `Microcontroller` → `ARM_Cortex`
++ Design an `Amplifier` family: `Amplifier` → `OpAmp`, `InstrumentationAmp`, `PowerAmp`
+
++++
+
+*** Week 9-10: Polymorphism
+**Electronics Analogy: Universal IC Sockets and Interchangeable Components**
+
+**Concepts to Learn:**
++ Runtime polymorphism
++ Virtual function tables
++ Abstract base classes
++ Pure virtual functions
++ Function overloading vs overriding
+
+**Key Analogies:**
++ **Polymorphism = Universal IC Socket**: One socket can accept different ICs that perform the same basic function
++ **Virtual Functions = Standardized Pin Layout**: Same pin numbers but different internal implementations
++ **Abstract Base Class = IC Standard/Specification**: Defines interface but not implementation
++ **Pure Virtual Function = Required Pin Functions**: Must be implemented by any conforming IC
+
+**Practice Projects:**
++ Create an abstract `Filter` class and implement `LowPassFilter`, `HighPassFilter`, `BandPassFilter`
++ Build a `CommunicationProtocol` base with `UART`, `SPI`, `I2C` implementations
++ Design a `PowerSupply` interface with `LinearRegulator` and `SwitchingRegulator` classes
+
++++
+
+*** Week 11-12: Advanced OOP Concepts
+**Electronics Analogy: Complex Electronic Systems**
+
+**Concepts to Learn:**
++ Composition vs inheritance
++ Friend functions and classes
++ Static members
++ Const correctness
++ Operator overloading
+
+**Key Analogies:**
++ **Composition = Circuit Board Assembly**: Combining different ICs to create a system
++ **Friend Functions = Test Equipment**: External tools that need special access to internal states
++ **Static Members = Shared Power Rails**: Common to all instances of a component type
++ **Const Correctness = Write+Protect Jumpers**: Ensuring certain values can't be accidentally modified
++ **Operator Overloading = Universal Connectors**: Making different components work together naturally
+
+**Practice Projects:**
++ Build a `CircuitBoard` class that contains multiple component objects
++ Create a `TestBench` friend class that can access private members for testing
++ Design operator overloading for `Voltage` and `Current` classes (Ohm's law calculations)
+
++++
+
+*** Week 13-14: Design Patterns in Electronics Context
+**Electronics Analogy: Standard Circuit Topologies**
+
+**Concepts to Learn:**
++ Singleton pattern
++ Factory pattern
++ Observer pattern
++ Strategy pattern
+
+**Key Analogies:**
++ **Singleton = System Clock**: Only one master clock source in a system
++ **Factory Pattern = IC Fabrication**: Different processes create different types of components
++ **Observer Pattern = Interrupt System**: Components notify others when state changes
++ **Strategy Pattern = Configurable Logic**: Same hardware, different algorithms/behaviors
+
+**Practice Projects:**
++ Implement a singleton `SystemClock` class
++ Create a `ComponentFactory` for different IC types
++ Build an interrupt+driven system using Observer pattern
++ Design configurable digital filters using Strategy pattern
+
++++
+
+*** Week 15-16: Advanced Memory Management and Performance
+**Electronics Analogy: Memory Hierarchy and Power Management**
+
+**Concepts to Learn:**
++ Smart pointers
++ RAII (Resource Acquisition Is Initialization)
++ Move semantics
++ Memory pools
++ Performance optimization
+
+**Key Analogies:**
++ **Smart Pointers = Power Management ICs**: Automatically handle resource lifecycle
++ **RAII = Brownout Protection**: Acquire resources safely, release automatically on failure
++ **Move Semantics = Hot Swapping**: Transfer ownership without copying data
++ **Memory Pools = Dedicated RAM Banks**: Pre+allocated memory for specific purposes
+
+**Practice Projects:**
++ Implement smart pointer classes for hardware resource management
++ Create a memory+managed `SignalProcessor` class
++ Build a high+performance `DataAcquisition` system with move semantics
+
++++
+
+** Weekly Structure Recommendation:
+
+**Day 1+2**: Theory and concept learning with electronics analogies
+**Day 3+4**: Hands+on coding exercises and small projects
+**Day 5+6**: Larger project work applying the week's concepts
+**Day 7**: Review, debugging, and preparation for next week
+
+** Resources and Tools:
++ **Compiler**: GCC or Clang with C++17/20 support
++ **IDE**: VS Code, CLion, or Qt Creator
++ **Simulation**: Consider creating classes that model SPICE+like circuit behavior
++ **Version Control**: Git for tracking your projects
++ **Testing**: Learn unit testing frameworks (Google Test) for hardware simulation validation
+
+** Final Project Ideas:
+1. **Digital Signal Processing Library**: Classes for filters, FFT, windowing functions
+2. **Circuit Simulator**: Object+oriented SPICE+like simulator
+3. **Embedded System Framework**: Classes for microcontroller peripherals
+4. **Test Equipment Software**: Virtual oscilloscope, function generator, multimeter classes
+5. **Control System Library**: PID controllers, state machines, sensor fusion
+
+This study plan will help you understand C++ OOP concepts through familiar electronics principles, making the abstract concepts concrete and intuitive based on your existing knowledge.
+* Week 1-2: C++ Classes and Objects
+** Core Concepts with Electronics Analogies:
+1. Class = IC Design/Schematic
++ Just like you design a 555 timer IC with specific internal components and behavior, a class defines the structure and functionality
++ The class is the "blueprint" that doesn't physically exist until you create objects from it
+
+2. Object = Physical IC Instance
++ Each object is like a manufactured chip from the design
++ You can have multiple 555 timer chips (objects) all made from the same design (class)
++ Each chip can have different external components (different member variable values)
+
+3. Member Variables = Internal Components
++ Like the resistors, capacitors, and transistors inside an IC
++ Private by default (internal circuitry isn't directly accessible)
++ Define the component's characteristics and state
+
+4. Member Functions = IC Pin Functions
++ Like the SET, RESET, OUTPUT pins that let you interact with the IC
++ Public interface to the internal functionality
++ Allow controlled access to the component's capabilities
+** Practice Exercises: Classes and Objects
+*** Exercise 1: Capacitor Class
+*Electronics Analogy*: Design a capacitor class like you would specify a physical capacitor
+
+*Requirements*:
+- Create a `Capacitor` class with:
+  - Private members: capacitance (farads), voltage rating, tolerance, dielectric type
+  - Constructor to initialize all values
+  - Methods to:
+    - Calculate reactance at a given frequency: `Xc = 1/(2πfC)`
+    - Calculate energy stored: `E = 0.5 * C * V²`
+    - Check if applied voltage is safe (under voltage rating)
+    - Print specifications
+
+**Starter Code Hint**:
+#+begin_src C++
+class Capacitor {
+private:
+    double capacitance;     // Farads
+    double voltageRating;   // Volts
+    // Add other members...
+
+public:
+    Capacitor(double cap, double vRating, /* other params */) {
+        // Initialize members
+    }
+
+    double calculateReactance(double frequency) const {
+        // Implement Xc = 1/(2πfC)
+    }
+
+    // Add other methods...
+};
+#+end_src
+```
+
+** Exercise 2: LED Class
+*Electronics Analogy*: Model an LED like a real component with forward voltage, current, and color characteristics
+
+*Requirements*:
+- Create an `LED` class with:
+  - Private members: forward voltage, maximum current, color, brightness level (0-100%)
+  - Constructor with default values
+  - Methods to:
+    - Turn on/off
+    - Set brightness (PWM simulation)
+    - Calculate power consumption
+    - Calculate required series resistor for given supply voltage
+    - Check if current is safe
+
+*Challenge*: Add different LED types (Red=1.8V, Blue=3.2V, White=3.3V)
+
+** Exercise 3: Voltage Divider Class (Intermediate)
+*Electronics Analogy*: Create a voltage divider circuit class that calculates output voltage
+
+*Requirements*:
+- Create a `VoltageDivider` class with:
+  - Two resistor values (R1, R2)
+  - Input voltage
+  - Methods to:
+    - Calculate output voltage: `Vout = Vin * R2/(R1+R2)`
+    - Calculate current through divider
+    - Calculate power dissipated in each resistor
+    - Determine if resistors can handle the power
+
+*Extension*: Add load resistance effects on the output
+
+** Exercise 4: Digital Logic Gate Class (Advanced)
+*Electronics Analogy*: Create logic gate classes like 74xx series ICs
+
+*Requirements*:
+- Create a base `LogicGate` class with:
+  - Number of inputs
+  - Propagation delay
+  - Supply voltage
+  - Power consumption
+
+- Then create specific gate classes:
+  - `ANDGate`, `ORGate`, `NOTGate`
+  - Each with their specific logic function
+  - Method to calculate output given input states
+  - Method to simulate timing delays
+
+*Challenge*: Create a `FlipFlop` class that maintains state
+
+** Exercise 5: ADC (Analog-to-Digital Converter) Class (Advanced)
+*Electronics Analogy*: Model a microcontroller's ADC peripheral
+
+*Requirements*:
+- Create an `ADC` class with:
+  - Resolution (8, 10, 12, 16 bits)
+  - Reference voltage
+  - Conversion time
+  - Number of channels
+
+- Methods to:
+  - Convert analog voltage to digital value
+  - Calculate LSB (Least Significant Bit) value
+  - Calculate quantization error
+  - Select input channel
+  - Start/stop conversion
+
+*Real-world behavior*: Add noise, offset, and gain errors
+
+** Exercise 6: Circuit Board Assembly (Advanced)
+*Electronics Analogy*: Create a system that contains multiple components
+
+*Requirements*:
+- Create a `CircuitBoard` class that contains:
+  - Multiple component objects (resistors, capacitors, LEDs, etc.)
+  - Power supply voltage
+  - Methods to:
+    - Add components to the board
+    - Calculate total power consumption
+    - List all components
+    - Simulate the circuit behavior
+
+*Example Usage*:
+#+begin_src C++
+CircuitBoard myBoard(5.0);  // 5V supply
+myBoard.addComponent(Resistor(1000, 0.25));
+myBoard.addComponent(LED(1.8, 0.02, "red"));
+myBoard.addComponent(Capacitor(100e-6, 16));
+myBoard.powerUp();
+myBoard.showStatus();
+#+end_src
+
+** Key Learning Objectives for Each Exercise:
+*Exercise 1-2*: Basic class structure, constructors, member functions
+*Exercise 3-4*: More complex calculations, multiple interacting methods
+*Exercise 5-6*: Advanced concepts, object composition, system-level thinking
+
+** Testing Your Understanding:
+
+After completing the exercises, you should be able to answer:
+
+1. *What's the difference between a class and an object?*
+   :ANSWER:
+   - Class = IC schematic/design (template)
+   - Object = Physical IC instance (actual component)
+     :END:
+
+2. *Why use private members?*
+   :ANSWER:
+   - Like internal IC circuitry - protected from external interference
+   - Controlled access through public methods (like IC pins)
+     :END:
+
+3. *What are constructors for?*
+   :ANSWER:
+   - Like power-on reset - initialize the component to a known state
+   - Set up initial conditions when the "IC" is "powered up"
+     :END:
+
+4. *Why have multiple objects from one class?*
+   :ANSWER:
+   - Same reason you can have multiple 555 timers in a circuit
+   - Each instance can have different values but same functionality
+     :END:
+
+** Next Steps:
+Once you complete these exercises, you'll be ready for Week 3-4 (Encapsulation) where we'll explore how to better protect and control access to your component's internal workings, just like how IC packages hide the internal circuitry while exposing only the necessary pins.
+** Electronic Examples Code
+#+begin_src C++
+*include <iostream>
+*include <string>
+*include <vector>
+*include <cmath>
+
+// ============================================================================
+// CONCEPT 1: CLASS AS IC DESIGN SCHEMATIC
+// Think of a class as the schematic/design of an integrated circuit
+// ============================================================================
+
+class Resistor {
+private:
+    // These are like the internal specifications of the component
+    double resistance;      // Ohms
+    double powerRating;     // Watts
+    double tolerance;       // Percentage
+    std::string package;    // Physical package type
+
+public:
+    // Constructor - like the manufacturing process that creates the resistor
+    Resistor(double r, double power, double tol = 5.0, std::string pkg = "0805") {
+        resistance = r;
+        powerRating = power;
+        tolerance = tol;
+        package = pkg;
+        std::cout << "Manufacturing " << resistance << "Ω resistor" << std::endl;
+    }
+
+    // Member functions - like the electrical behaviors/operations
+    double getResistance() const { return resistance; }
+    double getPowerRating() const { return powerRating; }
+
+    // Ohm's law calculations - the resistor "knows" how to do these
+    double calculateCurrent(double voltage) const {
+        return voltage / resistance;
+    }
+
+    double calculatePower(double voltage) const {
+        return (voltage * voltage) / resistance;
+    }
+
+    bool isSafe(double voltage) const {
+        return calculatePower(voltage) <= powerRating;
+    }
+
+    void printSpecs() const {
+        std::cout << "Resistor: " << resistance << "Ω, "
+                  << powerRating << "W, ±" << tolerance << "%, "
+                  << package << " package" << std::endl;
+    }
+};
+
+// ============================================================================
+// CONCEPT 2: OPERATIONAL AMPLIFIER CLASS
+// More complex IC with multiple characteristics and behaviors
+// ============================================================================
+
+class OpAmp {
+private:
+    // Internal characteristics - like the actual transistor design inside
+    double gainBandwidthProduct;  // Hz
+    double slewRate;             // V/µs
+    double offsetVoltage;        // mV
+    double supplyVoltage;        // V
+    std::string partNumber;
+    bool powered;
+
+public:
+    // Constructor - like selecting and configuring the op-amp
+    OpAmp(std::string part, double gbp, double slew, double offset, double supply) {
+        partNumber = part;
+        gainBandwidthProduct = gbp;
+        slewRate = slew;
+        offsetVoltage = offset;
+        supplyVoltage = supply;
+        powered = false;
+        std::cout << "Installed " << partNumber << " op-amp" << std::endl;
+    }
+
+    // Power control - like connecting VCC and VEE
+    void powerOn() {
+        powered = true;
+        std::cout << partNumber << " powered on at ±" << supplyVoltage << "V" << std::endl;
+    }
+
+    void powerOff() {
+        powered = false;
+        std::cout << partNumber << " powered off" << std::endl;
+    }
+
+    // Calculate maximum frequency for a given gain (GBP limitation)
+    double maxFrequency(double gain) const {
+        if (!powered) {
+            std::cout << "Warning: Op-amp not powered!" << std::endl;
+            return 0;
+        }
+        return gainBandwidthProduct / gain;
+    }
+
+    // Calculate maximum output swing rate
+    double maxOutputRate() const {
+        if (!powered) return 0;
+        return slewRate * 1e6; // Convert µs to seconds
+    }
+
+    // Simulate amplification with real-world limitations
+    double amplify(double inputVoltage, double gain) const {
+        if (!powered) {
+            std::cout << "Op-amp not powered - no output!" << std::endl;
+            return 0;
+        }
+
+        // Add offset voltage (real op-amp behavior)
+        double adjustedInput = inputVoltage + (offsetVoltage / 1000.0);
+        double idealOutput = adjustedInput * gain;
+
+        // Limit to supply rails (saturation)
+        if (idealOutput > supplyVoltage - 1.0) {
+            std::cout << "Output saturated at positive rail!" << std::endl;
+            return supplyVoltage - 1.0;
+        }
+        if (idealOutput < -supplyVoltage + 1.0) {
+            std::cout << "Output saturated at negative rail!" << std::endl;
+            return -supplyVoltage + 1.0;
+        }
+
+        return idealOutput;
+    }
+
+    void printSpecs() const {
+        std::cout << "\n" << partNumber << " Specifications:" << std::endl;
+        std::cout << "  GBP: " << gainBandwidthProduct/1e6 << " MHz" << std::endl;
+        std::cout << "  Slew Rate: " << slewRate << " V/µs" << std::endl;
+        std::cout << "  Offset: " << offsetVoltage << " mV" << std::endl;
+        std::cout << "  Supply: ±" << supplyVoltage << " V" << std::endl;
+        std::cout << "  Status: " << (powered ? "ON" : "OFF") << std::endl;
+    }
+};
+
+// ============================================================================
+// CONCEPT 3: DIGITAL PIN CLASS
+// Like a microcontroller I/O pin with state and control
+// ============================================================================
+
+class DigitalPin {
+private:
+    int pinNumber;
+    bool isOutput;
+    bool currentState;  // HIGH or LOW
+    double voltage;     // Actual voltage level
+    std::string pinName;
+
+public:
+    // Constructor - like configuring a microcontroller pin
+    DigitalPin(int pin, std::string name, bool output = false) {
+        pinNumber = pin;
+        pinName = name;
+        isOutput = output;
+        currentState = false;  // Start LOW
+        voltage = 0.0;
+        std::cout << "Configured Pin " << pinNumber << " (" << pinName
+                  << ") as " << (isOutput ? "OUTPUT" : "INPUT") << std::endl;
+    }
+
+    // Pin configuration - like DDR registers in microcontrollers
+    void setAsOutput() {
+        isOutput = true;
+        std::cout << "Pin " << pinNumber << " set as OUTPUT" << std::endl;
+    }
+
+    void setAsInput() {
+        isOutput = false;
+        std::cout << "Pin " << pinNumber << " set as INPUT" << std::endl;
+    }
+
+    // Digital write - like setting PORT register bits
+    void digitalWrite(bool state) {
+        if (!isOutput) {
+            std::cout << "Error: Pin " << pinNumber << " is configured as INPUT!" << std::endl;
+            return;
+        }
+        currentState = state;
+        voltage = state ? 3.3 : 0.0;  // Assuming 3.3V logic
+        std::cout << "Pin " << pinNumber << " set to "
+                  << (state ? "HIGH" : "LOW") << " (" << voltage << "V)" << std::endl;
+    }
+
+    // Digital read - like reading PIN register bits
+    bool digitalRead() const {
+        if (isOutput) {
+            std::cout << "Warning: Reading output pin " << pinNumber << std::endl;
+        }
+        return currentState;
+    }
+
+    // Analog measurement of the pin
+    double analogRead() const {
+        return voltage;
+    }
+
+    // Toggle function - useful for output pins
+    void toggle() {
+        if (isOutput) {
+            digitalWrite(!currentState);
+        }
+    }
+
+    void printStatus() const {
+        std::cout << "Pin " << pinNumber << " (" << pinName << "): "
+                  << (isOutput ? "OUT" : "IN") << ", "
+                  << (currentState ? "HIGH" : "LOW") << " ("
+                  << voltage << "V)" << std::endl;
+    }
+};
+
+// ============================================================================
+// CONCEPT 4: IC TIMER CLASS (like 555 timer)
+// Shows how objects can have complex internal behavior
+// ============================================================================
+
+class Timer555 {
+private:
+    double frequency;        // Output frequency in Hz
+    double dutyCycle;       // Percentage (0-100)
+    bool running;
+    std::string mode;       // "astable" or "monostable"
+
+    // Internal "components" - like the actual resistors and capacitors
+    double resistance1, resistance2, capacitance;
+
+public:
+    // Constructor for astable mode (continuous oscillation)
+    Timer555(double r1, double r2, double c) {
+        resistance1 = r1;
+        resistance2 = r2;
+        capacitance = c;
+        mode = "astable";
+        running = false;
+
+        // Calculate frequency and duty cycle based on R-C values
+        // f = 1.44 / ((R1 + 2*R2) * C)
+        frequency = 1.44 / ((resistance1 + 2 * resistance2) * capacitance);
+
+        // Duty cycle = (R1 + R2) / (R1 + 2*R2) * 100%
+        dutyCycle = ((resistance1 + resistance2) / (resistance1 + 2 * resistance2)) * 100.0;
+
+        std::cout << "555 Timer configured in astable mode" << std::endl;
+        std::cout << "R1=" << r1/1000 << "kΩ, R2=" << r2/1000 << "kΩ, C=" << c*1e6 << "µF" << std::endl;
+    }
+
+    void start() {
+        running = true;
+        std::cout << "Timer started - Output: " << frequency << " Hz, "
+                  << dutyCycle << "% duty cycle" << std::endl;
+    }
+
+    void stop() {
+        running = false;
+        std::cout << "Timer stopped" << std::endl;
+    }
+
+    double getFrequency() const { return frequency; }
+    double getDutyCycle() const { return dutyCycle; }
+    bool isRunning() const { return running; }
+
+    // Simulate getting the output state at a given time
+    bool getOutput(double timeSeconds) const {
+        if (!running) return false;
+
+        double period = 1.0 / frequency;
+        double timeInPeriod = fmod(timeSeconds, period);
+        double highTime = period * (dutyCycle / 100.0);
+
+        return timeInPeriod < highTime;
+    }
+
+    void printStatus() const {
+        std::cout << "\n555 Timer Status:" << std::endl;
+        std::cout << "  Mode: " << mode << std::endl;
+        std::cout << "  Frequency: " << frequency << " Hz" << std::endl;
+        std::cout << "  Duty Cycle: " << dutyCycle << "%" << std::endl;
+        std::cout << "  Running: " << (running ? "YES" : "NO") << std::endl;
+        std::cout << "  Components: R1=" << resistance1/1000 << "kΩ, R2="
+                  << resistance2/1000 << "kΩ, C=" << capacitance*1e6 << "µF" << std::endl;
+    }
+};
+
+// ============================================================================
+// MAIN FUNCTION - DEMONSTRATING THE CONCEPTS
+// Think of this as a test bench where we use our "ICs"
+// ============================================================================
+
+int main() {
+    std::cout << "=== C++ Classes as Electronic Components Demo ===" << std::endl;
+
+    // ========================================
+    // DEMO 1: Creating and using resistors
+    // ========================================
+    std::cout << "\n--- DEMO 1: Resistor Objects ---" << std::endl;
+
+    // Create multiple resistor "instances" - like having multiple physical resistors
+    Resistor r1(1000, 0.25);      // 1kΩ, 1/4W resistor
+    Resistor r2(10000, 0.125);    // 10kΩ, 1/8W resistor
+
+    r1.printSpecs();
+    r2.printSpecs();
+
+    // Use the resistors in calculations
+    double voltage = 5.0;
+    std::cout << "\nApplying " << voltage << "V:" << std::endl;
+    std::cout << "R1 current: " << r1.calculateCurrent(voltage)*1000 << " mA" << std::endl;
+    std::cout << "R2 current: " << r2.calculateCurrent(voltage)*1000 << " mA" << std::endl;
+    std::cout << "R1 power: " << r1.calculatePower(voltage)*1000 << " mW" << std::endl;
+    std::cout << "R1 is safe? " << (r1.isSafe(voltage) ? "YES" : "NO") << std::endl;
+
+    // ========================================
+    // DEMO 2: Op-amp operations
+    // ========================================
+    std::cout << "\n--- DEMO 2: Op-Amp Objects ---" << std::endl;
+
+    // Create different op-amp "chips"
+    OpAmp opamp1("LM358", 1e6, 0.5, 2.0, 15.0);  // Basic op-amp
+    OpAmp opamp2("OPA2134", 8e6, 20.0, 0.5, 15.0); // High-performance op-amp
+
+    opamp1.powerOn();
+    opamp1.printSpecs();
+
+    // Test amplification
+    double inputSignal = 0.1;  // 100mV input
+    double gain = 10;
+    std::cout << "\nAmplifying " << inputSignal*1000 << "mV with gain=" << gain << std::endl;
+    double output = opamp1.amplify(inputSignal, gain);
+    std::cout << "Output: " << output << "V" << std::endl;
+
+    // Check frequency limitations
+    std::cout << "Max frequency at gain=" << gain << ": "
+              << opamp1.maxFrequency(gain)/1000 << " kHz" << std::endl;
+
+    // ========================================
+    // DEMO 3: Digital pins like microcontroller I/O
+    // ========================================
+    std::cout << "\n--- DEMO 3: Digital Pin Objects ---" << std::endl;
+
+    // Create pins like you would configure microcontroller I/O
+    DigitalPin led(13, "LED_PIN", true);    // Output pin for LED
+    DigitalPin button(2, "BUTTON_PIN", false); // Input pin for button
+
+    // Use the pins
+    led.digitalWrite(true);   // Turn on LED
+    led.printStatus();
+
+    button.printStatus();
+
+    // Simulate button press
+    std::cout << "\nSimulating button press..." << std::endl;
+    // In real hardware, this would be set by external signal
+
+    // ========================================
+    // DEMO 4: 555 Timer circuit
+    // ========================================
+    std::cout << "\n--- DEMO 4: 555 Timer Objects ---" << std::endl;
+
+    // Create a 555 timer with specific R-C values
+    Timer555 timer(10000, 10000, 10e-6);  // R1=10kΩ, R2=10kΩ, C=10µF
+    timer.printStatus();
+
+    timer.start();
+
+    // Sample the output at different times
+    std::cout << "\nSampling timer output:" << std::endl;
+    for (double t = 0; t < 0.002; t += 0.0002) {
+        bool output = timer.getOutput(t);
+        std::cout << "t=" << t*1000 << "ms: " << (output ? "HIGH" : "LOW") << std::endl;
+    }
+
+    // ========================================
+    // DEMO 5: Circuit with multiple components
+    // ========================================
+    std::cout << "\n--- DEMO 5: Multi-Component Circuit ---" << std::endl;
+
+    // Create a collection of components - like building a circuit
+    std::vector<Resistor> resistorArray;
+    resistorArray.push_back(Resistor(1000, 0.25));   // Add resistors to our "circuit"
+    resistorArray.push_back(Resistor(2200, 0.25));
+    resistorArray.push_back(Resistor(4700, 0.25));
+
+    std::cout << "Circuit contains " << resistorArray.size() << " resistors:" << std::endl;
+    double totalResistance = 0;
+    for (size_t i = 0; i < resistorArray.size(); i++) {
+        resistorArray[i].printSpecs();
+        totalResistance += resistorArray[i].getResistance(); // Series connection
+    }
+    std::cout << "Total series resistance: " << totalResistance << "Ω" << std::endl;
+
+    std::cout << "\n=== Demo Complete ===" << std::endl;
+    std::cout << "\nKey Concepts Demonstrated:" << std::endl;
+    std::cout << "• Classes are like IC designs/schematics" << std::endl;
+    std::cout << "• Objects are like physical IC instances" << std::endl;
+    std::cout << "• Member variables are like internal components" << std::endl;
+    std::cout << "• Member functions are like IC operations/behaviors" << std::endl;
+    std::cout << "• Multiple objects can exist from one class (like multiple ICs from one design)" << std::endl;
+
+    return 0;
+}
+#+end_src
