@@ -204,23 +204,20 @@ This study plan will help you understand C++ OOP concepts through familiar elect
 * Week 1-2: C++ Classes and Objects
 ** Core Concepts with Electronics Analogies:
 1. Class = IC Design/Schematic
-+ Just like you design a 555 timer IC with specific internal components and behavior, a class defines the structure and functionality
-+ The class is the "blueprint" that doesn't physically exist until you create objects from it
-
+   1. Just like you design a 555 timer IC with specific internal components and behavior, a class defines the structure and functionality
+   2. The class is the "blueprint" that doesn't physically exist until you create objects from it
 2. Object = Physical IC Instance
-+ Each object is like a manufactured chip from the design
-+ You can have multiple 555 timer chips (objects) all made from the same design (class)
-+ Each chip can have different external components (different member variable values)
-
+   1. Each object is like a manufactured chip from the design
+   2. You can have multiple 555 timer chips (objects) all made from the same design (class)
+   3. Each chip can have different external components (different member variable values)
 3. Member Variables = Internal Components
-+ Like the resistors, capacitors, and transistors inside an IC
-+ Private by default (internal circuitry isn't directly accessible)
-+ Define the component's characteristics and state
-
+   1. Like the resistors, capacitors, and transistors inside an IC
+   2. Private by default (internal circuitry isn't directly accessible)
+   3. Define the component's characteristics and state
 4. Member Functions = IC Pin Functions
-+ Like the SET, RESET, OUTPUT pins that let you interact with the IC
-+ Public interface to the internal functionality
-+ Allow controlled access to the component's capabilities
+   1. Like the SET, RESET, OUTPUT pins that let you interact with the IC
+   2. Public interface to the internal functionality
+   3. Allow controlled access to the component's capabilities
 ** Practice Exercises: Classes and Objects
 *** Exercise 1: Capacitor Class
 *Electronics Analogy*: Design a capacitor class like you would specify a physical capacitor
