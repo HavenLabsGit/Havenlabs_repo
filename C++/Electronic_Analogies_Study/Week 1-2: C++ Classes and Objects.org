@@ -227,18 +227,19 @@ class LED{
             double green = 3.7;
             double white= 3.3;
         }fwdVoltage;
-        LED(double fwdV, double Imax, int pwm){
+        LED(double fwdV, double Imax, int pwm, color ledColor){
             forwardVoltage = fwdV;
             maximumCurrent = Imax;
             brightness = pwm;
+            colorType = ledColor;
         }
 
-        void applyForwardBias(color colorType){
+        void applyForwardBias(){
             if(colorType == BLUE && forwardVoltage >= fwdVoltage.blue)
                 cout << "Blue LED is on" << endl;
             else if(colorType == BLUE)
                 cout << "Forward Voltage not high enough, must exceed " << fwdVoltage.blue << "V" << endl;
-            else if(colorType == RED && forwardVoltage >= fwdVoltage.red)
+            if(colorType == RED && forwardVoltage >= fwdVoltage.red)
                 cout << "Red LED is on" << endl;
             else if(colorType == RED)
                 cout << "Forward Voltage not high enough, must exceed " << fwdVoltage.red << "V" << endl;
@@ -268,22 +269,22 @@ class LED{
 };
 
 int main(){
-   LED blueLED1(3.3, 25, 75);
-   LED blueLED2(1.2, 25, 75);
-   LED redLED1(1.8, 20, 100);
-   LED redLED2(1.2, 20, 75);
-   LED greenLED1(3.7, 35, 45);
-   LED greenLED2(3.3, 35, 75);
-   LED whiteLED1(3.3, 15, 75);
-   LED whiteLED2(1.2, 15, 55);
-   blueLED1.applyForwardBias(LED::BLUE);
-   blueLED2.applyForwardBias(LED::BLUE);
-   redLED1.applyForwardBias(LED::RED);
-   redLED2.applyForwardBias(LED::RED);
-   greenLED1.applyForwardBias(LED::GREEN);
-   greenLED2.applyForwardBias(LED::GREEN);
-   whiteLED1.applyForwardBias(LED::WHITE);
-   whiteLED2.applyForwardBias(LED::WHITE);
+   LED blueLED1(3.3, 25, 75, LED::BLUE);
+   LED blueLED2(1.2, 25, 75, LED::BLUE);
+   LED redLED1(1.8, 20, 100, LED::RED);
+   LED redLED2(1.2, 20, 75, LED::RED);
+   LED greenLED1(3.7, 35, 45, LED::GREEN);
+   LED greenLED2(3.3, 35, 75, LED::GREEN);
+   LED whiteLED1(3.3, 15, 75, LED::WHITE);
+   LED whiteLED2(1.2, 15, 55, LED::WHITE);
+   blueLED1.applyForwardBias();
+   blueLED2.applyForwardBias();
+   redLED1.applyForwardBias();
+   redLED2.applyForwardBias();
+   greenLED1.applyForwardBias();
+   greenLED2.applyForwardBias();
+   whiteLED1.applyForwardBias();
+   whiteLED2.applyForwardBias();
    float watts = blueLED1.powerConsumption(blueLED1.fwdVoltage.blue);
    cout << "Blue LED consumes " << watts << "W" << endl;
    watts = redLED1.powerConsumption(redLED1.fwdVoltage.red);
@@ -335,6 +336,134 @@ White LED with 10V PSU needs 446.667 Ohms
     + Determine if resistors can handle the power
 
 *Extension*: Add load resistance effects on the output
+**** Questions to help
+We have two resistors we need to create, a voltage divider that has a specific voltage. Should there be different classes for this?
+This is a classic *composition vs inheritance* design decision in OOP.
+Think about how you would describe this in the real world:
++ Is a "voltage divider" a type of resistor?
++ Or is a voltage divider a circuit that contains resistors?
+***** Questions to Help You Decide
+1. Relationship Analysis
+   1. Can you swap a voltage divider for a single resistor in a circuit?
+      1. No you can not, the resistor determines voltage divider
+   2. Does a voltage divider "behave like" a resistor, or does it "contain" resistors?
+      1. It contains resistors
+   3. If someone asks for "the resistance" of a voltage divider, what would you answer?
+      1. You could say Rth, total resistance is x. This combines R1 and R2.
+2. Real-World Electronics
+   1. When you build a voltage divider on a breadboard, what physical components do you use?
+      1. resistors
+   2. If you wanted to change R1 in your voltage divider, would you replace the whole "voltage divider" or just one component?
+      1. one component
+3. Functionality Perspective
+   1. What can a single resistor do? (Ohm's law, power dissipation, etc.)
+      1. Resist current flow. $R=\frac{V}{I}$, voltage drop turns into heat,$W=I^2R$
+   2. What can a voltage divider do? (Voltage division, current calculation, etc.)
+      1. It can set an expected value between two resistors with their ratio. Power supply needs to be known.
+   3. How much overlap is there?
+      1. The resistor has it's own calculations and the voltage divider uses those for a set of different calculations
+***** Think About These Design Options
++ Option A :: VoltageDivider inherits from Resistor
++ Option B :: VoltageDivider contains two Resistor objects
++ Option C :: VoltageDivider is completely separate with its own resistor values
+***** Guiding Questions
+1. Which option feels most like how you think about voltage dividers in real electronics?
+   1. Option B seems to make most sense. That is what a voltage divider is.
+2. Which would make the code easier to understand and maintain?
+   1. We can have one class VoltageDivider which contains two resistors that we can use getter methods.
+3. Which matches how you'd explain it to another electronics engineer?
+   1. A voltage divider is the ratio of two resistors.
+
+
+What's your gut feeling on the relationship between these components? Don't overthink it - what feels most natural from an electronics perspective?
+**** Voltage Divider
+#+begin_src C++ :results raw
+#include <iostream>
+#include <cmath>
+namespace ComponentValues {
+    constexpr double EIGHTH_WATT = 0.125;
+    constexpr double FOURTH_WATT = 0.25;
+    constexpr double HALF_WATT = 0.5;
+    constexpr double ONE_WATT = 1.0;
+    constexpr double TWO_WATT = 2.0;
+    constexpr double FIVE_WATT = 5.0;
+}
+using namespace std;
+using namespace ComponentValues;
+
+class VoltageDivider{
+    private:
+        double R1;
+        double R2;
+        double power;
+        double actualPower;
+        double voltage;
+        double current;
+    public:
+        VoltageDivider(double resistance1,double resistance2,double watts,double volt){
+            R1 = resistance1;
+            R2 = resistance2;
+            power = watts;
+            voltage = volt;
+        }
+        double outputVoltage(){
+            return(voltage * (R2/(R1 + R2)));
+        }
+        double totalCurrent(){
+            current = ((voltage / (R1 + R2)));
+            return current;
+        }
+        double powerDispation(){
+            cout << power << "\n";
+            actualPower = (pow(current,2) * R1);
+            if( actualPower > power )
+                cout << "Power for R1 is exceeded!" << endl;
+            else
+                cout << "R1 dissipated " << actualPower << " Watts" << endl;
+            actualPower = (pow(current,2) * R2);
+            if( actualPower > power )
+                cout << "Power for R2 is exceeded!" << endl;
+            else
+                cout << "R2 dissipated " << actualPower << " Watts";
+            return 0;
+        }
+
+
+};
+
+int main(){
+    double result;
+    VoltageDivider setup1(2000, 4500, HALF_WATT, 10);
+    VoltageDivider setup2(20, 45, EIGHTH_WATT, 50);
+
+    result = setup1.outputVoltage();
+    cout << "Voltage Divider output: " << result << "V" << endl;
+    result = setup1.totalCurrent();
+    cout << "Total current in Voltage Divider is: " << result << "mA" << endl;
+    setup1.powerDispation();
+
+    result = setup2.outputVoltage();
+    cout << "\n\n" << "Voltage Divider output: " << result << "V" << endl;
+    result = setup2.totalCurrent();
+    cout << "Total current in Voltage Divider is: " << result << "mA" << endl;
+    setup2.powerDispation();
+}
+
+#+end_src
+
+#+RESULTS:
+Voltage Divider output: 6.92308V
+Total current in Voltage Divider is: 0.00153846mA
+0.5
+R1 dissipated 0.00473373 Watts
+R2 dissipated 0.0106509 Watts
+
+Voltage Divider output: 34.6154V
+Total current in Voltage Divider is: 0.769231mA
+0.125
+Power for R1 is exceeded!
+Power for R2 is exceeded!
+
 
 *** Exercise 4: Digital Logic Gate Class (Advanced)
 *Electronics Analogy*: Create logic gate classes like 74xx series ICs
@@ -837,279 +966,3 @@ int main() {
     return 0;
 }
 #+end_src
-* Grades (done by AI)
-** Capacitor Class Assessment - Exercise 1
-*** Grade: A (95%)
-**** Outstanding Work ✅
-***** Constructor Implementation (Perfect - 25/25 points)
-- Correct assignment direction: =capacitance = uF= ✓
-- All member variables properly initialized ✓
-- Electronics analogy: Perfect "manufacturing to specification" implementation
-- Parameter validation logic sound
-
-***** Class Structure (Excellent - 23/25 points)
-- Proper public/private separation ✓
-- Enum correctly declared and used ✓
-- Member variables appropriately encapsulated ✓
-- Scope resolution =Capacitor::CERAMIC= handled correctly ✓
-
-***** Electronics Calculations (Outstanding - 25/25 points)
-****** Reactance Calculation
-- Formula: Xc = 1/(2πfC) ✓
-- Result: 15.92Ω @ 1kHz for 10µF - **Perfectly accurate!**
-- Unit conversion handled correctly (µF → F)
-
-****** Energy Storage
-- Formula: E = ½CV² ✓
-- Result: 3.125mJ @ 25V - **Exact match to theory!**
-- Proper voltage squaring implementation
-
-****** Charge Calculation
-- Formula: Q = CV ✓
-- Result: 250µC - **Textbook perfect!**
-
-****** Safety Discharge Time
-- Approximation using RC time constant concept ✓
-- 5ms result reasonable for safety calculation
-
-***** Method Design (Excellent - 22/25 points)
-- =calculateReactance()= const correctness ✓
-- =capacitorSpecs()= good status reporting ✓
-- Multiple calculation methods demonstrate versatility ✓
-- Real-world applicability excellent
-
-**** Minor Areas for Improvement 📝
-***** Code Quality Issues (-3 points total)
-****** Typo in Method Name (-1 point)
-=safeDischartge()= should be =safeDischarge()=
-
-****** Unit Consistency (-1 point)
-Repeated =* 0.000001= conversions could be cleaner:
-#+begin_src cpp
-// Instead of repeating conversion:
-double capacitanceInFarads = capacitance * 1e-6;  // Convert once
-#+end_src
-
-****** Magic Numbers (-1 point)
-Hard-coded values like =100= and =5= in =safeDischartge()=:
-#+begin_src cpp
-// Better approach:
-double safeDischarge(double resistanceOhms = 100000) {  // 100kΩ default
-    return resistanceOhms * capacitance * 1e-6 * 5;  // 5 time constants
-}
-#+end_src
-
-***** Missing Features (-2 points)
-****** Safety Voltage Check (from requirements)
-#+begin_src cpp
-bool isSafe(double appliedVoltage) const {
-    return appliedVoltage <= voltageRating;
-}
-#+end_src
-
-****** Power Rating Consideration
-Real capacitors have power dissipation limits at AC frequencies
-
-**** Technical Accuracy ✅ (Perfect Score)
-***** Real-World Validation
-| Calculation | Your Result | Expected | Status |
-|-------------|-------------|----------|--------|
-| Reactance @ 1kHz | 15.92Ω | 15.92Ω | ✓ Perfect |
-| Energy @ 25V | 3.125mJ | 3.125mJ | ✓ Perfect |
-| Charge @ 25V | 250µC | 250µC | ✓ Perfect |
-| Discharge time | 5ms | ~5ms | ✓ Reasonable |
-
-***** Electronics Engineering Perspective
-- Values match real 10µF/25V ceramic capacitor specifications
-- Could integrate directly into SPICE-like simulation
-- Demonstrates solid understanding of capacitor physics
-
-**** Advanced Concepts Demonstrated ✅
-***** Object-Oriented Design
-- [X] Class as component specification (IC design analogy)
-- [X] Constructor as manufacturing process
-- [X] Member variables as internal characteristics
-- [X] Methods as component behaviors
-- [X] Encapsulation of implementation details
-
-***** Electronics Knowledge
-- [X] Reactance frequency dependence
-- [X] Energy storage in electric field
-- [X] Charge-voltage relationship
-- [X] RC time constant concepts
-- [X] Component safety considerations
-
-**** Code Quality Assessment
-***** Strengths
-- Clean, readable structure
-- Appropriate use of const correctness
-- Good method naming (mostly)
-- Proper iostream usage
-- Effective demonstration in main()
-
-***** Style Improvements Suggested
-#+begin_src cpp
-class Capacitor {
-private:
-    static const double MICROFARADS_TO_FARADS = 1e-6;
-    static const int DEFAULT_SAFETY_TIME_CONSTANTS = 5;
-
-public:
-    // More descriptive method names
-    double calculateImpedance(double frequency) const {
-        return 1.0 / (2 * M_PI * frequency * capacitance * MICROFARADS_TO_FARADS);
-    }
-
-    bool isVoltageSafe(double appliedVoltage) const {
-        return appliedVoltage <= voltageRating;
-    }
-};
-#+end_src
-
-**** Learning Objectives Mastered
-****** Week 1-2 Concepts (All Achieved)
-- [X] **Classes as IC Designs**: Capacitor class = component specification
-- [X] **Objects as Physical Components**: cap1 = actual 10µF capacitor
-- [X] **Constructor as POR**: Initialization sets all characteristics
-- [X] **Methods as Pin Functions**: Calculate behaviors like real component
-- [X] **Encapsulation**: Private specs, public interface
-
-****** Electronics Integration
-- [X] **Real-world accuracy**: All calculations match theory
-- [X] **Practical application**: Usable in circuit analysis
-- [X] **Component modeling**: Captures essential capacitor behaviors
-- [X] **Safety awareness**: Includes discharge time calculation
-
-**** Final Assessment
-**Excellent foundational work!** This capacitor class demonstrates mastery of core C++ OOP concepts with outstanding electronics accuracy. The minor deductions are for polish rather than fundamental understanding.
-
-Your implementation could serve as a reference example for other students learning OOP through electronics analogies.
-
-**** Grade Breakdown
-| Category        | Points | Max | Comments                          |
-|-----------------+--------+-----+-----------------------------------|
-| Constructor     |     25 |  25 | Perfect implementation            |
-| Class Structure |     23 |  25 | Minor naming/style issues         |
-| Calculations    |     25 |  25 | All formulas and results perfect  |
-| Method Design   |     22 |  25 | Good design, missing safety check |
-| *Total*           |     *95* | *100* | *A Grade*                         |
-
-**** Next Steps
-Ready for Exercise 2 (LED Class) with strong foundation. Consider adding the suggested safety methods and cleaning up the unit conversions for even better code quality.
-
-**** Instructor Notes
-This submission shows excellent grasp of:
-1. Constructor mechanics and parameter handling
-2. Real-world electronics calculations
-3. Class design principles
-4. Practical application of OOP concepts
-
-Student is well-prepared for more advanced OOP topics (inheritance, polymorphism).
-** LED Class Assessment - Exercise 2
-*** Grade: A- (90%)
-**** Excellent Work ✅
-***** Constructor Implementation (Perfect)
-- Proper assignment direction: =memberVariable = parameter=
-- All member variables initialized correctly
-- Electronics analogy: Like setting LED specifications during manufacturing
-
-***** Encapsulation (Excellent)
-- Private member variables properly protected
-- Public interface well-designed
-- Self-contained methods using LED's own characteristics
-
-***** Electronics Calculations (Outstanding)
-- Power consumption: P = V × I (proper mA conversion)
-- Series resistance: R = (Vsupply - Vforward) / I
-- Results realistic for actual LEDs
-- Blue LED: 268Ω @ 25mA/10V supply ✓
-- Power: 80mW for blue LED ✓
-
-***** Method Design (Professional)
-- =seriesResistance()= method: LED "knows" its own specs
-- Self-contained approach mirrors real component libraries
-
-**** Areas for Improvement 📝
-***** Logic Issue in =applyForwardBias= (Major Deduction: -8 points)
-#+begin_src cpp
-if(colorType == BLUE && forwardVoltage >= fwdVoltage.blue)
-    cout << "Blue LED is on" << endl;
-else if(colorType == BLUE)
-    cout << "Forward Voltage not high enough..." << endl;
-else if(colorType == RED && forwardVoltage >= fwdVoltage.red)  // Never reached!
-#+end_src
-
-*Problem:* Once BLUE matches, RED/GREEN/WHITE never execute
-*Solution:* Use separate if blocks or restructure logic
-
-***** Missing Constructor Parameter (-1 point)
-- Removed =color= parameter from constructor
-- =colorType= member never gets initialized
-- LED doesn't "know" what color it is
-
-***** Inconsistent Usage (-1 point)
-- Pass color to =applyForwardBias()= instead of using LED's stored color
-- Should be: LED knows its own color from construction
-
-**** Technical Accuracy ✅ (Full Credit)
-***** Calculations
-- Blue LED: 268Ω resistance calculation ✓
-- Power: 0.08W consumption ✓
-- Current conversion: mA → A handled properly ✓
-
-***** Electronics Realism
-- Values match real-world LED specifications
-- Could be used in actual circuit simulation software
-
-**** Enhancement Suggestions
-***** Add Color to Constructor
-#+begin_src cpp
-LED(double fwdV, double Imax, int pwm, color ledColor){
-    forwardVoltage = fwdV;
-    maximumCurrent = Imax;
-    brightness = pwm;
-    colorType = ledColor;  // Store the LED's color
-}
-#+end_src
-
-***** Add Safety Methods
-#+begin_src cpp
-bool isSafeCurrent(double current) const {
-    return current <= maximumCurrent;
-}
-#+end_src
-
-***** Variable Power Supply Support
-#+begin_src cpp
-float seriesResistance(float powerSupply = 10.0) {
-    return (powerSupply - forwardVoltage) / (maximumCurrent / 1000.0);
-}
-#+end_src
-
-**** Concepts Mastered ✅
-- [X] Classes and Objects (LED design vs instances)
-- [X] Constructors (Component initialization)
-- [X] Encapsulation (Private specs, public interface)
-- [X] Methods (Component behaviors and calculations)
-- [X] Real-world modeling (Accurate electronics simulation)
-
-**** Final Comments
-Strong A- work! Core OOP concepts clearly understood and brilliantly applied to electronics. Logic issue in =applyForwardBias= is main detraction from A+. Foundation excellent for more complex circuits.
-
-**** Next Steps
-Ready for Exercise 3 (Voltage Divider Class) - this foundation will serve you well!
-
-**** Grade Breakdown
-| Category      | Points | Max | Comments                         |
-|---------------+--------+-----+----------------------------------|
-| Constructor   |     25 |  25 | Perfect implementation           |
-| Encapsulation |     20 |  20 | Excellent private/public usage   |
-| Methods       |     17 |  25 | Logic error in applyForwardBias  |
-| Calculations  |     25 |  25 | Accurate electronics math        |
-| Code Quality  |      3 |   5 | Minor issues with initialization |
-| *Total*         |     *90* | *100* | *A- Grade*                         |
-
-** Exercise 3
-** Exercise 4
-** Exercise 5
-** Exercise 6

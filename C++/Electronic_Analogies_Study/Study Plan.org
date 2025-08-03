@@ -84,7 +84,6 @@
 + Build a `Processor` hierarchy: `CPU` → `Microcontroller` → `ARM_Cortex`
 + Design an `Amplifier` family: `Amplifier` → `OpAmp`, `InstrumentationAmp`, `PowerAmp`
 
-+++
 
 *** Week 9-10: Polymorphism
 **Electronics Analogy: Universal IC Sockets and Interchangeable Components**
@@ -107,7 +106,6 @@
 + Build a `CommunicationProtocol` base with `UART`, `SPI`, `I2C` implementations
 + Design a `PowerSupply` interface with `LinearRegulator` and `SwitchingRegulator` classes
 
-+++
 
 *** Week 11-12: Advanced OOP Concepts
 **Electronics Analogy: Complex Electronic Systems**
@@ -131,7 +129,6 @@
 + Create a `TestBench` friend class that can access private members for testing
 + Design operator overloading for `Voltage` and `Current` classes (Ohm's law calculations)
 
-+++
 
 *** Week 13-14: Design Patterns in Electronics Context
 **Electronics Analogy: Standard Circuit Topologies**
@@ -154,7 +151,6 @@
 + Build an interrupt+driven system using Observer pattern
 + Design configurable digital filters using Strategy pattern
 
-+++
 
 *** Week 15-16: Advanced Memory Management and Performance
 **Electronics Analogy: Memory Hierarchy and Power Management**
@@ -177,7 +173,6 @@
 + Create a memory+managed `SignalProcessor` class
 + Build a high+performance `DataAcquisition` system with move semantics
 
-+++
 
 ** Weekly Structure Recommendation:
 
@@ -188,7 +183,7 @@
 
 ** Resources and Tools:
 + **Compiler**: GCC or Clang with C++17/20 support
-+ **IDE**: VS Code, CLion, or Qt Creator
++ **IDE**: EMACS
 + **Simulation**: Consider creating classes that model SPICE+like circuit behavior
 + **Version Control**: Git for tracking your projects
 + **Testing**: Learn unit testing frameworks (Google Test) for hardware simulation validation
