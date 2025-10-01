@@ -464,24 +464,179 @@ Total current in Voltage Divider is: 0.769231mA
 Power for R1 is exceeded!
 Power for R2 is exceeded!
 
-
 *** Exercise 4: Digital Logic Gate Class (Advanced)
 *Electronics Analogy*: Create logic gate classes like 74xx series ICs
-
 *Requirements*:
 - Create a base `LogicGate` class with:
   - Number of inputs
   - Propagation delay
   - Supply voltage
   - Power consumption
-
 - Then create specific gate classes:
   - `ANDGate`, `ORGate`, `NOTGate`
   - Each with their specific logic function
   - Method to calculate output given input states
   - Method to simulate timing delays
-
 *Challenge*: Create a `FlipFlop` class that maintains state
+**** Pre-Study
+***** Inheritance Concepts
+The base class LogicGate captures what is common to all gates and the derived classes add thier specific behaviors. All gates contain a number of inputs, propagation delay, supply voltage, and power consupmtion. The base class will be the "template" or "pattern" for what a gate shoyld contain. The created gates, AND, OR, etc will contain the template plus any extra.
+****** Access Levels
+There are different levels of interaction per object:
++ The "interface" concept :: ANDGate and ORGate will have different behaviors. The base class needs to say "every gate must be able to calculate output from inputs" - but each gate type calculates it differently.
+******* Private
+******** Members
++ Propagation Delay ::  Propagation is dependant on supply voltage but will have a value already determined off that value. The base class needs to be able to modify this behind the scenes without the interaction from
++ Supply Voltage :: We want a private object voltage but have a public method to set the voltage within limits.
++ Power Consumption :: This will depend on supply voltage and number of inputs. We want the calculation to happen in the background.
+******* Protected
++ Number of Inputs :: This can be varied for example there is a basic logic gate but we can create a 3 input NAND, 2 input NOR, etc. We can change the pincount but then not accidentally change it later.
+******* Public
+******** Methods
++ Calculate Propagation :: Method to calulate the propagation delay dependant on supply voltage
++ Calculate Power :: Methods to calculate the power consumption reliant on voltage/inputs
++ Set Supply Voltage :: Method to safely set the supply voltage
+******* Virtual
+We want to create an abstract method within LogicGate that is not impletmented it's self, but rather the classes can inherit it. By marking it with =0, we can make sure each derived class has this function.
+#+begin_src C++
+class LogicGate {  // This is ABSTRACT
+    virtual bool calculateOutput() = 0;  // Pure virtual - no implementation
+};
+
+LogicGate gate;  // ERROR! Cannot create objects of abstract class
+
+class ANDGate : public LogicGate {  // This is CONCRETE
+    bool calculateOutput() override { /* actual implementation */ }
+};
+
+ANDGate gate;  // OK! This works
+#+end_src
+****** Encapsulation
+We are encapsulating the propgation delay, supply voltage, and power consumption meaning it is protected from being modified by external parties. This is like the specifications that are set in the data sheet. We can choose which supply voltage or propagation value we will have by public methods.
+
+**** LogicGates
+#+begin_src C++ :results raw
+#include <iostream>
+#include <vector>
+
+using namespace std;
+#define HIGH 1
+#define LOW 0
+
+class LogicGate{
+    private:
+        double propagationDelay; // nS
+        double supplyVoltage;
+        double powerConsumption;
+        int propagationCase;
+
+    protected:
+        int numberInputs;
+
+    public:
+        // All classes must have an output calculation
+        virtual bool calculateOutput() = 0;
+
+        LogicGate(double voltage){
+            supplyVoltage = checkVoltage(voltage);
+            propagationDelay = calculatePropagation();
+            //powerConsumption = power;
+        }
+        double checkVoltage(double volts){
+            if((volts > 1) && (volts < 5.6)){
+               if(volts <= 1.2)
+                   propagationCase = 1;
+               else if(volts <= 2.0)
+                   propagationCase = 2;
+               else if(volts <= 2.7)
+                   propagationCase = 3;
+               else if(volts <= 3.6)
+                  propagationCase = 4;
+               else
+                   propagationCase = 5;
+                return volts;
+            }
+            else{
+                cout << "Voltage out of spec!" << endl;
+                return 0.0;}
+        }
+
+        double calculatePropagation(){
+            switch(propagationCase){
+                case 1 : return 45e-9;
+                case 2 : return 26e-9;
+                case 3 : return 18e-9;
+                case 4 : return 15e-9;
+                case 5 : return 11e-9;
+                default : return 0.0;
+
+            }
+        }
+        //Getters
+        double getPropagationDelay() const { return propagationDelay; }
+        //Setters
+        void setNumberInputs(int n) { numberInputs = n; }
+
+
+// double calculatePowerConsumption(){}
+};
+
+class NandGate : public LogicGate{
+        private:
+        struct {
+            bool input1;
+            bool input2;
+        } inputValue;
+        public:
+            NandGate(double voltage) : LogicGate(voltage){}
+            vector <int> numInputs;
+
+            void setInputs(){
+                if(numberInputs < 5){
+                    for(int i = 1; i <= numberInputs; i++)
+                        numInputs.push_back(i);
+                }
+                else
+                    cout << "Too many inputs" << endl;
+            }
+
+            void setInputValues(bool input1, bool input2){
+                inputValue.input1 = input1;
+                inputValue.input2 = input2;
+            }
+
+            bool calculateOutput() override{
+                if(inputValue.input1 && inputValue.input2)
+                    return false;
+                else
+                    return true;
+
+            }
+};
+int main(){
+    bool result;
+
+    NandGate gate1(3.3);
+    cout << "How many inputs?" << endl;
+    gate1.setNumberInputs(2);
+    cout << "2 inputs" << endl;
+    gate1.setInputs();
+    cout << "Propagation delay is: " << gate1.getPropagationDelay() << endl;
+    gate1.setInputValues(HIGH, HIGH);
+    result = gate1.calculateOutput();
+    if(result)
+        cout << "Input 1 and 2 are high and low, output is true" << endl;
+    else
+        cout << "Input 1 and 2 are both high, output is false" << endl;
+}
+#+end_src
+
+#+RESULTS:
+How many inputs?
+2 inputs
+Propagation delay is: 1.5e-08
+Input 1 and 2 are both high, output is false
+
 
 *** Exercise 5: ADC (Analog-to-Digital Converter) Class (Advanced)
 *Electronics Analogy*: Model a microcontroller's ADC peripheral

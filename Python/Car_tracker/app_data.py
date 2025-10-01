@@ -23,7 +23,5 @@ maintenance = { "Select Service" : [],
                 }
 
 cars = ["Select Vehicle",
-        "Subaru Outback",
         "Honda Civic",
-        "Toyota T100",
         "Toyota Tundra"]
