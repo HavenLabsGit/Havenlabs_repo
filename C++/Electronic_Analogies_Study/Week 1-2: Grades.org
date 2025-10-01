@@ -1,4 +1,5 @@
 #+title: Week 1 2 Grades
+#+REVEAL_ROOT: file:///home/rcjk/Downloads/reveal.js-master
 * Grades (done by AI)
 ** Capacitor Class Assessment - Exercise 1
 *** Grade: A (95%)
